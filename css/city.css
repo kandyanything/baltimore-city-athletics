@@ -57,8 +57,6 @@
 .nav > li > a { white-space: nowrap; }
 @media (max-width: 640px) { .utility .counties span + span { display: none; } }
 
-/* "Athletics" is a long single word: size the hero title so it clears the Next Up panel */
-.hero-title { font-size: clamp(56px, 8.4vw, 136px); }
 
 /* district wordmark in place of the template crest */
 .brand--logo img { width: auto; height: 80px; max-width: 100%; filter: none; }

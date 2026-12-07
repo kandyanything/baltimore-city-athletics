@@ -236,7 +236,7 @@
       var ms = d.intervalMs && d.intervalMs > 3000 ? d.intervalMs + 1500 : 6500;
       hero.style.setProperty('--slide-ms', ms + 'ms');
       slides.forEach(function (s, i) {
-        box.appendChild(el('<div class="slide' + (i === 0 ? ' active' : '') + '"><img src="' + esc(s.image) + '" alt="' + esc(s.alt || '') + '"' + (i === 0 ? ' fetchpriority="high"' : ' loading="lazy"') + '></div>'));
+        box.appendChild(el('<div class="slide' + (i === 0 ? ' active' : '') + '"><img src="' + esc(s.image) + '" alt="' + esc(s.alt || '') + '"' + (s.position ? ' style="object-position:' + esc(s.position) + '"' : '') + (i === 0 ? ' fetchpriority="high"' : ' loading="lazy"') + '></div>'));
         var b = el('<button type="button"' + (i === 0 ? ' class="active"' : '') + ' aria-label="Slide ' + (i + 1) + '"></button>');
         b.addEventListener('click', function () { go(i, true); });
         prog.appendChild(b);

@@ -1,5 +1,5 @@
 {
-  "_comment": "Hero photo slider: winter sports. Each slide needs 'image' (landscape, 1920x1080 or wider, under images/photos/) and 'alt'.",
+  "_comment": "Hero photo slider. Each slide needs 'image' (landscape, 1920x1080 or wider, under images/photos/) and 'alt'. Optional 'position' (CSS object-position, e.g. '70% 30%') moves the crop so faces stay in view: the headline sits on the left, so faces read best in the right half.",
   "intervalMs": 5000,
   "slides": [
     {
