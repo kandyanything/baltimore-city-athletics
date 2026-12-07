@@ -1,0 +1,184 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AthlitIQ//Baltimore City Schools Athletics//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Baltimore City Schools Athletics — REACH Lake Clifton Varsit
+ y Football
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ds:1038:7586095@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260905T120000
+DTEND;TZID=America/New_York:20260905T140000
+SUMMARY:Forest Park High School at REACH Lake Clifton (Varsity Boys Footb
+ all)
+DESCRIPTION:Varsity Boys Football - Away - 12:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39438:7586095@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260905T120000
+DTEND;TZID=America/New_York:20260905T140000
+SUMMARY:REACH Lake Clifton vs Forest Park High School (Varsity Boys Footb
+ all)
+DESCRIPTION:Varsity Boys Football - Home - 12:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39438:7586133@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260911T154500
+DTEND;TZID=America/New_York:20260911T174500
+SUMMARY:REACH Lake Clifton vs Frederick Douglass High School (Varsity Boy
+ s Football)
+DESCRIPTION:Varsity Boys Football - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1031:7586078@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260917T180000
+DTEND;TZID=America/New_York:20260917T200000
+SUMMARY:Edmondson-Westside High School vs REACH Lake Clifton (Varsity Boy
+ s Football)
+DESCRIPTION:Varsity Boys Football - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39438:7586078@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260917T180000
+DTEND;TZID=America/New_York:20260917T200000
+SUMMARY:REACH Lake Clifton at Edmondson-Westside High School (Varsity Boy
+ s Football)
+DESCRIPTION:Varsity Boys Football - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1003:7586044@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260926T130000
+DTEND;TZID=America/New_York:20260926T150000
+SUMMARY:Carver Vocational-Technical High School vs REACH Lake Clifton (Va
+ rsity Boys Football)
+DESCRIPTION:Varsity Boys Football - Home - 1:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39438:7586044@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260926T130000
+DTEND;TZID=America/New_York:20260926T150000
+SUMMARY:REACH Lake Clifton at Carver Vocational-Technical High School (Va
+ rsity Boys Football)
+DESCRIPTION:Varsity Boys Football - Away - 1:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39438:7586094@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261002T154500
+DTEND;TZID=America/New_York:20261002T174500
+SUMMARY:REACH Lake Clifton at Paul Laurence Dunbar High School (Varsity B
+ oys Football)
+DESCRIPTION:Varsity Boys Football - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1044:7586093@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261009T154500
+DTEND;TZID=America/New_York:20261009T174500
+SUMMARY:Frederick Douglass High School at REACH Lake Clifton (Varsity Boy
+ s Football)
+DESCRIPTION:Varsity Boys Football - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39438:7586093@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261009T154500
+DTEND;TZID=America/New_York:20261009T174500
+SUMMARY:REACH Lake Clifton vs Frederick Douglass High School (Varsity Boy
+ s Football)
+DESCRIPTION:Varsity Boys Football - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39203:7586041@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261015T154500
+DTEND;TZID=America/New_York:20261015T174500
+SUMMARY:Benjamin Franklin High School vs REACH Lake Clifton (Varsity Boys
+  Football)
+DESCRIPTION:Varsity Boys Football - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39438:7586041@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261015T154500
+DTEND;TZID=America/New_York:20261015T174500
+SUMMARY:REACH Lake Clifton at Ben Franklin @ Masonville Cove (Varsity Boy
+ s Football)
+DESCRIPTION:Varsity Boys Football - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39438:7589742@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261023T150000
+DTEND;TZID=America/New_York:20261023T170000
+SUMMARY:REACH Lake Clifton at Reginald F. Lewis High School (Varsity Boys
+  Football)
+DESCRIPTION:Varsity Boys Football - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:4671:7589742@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261023T150000
+DTEND;TZID=America/New_York:20261023T170000
+SUMMARY:Reginald F. Lewis High School vs REACH Lake Clifton (Varsity Boys
+  Football)
+DESCRIPTION:Varsity Boys Football - Home - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:41846:7586096@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261030T163000
+DTEND;TZID=America/New_York:20261030T183000
+SUMMARY:Green Street Academy vs REACH Lake Clifton (Varsity Boys Football)
+DESCRIPTION:Varsity Boys Football - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39438:7586096@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261030T163000
+DTEND;TZID=America/New_York:20261030T183000
+SUMMARY:REACH Lake Clifton at Green Street Academy (Varsity Boys Football)
+DESCRIPTION:Varsity Boys Football - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:41846:7739172@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261105T170000
+DTEND;TZID=America/New_York:20261105T190000
+SUMMARY:Green Street Academy at REACH Lake Clifton (Varsity Boys Football)
+DESCRIPTION:Varsity Boys Football - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39438:7739172@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261105T170000
+DTEND;TZID=America/New_York:20261105T190000
+SUMMARY:REACH Lake Clifton vs Green Street Academy (Varsity Boys Football)
+DESCRIPTION:Varsity Boys Football - Home - 5:00 PM
+END:VEVENT
+END:VCALENDAR

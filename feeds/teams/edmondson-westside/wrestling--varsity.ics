@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AthlitIQ//Baltimore City Schools Athletics//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Baltimore City Schools Athletics — Edmondson-Westside High S
+ chool Varsity Wrestling
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ds:1031:7755864@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261204T154500
+DTEND;TZID=America/New_York:20261204T174500
+SUMMARY:Edmondson-Westside High School vs Paul Laurence Dunbar High Schoo
+ l (Varsity Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:38229:7755865@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261209T154500
+DTEND;TZID=America/New_York:20261209T174500
+SUMMARY:Academy for College and Career Exploration vs Edmondson-Westside 
+ High School (Varsity Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1031:7755865@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261209T154500
+DTEND;TZID=America/New_York:20261209T174500
+SUMMARY:Edmondson-Westside High School at Academy for College and Career 
+ Exploration (ACCE) (Varsity Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1031:7755870@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261216T154500
+DTEND;TZID=America/New_York:20261216T174500
+SUMMARY:Edmondson-Westside High School at Forest Park High School (Varsit
+ y Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1031:7501347@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261221T160000
+DTEND;TZID=America/New_York:20261221T180000
+SUMMARY:Edmondson-Westside High School at Western School Of Technology (V
+ arsity Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:974:7755881@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270106T154500
+DTEND;TZID=America/New_York:20270106T174500
+SUMMARY:Baltimore City College at Edmondson-Westside High School (Varsity
+  Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1031:7755887@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270113T154500
+DTEND;TZID=America/New_York:20270113T174500
+SUMMARY:Edmondson-Westside High School vs Reginald F. Lewis High School (
+ Varsity Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1044:7755887@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270113T154500
+DTEND;TZID=America/New_York:20270113T174500
+SUMMARY:Frederick Douglass High School at Edmondson-Westside High School 
+ (Varsity Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1031:7737200@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270120T154500
+DTEND;TZID=America/New_York:20270120T174500
+SUMMARY:Edmondson-Westside High School vs Randallstown High School (Varsi
+ ty Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:975:7692779@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270203T154500
+DTEND;TZID=America/New_York:20270203T174500
+SUMMARY:Baltimore Polytechnic Institute vs Edmondson-Westside High School
+  (Varsity Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Home - 3:45 PM
+END:VEVENT
+END:VCALENDAR

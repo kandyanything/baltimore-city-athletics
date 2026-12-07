@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Baltimore City Schools Athletics — Varsity Girls Swimming</title>
+    <link>/</link>
+    <description>Upcoming Varsity Girls Swimming games.</description>
+    <lastBuildDate>Mon, 07 Dec 2026 17:15:51 GMT</lastBuildDate>
+    <item>
+      <title>Baltimore Polytechnic Institute vs Frederick Douglass High School — Varsity Girls Girls Swimming</title>
+      <description>2026-12-09 3:45 PM — Scheduled</description>
+      <pubDate>Wed, 09 Dec 2026 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:975:7779831</guid>
+    </item>
+    <item>
+      <title>Western High School at Baltimore Polytechnic Institute — Varsity Girls Girls Swimming</title>
+      <description>2026-12-09 3:45 PM — Scheduled</description>
+      <pubDate>Wed, 09 Dec 2026 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1232:7779831</guid>
+    </item>
+  </channel>
+</rss>

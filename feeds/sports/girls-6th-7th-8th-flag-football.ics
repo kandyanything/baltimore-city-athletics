@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AthlitIQ//Baltimore City Schools Athletics//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Baltimore City Schools Athletics — Girls (6th-7th-8th) Flag 
+ Football
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ds:41846:7650938@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261005T163000
+DTEND;TZID=America/New_York:20261005T183000
+SUMMARY:Green Street Academy vs Vanguard (Girls (6th-7th-8th) Flag Footba
+ ll)
+DESCRIPTION:Girls (6th-7th-8th) Flag Football - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:41846:7650951@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261005T174000
+DTEND;TZID=America/New_York:20261005T194000
+SUMMARY:Green Street Academy at Hamilton Elem Middle School (Girls (6th-7
+ th-8th) Flag Football)
+DESCRIPTION:Girls (6th-7th-8th) Flag Football - Away - 5:40 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:41846:7656876@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261012T163000
+DTEND;TZID=America/New_York:20261012T183000
+SUMMARY:Green Street Academy vs Elmer A Henderson School (Girls (6th-7th-
+ 8th) Flag Football)
+DESCRIPTION:Girls (6th-7th-8th) Flag Football - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:41846:7650973@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261020T170500
+DTEND;TZID=America/New_York:20261020T190500
+SUMMARY:Green Street Academy at Morrell Park (Girls (6th-7th-8th) Flag Fo
+ otball)
+DESCRIPTION:Girls (6th-7th-8th) Flag Football - Away - 5:05 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:41846:7650979@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261020T174000
+DTEND;TZID=America/New_York:20261020T194000
+SUMMARY:Green Street Academy vs City Neighbors Charter (Girls (6th-7th-8t
+ h) Flag Football)
+DESCRIPTION:Girls (6th-7th-8th) Flag Football - Home - 5:40 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:41846:7650987@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261027T170500
+DTEND;TZID=America/New_York:20261027T190500
+SUMMARY:Green Street Academy at Mount Royal (Girls (6th-7th-8th) Flag Foo
+ tball)
+DESCRIPTION:Girls (6th-7th-8th) Flag Football - Away - 5:05 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:41846:7650992@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261027T174000
+DTEND;TZID=America/New_York:20261027T194000
+SUMMARY:Green Street Academy vs Barclay K-8 Middle School (Girls (6th-7th
+ -8th) Flag Football)
+DESCRIPTION:Girls (6th-7th-8th) Flag Football - Home - 5:40 PM
+END:VEVENT
+END:VCALENDAR

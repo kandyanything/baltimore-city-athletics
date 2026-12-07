@@ -1,0 +1,134 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AthlitIQ//Baltimore City Schools Athletics//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Baltimore City Schools Athletics — Baltimore Polytechnic Ins
+ titute Varsity Wrestling
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ds:975:7737194@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261121T100000
+DTEND;TZID=America/New_York:20261121T120000
+SUMMARY:Baltimore Polytechnic Institute vs Randallstown High School (Vars
+ ity Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Home - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:975:7645937@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261209T173000
+DTEND;TZID=America/New_York:20261209T193000
+SUMMARY:Baltimore Polytechnic Institute vs Kenwood High School (Varsity B
+ oys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:975:7779846@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261211T034500
+DTEND;TZID=America/New_York:20261211T054500
+SUMMARY:Baltimore Polytechnic Institute vs Boys Latin School of Maryland 
+ (Varsity Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Home - 3:45 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:975:7692773@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261217T154500
+DTEND;TZID=America/New_York:20261217T174500
+SUMMARY:Baltimore Polytechnic Institute at Milford Mill Academy (Varsity 
+ Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:975:7692774@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270106T154500
+DTEND;TZID=America/New_York:20270106T174500
+SUMMARY:Baltimore Polytechnic Institute at Mergenthaler Vocational-Techni
+ cal High School (Varsity Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:974:7779877@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270113T154500
+DTEND;TZID=America/New_York:20270113T174500
+SUMMARY:Baltimore City College at Baltimore Polytechnic Institute (Varsit
+ y Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:975:7779877@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270113T154500
+DTEND;TZID=America/New_York:20270113T174500
+SUMMARY:Baltimore Polytechnic Institute vs New Town High School (Varsity 
+ Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:975:7692776@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270120T154500
+DTEND;TZID=America/New_York:20270120T174500
+SUMMARY:Baltimore Polytechnic Institute at Academy for College and Career
+  Exploration (ACCE) (Varsity Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:975:7780137@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270122T154500
+DTEND;TZID=America/New_York:20270122T174500
+SUMMARY:Baltimore Polytechnic Institute vs Wilde Lake High School (Varsit
+ y Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:975:7692778@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270127T154500
+DTEND;TZID=America/New_York:20270127T174500
+SUMMARY:Baltimore Polytechnic Institute at Paul Laurence Dunbar High Scho
+ ol (Varsity Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:975:7692779@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270203T154500
+DTEND;TZID=America/New_York:20270203T174500
+SUMMARY:Baltimore Polytechnic Institute vs Edmondson-Westside High School
+  (Varsity Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:975:7780205@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270204T154500
+DTEND;TZID=America/New_York:20270204T174500
+SUMMARY:Baltimore Polytechnic Institute at Bel Air High School (Varsity B
+ oys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Away - 3:45 PM
+END:VEVENT
+END:VCALENDAR

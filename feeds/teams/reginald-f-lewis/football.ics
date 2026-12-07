@@ -1,0 +1,143 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AthlitIQ//Baltimore City Schools Athletics//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Baltimore City Schools Athletics — Reginald F. Lewis High Sc
+ hool Football
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ds:4671:7589737@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260821T180000
+DTEND;TZID=America/New_York:20260821T200000
+SUMMARY:Reginald F. Lewis High School at Saint Johnâ€™s Catholic Prep (Va
+ rsity Boys Football)
+DESCRIPTION:Varsity Boys Football - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:4671:7341987@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260828T154500
+DTEND;TZID=America/New_York:20260828T174500
+SUMMARY:Reginald F. Lewis High School vs Loch Raven High School (Varsity 
+ Boys Football)
+DESCRIPTION:Varsity Boys Football - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:4672:7589713@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260904T154500
+DTEND;TZID=America/New_York:20260904T174500
+SUMMARY:Digital Harbor High School at Reginald F. Lewis High School (Vars
+ ity Boys Football)
+DESCRIPTION:Varsity Boys Football - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:4671:7589748@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260910T154500
+DTEND;TZID=America/New_York:20260910T174500
+SUMMARY:Reginald F. Lewis High School at Central High School (Varsity Boy
+ s Football)
+DESCRIPTION:Varsity Boys Football - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:41846:7586091@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260918T154500
+DTEND;TZID=America/New_York:20260918T174500
+SUMMARY:Green Street Academy vs Reginald F. Lewis High School (Varsity Bo
+ ys Football)
+DESCRIPTION:Varsity Boys Football - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1031:7586119@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260925T154500
+DTEND;TZID=America/New_York:20260925T174500
+SUMMARY:Edmondson-Westside High School at Reginald F. Lewis High School (
+ Varsity Boys Football)
+DESCRIPTION:Varsity Boys Football - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1044:7586067@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261003T130000
+DTEND;TZID=America/New_York:20261003T150000
+SUMMARY:Frederick Douglass High School vs Reginald F. Lewis High School (
+ Varsity Boys Football)
+DESCRIPTION:Varsity Boys Football - Home - 1:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1149:7586120@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261009T154500
+DTEND;TZID=America/New_York:20261009T174500
+SUMMARY:Patterson High School at Reginald F. Lewis High School (Varsity B
+ oys Football)
+DESCRIPTION:Varsity Boys Football - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1003:7586047@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261015T154500
+DTEND;TZID=America/New_York:20261015T174500
+SUMMARY:Carver Vocational-Technical High School vs Reginald F. Lewis High
+  School (Varsity Boys Football)
+DESCRIPTION:Varsity Boys Football - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39438:7589742@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261023T150000
+DTEND;TZID=America/New_York:20261023T170000
+SUMMARY:REACH Lake Clifton at Reginald F. Lewis High School (Varsity Boys
+  Football)
+DESCRIPTION:Varsity Boys Football - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:4671:7589742@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261023T150000
+DTEND;TZID=America/New_York:20261023T170000
+SUMMARY:Reginald F. Lewis High School vs REACH Lake Clifton (Varsity Boys
+  Football)
+DESCRIPTION:Varsity Boys Football - Home - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39203:7586118@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261030T150000
+DTEND;TZID=America/New_York:20261030T170000
+SUMMARY:Benjamin Franklin High School at Reginald F. Lewis High School (V
+ arsity Boys Football)
+DESCRIPTION:Varsity Boys Football - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:4671:7586118@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261030T150000
+DTEND;TZID=America/New_York:20261030T170000
+SUMMARY:Reginald F. Lewis High School vs Ben Franklin @ Masonville Cove (
+ Varsity Boys Football)
+DESCRIPTION:Varsity Boys Football - Home - 3:00 PM
+END:VEVENT
+END:VCALENDAR
