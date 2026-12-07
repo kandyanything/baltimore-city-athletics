@@ -13,7 +13,7 @@
     radial-gradient(60% 90% at 80% 20%, rgba(47, 95, 208, .35), transparent 60%),
     radial-gradient(45% 80% at 5% 95%, rgba(200, 16, 46, .25), transparent 60%),
     linear-gradient(160deg, var(--navy), var(--void) 80%); }
-.hero .slides:empty ~ .blade { opacity: .5; }
+.hero .slides:empty ~ .blade { opacity: .14; }
 
 /* link cards: a titled group of outbound links */
 .link-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; }
@@ -51,3 +51,8 @@
 .section-head p.lede { color: var(--ink-2); max-width: 62ch; margin-top: 10px; }
 .footer-brand p { line-height: 1.6; }
 .footer-bottom a { color: inherit; }
+
+/* keep the two-word brand and menu labels on one line */
+.brand-abbr { white-space: nowrap; }
+.nav > li > a { white-space: nowrap; }
+@media (max-width: 640px) { .utility .counties span + span { display: none; } }

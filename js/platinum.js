@@ -89,7 +89,7 @@
       ['calendar.html', 'Full Season', 'Search by sport, school or level'],
       ['feeds/all.ics', 'Subscribe (.ics)', 'Add to your calendar']
     ] },
-    { label: 'Health & Safety', href: 'health.html', children: [
+    { label: 'Health', href: 'health.html', children: [
       ['health.html#trainers', 'Athletic Trainers', 'Who covers each school'],
       ['health.html#forms', 'Health & Safety Forms', 'Physicals and concussion clearance'],
       ['health.html#community', 'Sports Medicine Resources', 'Walk-in and referral clinics'],
@@ -676,9 +676,9 @@
         var rows = d.members.filter(function (m) { return !state.qs || (m.name + ' ' + m.short + ' ' + (m.trainer || '')).toLowerCase().indexOf(state.qs) >= 0; });
         if (opts.limit) rows = rows.slice(0, opts.limit);
         root.innerHTML = rows.length ? rows.map(function (m) {
-          return '<article class="school-card"><div class="crest"><img src="' + m.logo + '" alt="" loading="lazy"></div><div><h3>' + esc(m.name) + '</h3><div class="county">Baltimore City</div>' +
+          return '<article class="school-card"><div class="crest"><img src="' + m.logo + '" alt="" loading="lazy"></div><div><h3>' + esc(m.name) + '</h3>' +
             (m.trainer ? '<div class="ad"><span>Athletic Trainer</span><strong>' + esc(m.trainer) + '</strong></div>' : '') + '</div>' +
-            '<div class="links"><a class="btn btn--chrome btn--sm" href="' + esc(m.schedule || m.website) + '" target="_blank" rel="noopener">Schedule</a>' + (m.eap ? '<a class="btn btn--ghost btn--sm" href="' + esc(m.eap) + '" target="_blank" rel="noopener">Emergency Action Plan</a>' : '') + '</div></article>';
+            '<div class="links"><a class="btn btn--chrome btn--sm" href="' + esc(m.schedule || m.website) + '" target="_blank" rel="noopener">Schedule</a>' + (m.eap ? '<a class="btn btn--ghost btn--sm" href="' + esc(m.eap) + '" target="_blank" rel="noopener" title="Emergency Action Plan">EAP</a>' : '') + '</div></article>';
         }).join('') : '<div class="empty">No schools match</div>';
       }
       render();
