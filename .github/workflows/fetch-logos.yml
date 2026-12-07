@@ -1,0 +1,63 @@
+name: Fetch school logos
+
+# Downloads each school's crest from the current district athletics site into
+# images/logos/, using the list in scripts/logo-sources.json. Runs whenever that
+# list changes, or on demand. A logo that fails to download is reported and
+# skipped, so one bad link does not block the rest.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/logo-sources.json'
+      - '.github/workflows/fetch-logos.yml'
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Download logos
+        run: |
+          node -e "
+            const fs = require('fs');
+            const list = require('./scripts/logo-sources.json');
+            fs.mkdirSync('images/logos', { recursive: true });
+            (async () => {
+              let ok = 0;
+              for (const l of list) {
+                try {
+                  const r = await fetch(l.url, { headers: { 'User-Agent': 'Mozilla/5.0' } });
+                  if (!r.ok) throw new Error('HTTP ' + r.status);
+                  const buf = Buffer.from(await r.arrayBuffer());
+                  if (buf.length < 200) throw new Error('file too small');
+                  fs.writeFileSync('images/logos/' + l.file, buf);
+                  ok++; console.log('  ok    ' + l.file + '  ' + buf.length + ' bytes');
+                } catch (e) { console.log('  FAIL  ' + l.file + ': ' + e.message); }
+              }
+              console.log(ok + ' of ' + list.length + ' logos downloaded');
+              if (!ok) process.exit(1);
+            })();
+          "
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name  "city-schools-schedule-bot"
+          git config user.email "actions@github.com"
+          git add images/logos
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "Fetch school logos from the district site"
+          for attempt in 1 2 3; do
+            git push && exit 0
+            git fetch origin main
+            git rebase origin/main || { git rebase --abort || true; }
+          done
+          exit 1

@@ -1,0 +1,105 @@
+{
+  "conference": "Baltimore City Schools Athletics",
+  "schools": [
+    {
+      "name": "Academy for College and Career Exploration",
+      "short": "ACCE",
+      "slug": "acce"
+    },
+    {
+      "name": "Baltimore City College",
+      "short": "City College",
+      "slug": "baltimore-city-college"
+    },
+    {
+      "name": "Baltimore Polytechnic Institute",
+      "short": "Poly",
+      "slug": "baltimore-polytechnic"
+    },
+    {
+      "name": "Benjamin Franklin High School",
+      "short": "Ben Franklin",
+      "slug": "benjamin-franklin"
+    },
+    {
+      "name": "Carver Vocational-Technical High School",
+      "short": "Carver",
+      "slug": "carver"
+    },
+    {
+      "name": "City Neighbors High School",
+      "short": "City Neighbors",
+      "slug": "city-neighbors"
+    },
+    {
+      "name": "Coppin Academy",
+      "short": "Coppin Academy",
+      "slug": "coppin-academy"
+    },
+    {
+      "name": "Digital Harbor High School",
+      "short": "Digital Harbor",
+      "slug": "digital-harbor"
+    },
+    {
+      "name": "Edmondson-Westside High School",
+      "short": "Edmondson-Westside",
+      "slug": "edmondson-westside"
+    },
+    {
+      "name": "Forest Park High School",
+      "short": "Forest Park",
+      "slug": "forest-park"
+    },
+    {
+      "name": "Frederick Douglass High School",
+      "short": "Frederick Douglass",
+      "slug": "frederick-douglass"
+    },
+    {
+      "name": "Green Street Academy",
+      "short": "Green Street",
+      "slug": "green-street"
+    },
+    {
+      "name": "REACH Lake Clifton",
+      "short": "REACH Lake Clifton",
+      "slug": "reach-lake-clifton"
+    },
+    {
+      "name": "Mergenthaler Vocational-Technical High School",
+      "short": "Mervo",
+      "slug": "mergenthaler"
+    },
+    {
+      "name": "National Academy Foundation",
+      "short": "NAF",
+      "slug": "naf"
+    },
+    {
+      "name": "Patterson High School",
+      "short": "Patterson",
+      "slug": "patterson"
+    },
+    {
+      "name": "Paul Laurence Dunbar High School",
+      "short": "Dunbar",
+      "slug": "dunbar"
+    },
+    {
+      "name": "Reginald F. Lewis High School",
+      "short": "Reginald F. Lewis",
+      "slug": "reginald-f-lewis"
+    },
+    {
+      "name": "Southwestern Multi-Plex",
+      "short": "Southwestern",
+      "slug": "southwestern"
+    },
+    {
+      "name": "Western High School",
+      "short": "Western",
+      "slug": "western"
+    }
+  ]
+}

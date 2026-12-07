@@ -1,0 +1,53 @@
+/* City Schools additions to the Platinum template: a photo-free page hero
+   backdrop, and the card styles the Health & Safety, Resources and Middle
+   School pages use. */
+
+/* page hero without a photo: navy field, a crimson sweep and a faint skyline */
+.page-hero .bg--city { background:
+    radial-gradient(70% 120% at 85% 10%, rgba(47, 95, 208, .35), transparent 60%),
+    radial-gradient(50% 90% at 10% 100%, rgba(200, 16, 46, .22), transparent 60%),
+    linear-gradient(160deg, var(--navy), var(--void) 75%); }
+.page-hero .bg--city::after { content: ''; position: absolute; inset: auto 0 0 0; height: 46%; opacity: .16;
+  background: url("../images/skyline.svg") bottom center / auto 100% repeat-x; }
+.hero .slides:empty + .veil { background:
+    radial-gradient(60% 90% at 80% 20%, rgba(47, 95, 208, .35), transparent 60%),
+    radial-gradient(45% 80% at 5% 95%, rgba(200, 16, 46, .25), transparent 60%),
+    linear-gradient(160deg, var(--navy), var(--void) 80%); }
+.hero .slides:empty ~ .blade { opacity: .5; }
+
+/* link cards: a titled group of outbound links */
+.link-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; }
+.link-group { padding: 24px; border-radius: var(--r-lg); background: var(--g800); border: 1px solid var(--line); }
+.link-group h3 { font-family: var(--f-cond); font-weight: 700; font-size: 22px; text-transform: uppercase; letter-spacing: .04em; margin-bottom: 6px; }
+.link-group > p { color: var(--muted); font-size: 15px; margin-bottom: 12px; }
+.link-group ul { display: grid; gap: 2px; list-style: none; padding: 0; margin: 0; }
+.link-group a, .link-group .nolink { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 11px 0; border-top: 1px solid var(--line); color: var(--ink); text-decoration: none; font-weight: 500; }
+.link-group a::after { content: '↗'; color: var(--pt-3); flex: none; transition: transform .2s var(--ease); }
+.link-group a[href^="#"]::after, .link-group a[href$=".html"]::after { content: '→'; }
+.link-group a:hover { color: #fff; }
+.link-group a:hover::after { transform: translateX(3px); }
+.link-group .nolink { color: var(--muted); }
+.link-group .nolink small { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--pt-3); }
+
+/* athletic trainers */
+.trainer-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 12px; }
+.trainer { display: grid; grid-template-columns: 48px 1fr; gap: 14px; align-items: center; padding: 16px 18px; border-radius: var(--r-lg); background: var(--g800); border: 1px solid var(--line); }
+.trainer img { width: 48px; height: 48px; object-fit: contain; }
+.trainer .crest-blank { width: 48px; height: 48px; border-radius: 50%; background: var(--chrome-soft); border: 1px solid var(--line-strong); }
+.trainer strong { display: block; font-family: var(--f-cond); font-weight: 700; font-size: 20px; line-height: 1.15; }
+.trainer span { display: block; font-size: 13px; color: var(--muted); }
+.trainer em { font-style: normal; color: var(--ink-2); }
+
+/* dated sessions */
+.sessions { display: grid; gap: 12px; }
+.session { display: grid; grid-template-columns: 110px 1fr auto; gap: 20px; align-items: center; padding: 18px 22px; border-radius: var(--r-lg); background: var(--g800); border: 1px solid var(--line); }
+.session .d { font-family: var(--f-display); font-size: 40px; line-height: .9; }
+.session .d small { display: block; font-family: var(--f-cond); font-size: 13px; letter-spacing: .2em; color: var(--pt-3); }
+.session h3 { font-family: var(--f-cond); font-weight: 700; font-size: 21px; }
+.session p { color: var(--muted); font-size: 15px; }
+@media (max-width: 640px) { .session { grid-template-columns: 80px 1fr; } .session .btn { grid-column: 1 / -1; justify-self: start; } }
+
+.note { font-size: 14px; color: var(--muted); margin-top: 18px; }
+.section-head p.lede { color: var(--ink-2); max-width: 62ch; margin-top: 10px; }
+.footer-brand p { line-height: 1.6; }
+.footer-bottom a { color: inherit; }

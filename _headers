@@ -1,0 +1,18 @@
+/data/schedule/*
+  Cache-Control: public, max-age=1800
+
+/feeds/all.ics
+  Content-Type: text/calendar; charset=utf-8
+  Cache-Control: public, max-age=1800
+
+/feeds/schools/*.ics
+  Content-Type: text/calendar; charset=utf-8
+
+/feeds/sports/*.ics
+  Content-Type: text/calendar; charset=utf-8
+
+/feeds/teams/*
+  Content-Type: text/calendar; charset=utf-8
+
+/feeds/rss.xml
+  Content-Type: application/rss+xml; charset=utf-8

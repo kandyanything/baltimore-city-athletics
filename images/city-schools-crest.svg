@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="City Schools Athletics crest">
+  <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#9aa2ae"/><stop offset=".55" stop-color="#f4f6f9"/><stop offset="1" stop-color="#6f7784"/></linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b3c86"/><stop offset="1" stop-color="#0b1a3a"/></linearGradient>
+  </defs>
+  <path d="M60 4 L108 18 V58 C108 86 88 104 60 116 C32 104 12 86 12 58 V18 Z" fill="url(#rim)"/>
+  <path d="M60 10 L102 22 V58 C102 82 84 98 60 109 C36 98 18 82 18 58 V22 Z" fill="url(#field)"/>
+  <path d="M18 44 H102 V56 H18 Z" fill="#c8102e"/>
+  <g fill="#ffffff" opacity=".9">
+    <rect x="30" y="30" width="6" height="14"/><rect x="39" y="25" width="7" height="19"/><rect x="49" y="18" width="5" height="26"/><rect x="51" y="13" width="1.5" height="6"/>
+    <rect x="57" y="27" width="8" height="17"/><rect x="68" y="22" width="6" height="22"/><rect x="77" y="29" width="7" height="15"/><rect x="86" y="33" width="5" height="11"/>
+  </g>
+  <text x="60" y="54" text-anchor="middle" font-family="'Bebas Neue','Barlow Condensed',Impact,sans-serif" font-size="11" letter-spacing="1.5" fill="#ffffff">BALTIMORE</text>
+  <text x="60" y="88" text-anchor="middle" font-family="'Bebas Neue','Barlow Condensed',Impact,sans-serif" font-size="30" fill="url(#rim)">CITY</text>
+  <text x="60" y="100" text-anchor="middle" font-family="'Barlow Condensed',Arial,sans-serif" font-weight="700" font-size="8" letter-spacing="2" fill="#ffffff">ATHLETICS</text>
+</svg>

@@ -1,0 +1,73 @@
+name: Rebuild City Schools schedule
+
+# Pulls every City Schools high school program's games from DigitalSports and
+# publishes them as data/schedule/ (month files, the 8-day upcoming window and
+# the index) plus calendar feeds under feeds/.
+on:
+  schedule:
+    - cron: '0 0,3,6,9,12,15,18,21 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/ds-schools.json'
+      - 'scripts/build-schedule.js'
+      - 'scripts/split-schedule.js'
+      - 'scripts/school-logos.js'
+      - '.github/workflows/schedule.yml'
+
+concurrency:
+  group: schedule-rebuild
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Snapshot the current schedule
+        run: cp data/schedule.json /tmp/previous-schedule.json || echo "no previous build"
+
+      - name: Fetch every school
+        run: node scripts/build-schedule.js
+
+      - name: Sanity check
+        run: node scripts/check-schedule.js /tmp/previous-schedule.json
+
+      - name: Split into per-month files and feeds
+        run: |
+          node scripts/split-schedule.js
+          node scripts/build-feeds.js
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name  "city-schools-schedule-bot"
+          git config user.email "actions@github.com"
+          git add data/schedule.json data/schedule/ feeds
+          if git diff --cached --quiet; then
+            echo "no change - nothing to publish"
+            exit 0
+          fi
+          GAMES=$(node -e "console.log(require('./data/schedule.json').counts.deduped)")
+          DATES=$(node -e "console.log(require('./data/schedule.json').counts.dates)")
+          git commit -m "Schedule rebuild: ${GAMES} games across ${DATES} dates"
+          for attempt in 1 2 3; do
+            if git push; then
+              echo "pushed on attempt $attempt"
+              exit 0
+            fi
+            echo "push rejected - rebasing onto origin/main and retrying"
+            git fetch origin main
+            git rebase -X theirs origin/main || { git rebase --abort || true; }
+          done
+          echo "could not push after 3 attempts"
+          exit 1

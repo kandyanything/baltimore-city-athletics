@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>This Week · City Schools Athletics</title>
+<meta name="description" content="Seven days of City Schools high school athletics, every school and every level.">
+<meta name="theme-color" content="#06070a">
+<link rel="icon" href="images/city-schools-crest.svg" type="image/svg+xml">
+<meta property="og:title" content="This Week · City Schools Athletics">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/platinum.css">
+<link rel="stylesheet" href="css/partners.css">
+<link rel="stylesheet" href="css/city.css">
+</head>
+<body>
+
+<section class="page-hero">
+  <div class="bg bg--city"></div><div class="veil"></div>
+  <div class="wrap">
+    <span class="eyebrow">Citywide Schedule</span>
+    <h1 class="display">This <span class="chrome-text">Week</span></h1>
+    <p>Seven days of City Schools competition, refreshed every three hours from all twenty schools. Pick a day, narrow by sport or school, and switch between varsity and every level.</p>
+    <div class="hero-ctas" style="margin-top:26px"><a class="btn btn--chrome" href="calendar.html">Season calendar <span class="arrow">→</span></a><a class="btn btn--ghost" href="feeds/all.ics">Subscribe (.ics)</a></div>
+  </div>
+</section>
+
+<section class="section section--tight" id="schedule">
+  <div class="wrap">
+    <div class="sched-days" role="tablist"></div>
+    <div class="sched-filters"></div>
+    <h2 class="cond sched-daylabel" style="font-size:22px;font-weight:700;margin-bottom:14px;color:var(--pt-3)"></h2>
+    <div class="game-list"></div>
+  </div>
+</section>
+
+<script src="js/platinum.js"></script>
+<script src="js/partners.js"></script>
+<script>PT.init('schedule', [function () { PT.schedule({ schoolFilter: true, sports: 12 }); }]);</script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+{
+  "_comment": "Baltimore City Public Schools high school athletic programs. 'logo' files are pulled from the current district site by .github/workflows/fetch-logos.yml. 'eap' is the school's Emergency Action Plan. 'trainer' is the school's athletic trainer from the Meet your Athletic Trainer page.",
+  "conference": "Baltimore City Public Schools Interscholastic Athletics",
+  "abbr": "City Schools",
+  "tagline": "Interscholastic Athletics",
+  "members": [
+    {
+      "name": "Academy for College and Career Exploration",
+      "short": "ACCE",
+      "slug": "acce",
+      "logo": "images/logos/acce.png",
+      "website": "https://acceathletics.digitalsports.com/",
+      "schedule": "https://acceathletics.digitalsports.com/pages/calendar/schedule.php",
+      "eap": "https://drive.google.com/file/d/1BLPyIo3vlTbShScUnouSZTmUYwGY9xvl/view",
+      "trainer": "Nathalie Elliott"
+    },
+    {
+      "name": "Baltimore City College",
+      "short": "City College",
+      "slug": "baltimore-city-college",
+      "logo": "images/logos/baltimore-city-college.png",
+      "website": "https://baltimorecitycollegeathletics.digitalsports.com/",
+      "schedule": "https://baltimorecitycollegeathletics.digitalsports.com/pages/calendar/schedule.php",
+      "eap": "https://drive.google.com/file/d/15iNgxZ6MsZ23t46ic8poNXm-FiBBjroH/view",
+      "trainer": "Michael Cannon"
+    },
+    {
+      "name": "Baltimore Polytechnic Institute",
+      "short": "Poly",
+      "slug": "baltimore-polytechnic",
+      "logo": "images/logos/baltimore-polytechnic.png",
+      "website": "https://bpiathletics.digitalsports.com/",
+      "schedule": "https://bpiathletics.digitalsports.com/pages/calendar/schedule.php",
+      "eap": "https://drive.google.com/file/d/1vGJoTSA3ugG-8svCcUKTfWhFWXvqlzeA/view",
+      "trainer": "Michael Stant"
+    },
+    {
+      "name": "Benjamin Franklin High School",
+      "short": "Ben Franklin",
+      "slug": "benjamin-franklin",
+      "logo": "images/logos/benjamin-franklin.png",
+      "website": "https://bayhawksathletics.digitalsports.com/",
+      "schedule": "https://bayhawksathletics.digitalsports.com/pages/calendar/schedule.php",
+      "eap": "https://drive.google.com/file/d/1U-PE-lTg2guakLwbzRgJ-iueOKNLNVhm/view",
+      "trainer": "Umar Favors"
+    },
+    {
+      "name": "Carver Vocational-Technical High School",
+      "short": "Carver",
+      "slug": "carver",
+      "logo": "images/logos/carver.png",
+      "website": "https://carvervoctechathletics.digitalsports.com/",
+      "schedule": "https://carvervoctechathletics.digitalsports.com/pages/calendar/schedule.php",
+      "eap": "https://drive.google.com/file/d/1hieCEIol8qQSrtZvq4IooaUki369OPiU/view",
+      "trainer": "Nathan Cooper"
+    },
+    {
+      "name": "City Neighbors High School",
+      "short": "City Neighbors",
+      "slug": "city-neighbors",
+      "logo": "images/logos/city-neighbors.png",
+      "website": "https://cityneighborslionsathletics.digitalsports.com/",
+      "schedule": "https://cityneighborslionsathletics.digitalsports.com/pages/calendar/schedule.php",
+      "eap": "https://drive.google.com/file/d/1HdyOfF7Mzu8B0lbnudwX1qt7kw7RNSvg/view"
+    },
+    {
+      "name": "Coppin Academy",
+      "short": "Coppin Academy",
+      "slug": "coppin-academy",
+      "logo": "images/logos/coppin-academy.jpg",
+      "website": "https://coppinacademyeagles.digitalsports.com/",
+      "schedule": "https://coppinacademyeagles.digitalsports.com/pages/calendar/schedule.php",
+      "eap": "https://drive.google.com/file/d/1d5g9JmibJKpwWFVc45VbWRc0Zh8_kiai/view"
+    },
+    {
+      "name": "Digital Harbor High School",
+      "short": "Digital Harbor",
+      "slug": "digital-harbor",
+      "logo": "images/logos/digital-harbor.png",
+      "website": "https://digitalharborathletics.digitalsports.com/",
+      "schedule": "https://digitalharborathletics.digitalsports.com/pages/calendar/schedule.php",
+      "eap": "https://drive.google.com/file/d/1QWVQYEmCOFo1Ov3o2aSpDbMjCEF4CRiY/view",
+      "trainer": "Jimmy Lee"
+    },
+    {
+      "name": "Edmondson-Westside High School",
+      "short": "Edmondson-Westside",
+      "slug": "edmondson-westside",
+      "logo": "images/logos/edmondson-westside.png",
+      "website": "https://edmondsonwestsideathletics.digitalsports.com/",
+      "schedule": "https://edmondsonwestsideathletics.digitalsports.com/pages/calendar/schedule.php",
+      "eap": "https://drive.google.com/file/d/1b_QUO664QpFH6RpNZ64pc0kJLYpLlhrU/view",
+      "trainer": "Niya Burrows"
+    },
+    {
+      "name": "Forest Park High School",
+      "short": "Forest Park",
+      "slug": "forest-park",
+      "logo": "images/logos/forest-park.png",
+      "website": "https://forestparkforesters.digitalsports.com/",
+      "schedule": "https://forestparkforesters.digitalsports.com/pages/calendar/schedule.php",
+      "eap": "https://drive.google.com/file/d/10WMJOvuhTnYmODITasM-muqX2BClVVwY/view",
+      "trainer": "Conor Trainor"
+    },
+    {
+      "name": "Frederick Douglass High School",
+      "short": "Frederick Douglass",
+      "slug": "frederick-douglass",
+      "logo": "images/logos/frederick-douglass.png",
+      "website": "https://dougnationathletics.digitalsports.com/",
+      "schedule": "https://dougnationathletics.digitalsports.com/pages/calendar/schedule.php",
+      "eap": "https://drive.google.com/file/d/1-xVKUxpZzsapW6z2XSQjCPEb2o2_UUDv/view",
+      "trainer": "Kina Ingram"
+    },
+    {
+      "name": "Green Street Academy",
+      "short": "Green Street",
+      "slug": "green-street",
+      "logo": "images/logos/green-street.png",
+      "website": "https://greenstreetchargers.digitalsports.com/",
+      "schedule": "https://greenstreetchargers.digitalsports.com/pages/calendar/schedule.php",
+      "eap": "https://drive.google.com/file/d/1X_2AlJEVrSIkUS0v8XqoRSoBVuXuKWnW/view",
+      "trainer": "Daquane Ellington"
+    },
+    {
+      "name": "REACH Lake Clifton",
+      "short": "REACH Lake Clifton",
+      "slug": "reach-lake-clifton",
+      "logo": "images/logos/reach-lake-clifton.png",
+      "website": "https://reachlakecliftonathletics.digitalsports.com/",
+      "schedule": "https://reachlakecliftonathletics.digitalsports.com/pages/calendar/schedule.php",
+      "eap": "https://drive.google.com/file/d/16u2TrrFun58m4PSW7dXoMu_OhLkRu60C/view",
+      "trainer": "Andrew Wesdock"
+    },
+    {
+      "name": "Mergenthaler Vocational-Technical High School",
+      "short": "Mervo",
+      "slug": "mergenthaler",
+      "logo": "images/logos/mergenthaler.png",
+      "website": "https://mergenthalerathletics.digitalsports.com/",
+      "schedule": "https://mergenthalerathletics.digitalsports.com/pages/calendar/schedule.php",
+      "eap": "https://drive.google.com/file/d/1Y1S2kJ-yBks8AIgdlqltlJTPUkMS98H-/view",
+      "trainer": "Caroline Siebens"
+    },
+    {
+      "name": "National Academy Foundation",
+      "short": "NAF",
+      "slug": "naf",
+      "logo": "images/logos/naf.png",
+      "website": "https://nafeagles.digitalsports.com/",
+      "schedule": "https://nafeagles.digitalsports.com/pages/calendar/schedule.php",
+      "eap": "https://drive.google.com/file/d/1vbOE_-ua8677740UHx1M-B5MMiwigEAx/view",
+      "trainer": "Alexandria Temple"
+    },
+    {
+      "name": "Patterson High School",
+      "short": "Patterson",
+      "slug": "patterson",
+      "logo": "images/logos/patterson.png",
+      "website": "https://pattersonathletics.digitalsports.com/",
+      "schedule": "https://pattersonathletics.digitalsports.com/pages/calendar/schedule.php",
+      "eap": "https://drive.google.com/file/d/1KQCnI5_6N464y173I0kyKUJEG6gLQeEa/view",
+      "trainer": "Chimere' Sterling"
+    },
+    {
+      "name": "Paul Laurence Dunbar High School",
+      "short": "Dunbar",
+      "slug": "dunbar",
+      "logo": "images/logos/dunbar.png",
+      "website": "https://paullaurencedunbarathletics.digitalsports.com/",
+      "schedule": "https://paullaurencedunbarathletics.digitalsports.com/pages/calendar/schedule.php",
+      "eap": "https://drive.google.com/file/d/1_5F2jxwTkz2Vdne9v8LYYl85IWiBCJFB/view",
+      "trainer": "Aisha Russell"
+    },
+    {
+      "name": "Reginald F. Lewis High School",
+      "short": "Reginald F. Lewis",
+      "slug": "reginald-f-lewis",
+      "logo": "images/logos/reginald-f-lewis.png",
+      "website": "https://lewisfalconsathletics.digitalsports.com/",
+      "schedule": "https://lewisfalconsathletics.digitalsports.com/pages/calendar/schedule.php",
+      "eap": "https://drive.google.com/file/d/1Y7nExVW-8ObJFdMFsJtQXzOmTnR_BWUh/view",
+      "trainer": "Ashanti Crawford"
+    },
+    {
+      "name": "Southwestern Multi-Plex",
+      "short": "Southwestern",
+      "slug": "southwestern",
+      "logo": "images/logos/southwestern.png",
+      "website": "https://southwesternsabers.digitalsports.com/",
+      "schedule": "https://southwesternsabers.digitalsports.com/pages/calendar/schedule.php",
+      "eap": "https://drive.google.com/file/d/1pDGjENpJU_LTNERLG0yoVQPY4AJzxh7a/view",
+      "trainer": "Alexandria Temple"
+    },
+    {
+      "name": "Western High School",
+      "short": "Western",
+      "slug": "western",
+      "logo": "images/logos/western.png",
+      "website": "https://westerndovesports.digitalsports.com/",
+      "schedule": "https://westerndovesports.digitalsports.com/pages/calendar/schedule.php",
+      "eap": "https://drive.google.com/file/d/1OfGW24RgK1KuPd_7Yi-HJSp4V6Xc3fhE/view",
+      "trainer": "Sarah Quinn"
+    }
+  ]
+}

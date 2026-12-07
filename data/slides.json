@@ -1,0 +1,5 @@
+{
+  "_comment": "Hero photo slider. Each slide needs 'image' (a path under images/, landscape, roughly 2000x800 or wider) and 'alt'. While this list is empty the hero shows its plain gradient, so add City Schools photos here when they arrive.",
+  "intervalMs": 5000,
+  "slides": []
+}
