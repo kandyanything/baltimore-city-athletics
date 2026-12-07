@@ -651,11 +651,19 @@
   /* ---------- leadership ---------- */
   PT.leaders = function () {
     var root = q('.leaders'); if (!root) return;
+    var full = root.classList.contains('leaders--full');
     Promise.all([load('data/leadership.json'), membersP]).then(function (res) {
       var list = res[0].leadership || res[0].leaders || [], M = res[1];
       root.innerHTML = list.map(function (l) {
         var m = M.find(l.school);
-        return '<div class="leader"><span class="role">' + esc(l.role) + '</span><span class="name">' + esc(l.name) + '</span>' + (l.school ? '<span class="school">' + (m ? '<img src="' + m.logo + '" alt="">' : '') + esc(m ? m.short : l.school) + '</span>' : '<span class="school">Office of Interscholastic Athletics</span>') + '</div>';
+        var where = l.school ? '<span class="school">' + (m ? '<img src="' + m.logo + '" alt="">' : '') + esc(m ? m.short : l.school) + '</span>' : '';
+        var photo = l.photo ? '<div class="leader-photo"><img src="' + esc(l.photo) + '" alt="' + esc(l.name) + '" loading="lazy" width="480" height="600"></div>' : '';
+        var creds = l.credentials ? '<span class="creds">' + esc(l.credentials) + '</span>' : '';
+        var edu = full && l.education && l.education.length ? '<ul class="edu">' + l.education.map(function (e) {
+          var k = e.indexOf(':');
+          return '<li>' + (k > 0 ? '<b>' + esc(e.slice(0, k)) + '</b>' + esc(e.slice(k + 1)) : esc(e)) + '</li>';
+        }).join('') + '</ul>' : '';
+        return '<article class="leader' + (l.photo ? ' leader--photo' : '') + '">' + photo + '<div class="leader-body"><span class="role">' + esc(l.role) + '</span><span class="name">' + esc(l.name) + '</span>' + creds + where + edu + '</div></article>';
       }).join('');
     });
   };

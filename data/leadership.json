@@ -1,39 +1,81 @@
 {
-  "_comment": "Office of Interscholastic Athletics staff, from the Meet the Team page. Name and title only - no email or phone, because this file is served publicly. Order follows the district's page.",
+  "_comment": "Office of Interscholastic Athletics staff for Meet the Team. Name, title, credentials, education and photo only - no email or phone, because this file is served publicly. Photos are 480x600 portraits in images/staff/.",
   "leadership": [
     {
-      "role": "Director of Athletics",
       "name": "Tiffany N. Byrd",
+      "prefix": "Ms.",
+      "role": "Director of Athletics",
+      "credentials": "M.Ed., RAA",
+      "photo": "images/staff/tiffany-byrd.jpg",
+      "education": [
+        "Goucher College: Master of Education, Athletic Program Leadership and Administration",
+        "Morgan State University: Bachelor of Science, Physical Education; Sport Administration"
+      ],
       "school": ""
     },
     {
-      "role": "Coordinator of Athletics",
       "name": "Tonisha R. Montgomery",
+      "prefix": "Ms.",
+      "role": "Coordinator of Athletics",
+      "credentials": "M.Ed., CMAA",
+      "photo": "images/staff/tonisha-montgomery.jpg",
+      "education": [
+        "Goucher College: Master of Education, Athletic Program Leadership and Administration; School Improvement Leadership",
+        "Kent State University: Bachelor of Science, Physical Education; Teacher Certification"
+      ],
       "school": ""
     },
     {
-      "role": "Manager, Athletics Health & Safety",
       "name": "Allison Hammond",
+      "role": "Manager, Athletics Health & Safety",
+      "credentials": "MS, LAT, ATC, RAA",
+      "photo": "images/staff/allison-hammond.jpg",
+      "education": [
+        "Ohio University: Master of Science, Athletic Administration",
+        "Towson University: Bachelor of Science, Athletic Training"
+      ],
       "school": ""
     },
     {
-      "role": "Educational Specialist II, MS Athletics",
       "name": "Miguel-Rikki Vincent",
+      "role": "Educational Specialist II, MS Athletics",
+      "credentials": "M.Ed., CAA",
+      "photo": "images/staff/miguel-rikki-vincent.jpg",
+      "education": [
+        "Goucher College: Master of Education, Athletic Leadership and Administration",
+        "Morgan State University: Bachelor of Science, Physical Education/Sports Administration"
+      ],
       "school": ""
     },
     {
-      "role": "Specialist III, MS Athletics",
       "name": "Vincent Campbell Jr.",
+      "role": "Specialist III, MS Athletics",
+      "credentials": "",
+      "photo": "images/staff/vincent-campbell-jr.jpg",
+      "education": [
+        "Towson University: Master of Science, Transformational Educational Leadership",
+        "Frostburg State University: Bachelor of Science, Health & Physical Education; Teacher Certification"
+      ],
       "school": ""
     },
     {
-      "role": "Specialist III, Athletics",
       "name": "William Banks",
+      "role": "Specialist III, Athletics",
+      "credentials": "",
+      "photo": "images/staff/william-banks.jpg",
+      "education": [
+        "Delaware State University: Bachelor of Science, Sport Management"
+      ],
       "school": ""
     },
     {
-      "role": "Transportation Assistant, Athletics",
       "name": "Gambrell Thurston II",
+      "role": "Transportation Assistant, Athletics",
+      "credentials": "",
+      "photo": "images/staff/gambrell-thurston-ii.jpg",
+      "education": [
+        "Morgan State University: Telecommunications"
+      ],
       "school": ""
     }
   ]

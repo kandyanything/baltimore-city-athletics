@@ -65,3 +65,18 @@
 .masthead.is-scrolled .brand--logo img { height: 60px; }
 @media (max-width: 640px) { .brand--logo img, .masthead.is-scrolled .brand--logo img { height: 44px; } }
 .footer-brand img.footer-logo { width: 220px; height: auto; }
+
+/* Meet the Team: portrait cards (compact on the homepage, with education on About) */
+.leader--photo { padding: 0; gap: 0; align-content: start; }
+.leader-photo { aspect-ratio: 4 / 5; overflow: hidden; background: #0b0d12; }
+.leader-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block; filter: saturate(.92); transition: transform .5s var(--ease), filter .5s var(--ease); }
+.leader--photo:hover .leader-photo img { transform: scale(1.04); filter: saturate(1); }
+.leader-body { display: grid; gap: 6px; padding: 16px 18px 20px; align-content: start; }
+.leader .creds { font-size: 13px; letter-spacing: .04em; color: var(--ink-2); }
+.leaders--full { grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 18px; }
+.leaders--full .leader-body { padding: 18px 20px 22px; }
+.leaders--full .name { font-size: 24px; }
+.leader .edu { list-style: none; padding: 12px 0 0; margin: 6px 0 0; border-top: 1px solid var(--line); display: grid; gap: 10px; }
+.leader .edu li { font-size: 13.5px; line-height: 1.45; color: var(--muted); }
+.leader .edu b { display: block; font-weight: 600; color: var(--ink); font-size: 14px; }
+@media (max-width: 640px) { .leaders:not(.leaders--full) .leader-body { padding: 12px 12px 14px; } .leaders:not(.leaders--full) .name { font-size: 18px; } }
