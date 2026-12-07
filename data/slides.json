@@ -4,47 +4,58 @@
   "slides": [
     {
       "image": "images/photos/ice-hockey.jpg",
-      "alt": "Ice hockey: Poly and City College battle for the puck"
+      "alt": "Ice hockey: Baltimore Polytechnic and Baltimore City College players chase the puck",
+      "position": "90% 35%"
     },
     {
       "image": "images/photos/boys-basketball.jpg",
-      "alt": "Boys basketball: City College drives against Dunbar"
+      "alt": "Boys basketball: Dunbar drives against Carver Vo-Tech",
+      "position": "41% 35%"
     },
     {
       "image": "images/photos/girls-basketball.jpg",
-      "alt": "Girls basketball: Poly brings the ball up against Dunbar"
+      "alt": "Girls basketball: Western brings the ball up against Frederick Douglass",
+      "position": "46% 35%"
     },
     {
       "image": "images/photos/boys-wrestling.jpg",
-      "alt": "Boys wrestling: City College and Poly square off"
+      "alt": "Boys wrestling: Mervo and Patterson square off",
+      "position": "79% 35%"
     },
     {
       "image": "images/photos/girls-wrestling.jpg",
-      "alt": "Girls wrestling: City College and Poly at the start of a match"
+      "alt": "Girls wrestling: Digital Harbor and Edmondson-Westside face off",
+      "position": "33% 35%"
     },
     {
       "image": "images/photos/boys-swimming.jpg",
-      "alt": "Boys swimming: a City College swimmer in the butterfly"
+      "alt": "Boys swimming: butterfly under Forest Park, Benjamin Franklin, Coppin Academy and ACCE banners",
+      "position": "55% 30%"
     },
     {
       "image": "images/photos/girls-swimming.jpg",
-      "alt": "Girls swimming: a Western swimmer comes up for air"
+      "alt": "Girls swimming: freestyle under Green Street Academy, National Academy Foundation and Reginald F. Lewis banners",
+      "position": "56% 40%"
     },
     {
       "image": "images/photos/boys-indoor-track.jpg",
-      "alt": "Boys indoor track: a City College hurdler clears the barrier"
+      "alt": "Boys indoor track: Southwestern, REACH Lake Clifton and City Neighbors runners",
+      "position": "52% 35%"
     },
     {
       "image": "images/photos/girls-indoor-track.jpg",
-      "alt": "Girls indoor track: Frederick Douglass and Patterson in the relay"
+      "alt": "Girls indoor track: Western, Digital Harbor and Forest Park runners",
+      "position": "56% 35%"
     },
     {
       "image": "images/photos/boys-fencing.jpg",
-      "alt": "Boys fencing: a City College fencer on guard"
+      "alt": "Boys fencing: Baltimore City College and Mervo fencers",
+      "position": "50% 40%"
     },
     {
       "image": "images/photos/girls-fencing.jpg",
-      "alt": "Girls fencing: a Poly fencer lunges"
+      "alt": "Girls fencing: Baltimore Polytechnic and Dunbar fencers",
+      "position": "50% 40%"
     }
   ]
 }

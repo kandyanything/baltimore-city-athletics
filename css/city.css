@@ -78,3 +78,6 @@
 .leader .edu li { font-size: 13.5px; line-height: 1.45; color: var(--muted); }
 .leader .edu b { display: block; font-weight: 600; color: var(--ink); font-size: 14px; }
 @media (max-width: 640px) { .leaders:not(.leaders--full) .leader-body { padding: 12px 12px 14px; } .leaders:not(.leaders--full) .name { font-size: 18px; } }
+
+/* hero photos sit back a little behind the headline and Next Up */
+.hero .slide img { filter: saturate(.85) brightness(.88); }
