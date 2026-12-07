@@ -117,7 +117,7 @@
         '<div class="u-links"><a href="https://max.dragonflyathletics.com/maxweb/max-cover/login?redirectUrl=%2Fmain" target="_blank" rel="noopener">DragonFly Registration</a><a href="health.html">Health &amp; Safety</a><a href="https://www.baltimorecityschools.org/" target="_blank" rel="noopener">City Schools</a><a href="feeds/all.ics">Subscribe</a></div>' +
       '</div></div>' +
       '<header class="masthead"><div class="wrap">' +
-        '<a class="brand" href="index.html" aria-label="City Schools Athletics home"><img src="images/city-schools-crest.svg" alt="City Schools Athletics crest" width="58" height="58"><span class="brand-text"><span class="brand-abbr chrome-text">City Schools</span><span class="brand-full">Interscholastic Athletics</span></span></a>' +
+        '<a class="brand brand--logo" href="index.html" aria-label="Baltimore City Public Schools Office of Interscholastic Athletics home"><img src="images/bcps-athletics-logo-light.png" alt="Baltimore City Public Schools, Office of Interscholastic Athletics" width="903" height="273"></a>' +
         '<ul class="nav" id="nav"></ul>' +
         '<div class="mast-actions">' +
           '<a class="btn btn--chrome btn--sm" href="calendar.html">Full Calendar <span class="arrow">→</span></a>' +
@@ -163,7 +163,7 @@
     var footer = el(
       '<footer class="footer"><div class="wrap">' +
         '<div class="footer-grid">' +
-          '<div class="footer-brand"><img src="images/city-schools-crest.svg" alt="City Schools Athletics crest"><p>Baltimore City Public Schools Office of Interscholastic Athletics<br>200 E. North Avenue, Baltimore, Maryland 21202<br>443.642.4184</p></div>' +
+          '<div class="footer-brand"><img class="footer-logo" src="images/bcps-athletics-logo-light.png" alt="Baltimore City Public Schools, Office of Interscholastic Athletics"><p>200 E. North Avenue, Baltimore, Maryland 21202<br>443.642.4184</p></div>' +
           '<div><h4>High Schools</h4><ul class="cols-2" data-schools="a"></ul></div>' +
           '<div><h4>&nbsp;</h4><ul data-schools="b"></ul></div>' +
           '<div><h4>Athletics</h4><ul><li><a href="about.html">Our Mission</a></li><li><a href="about.html#leadership">Meet the Team</a></li><li><a href="health.html">Health &amp; Safety</a></li><li><a href="resources.html">Coaches &amp; Athletes</a></li><li><a href="middle-school.html">Middle School</a></li><li><a href="https://www.baltimorecityschools.org/" target="_blank" rel="noopener">City Schools Main Site</a></li></ul></div>' +
