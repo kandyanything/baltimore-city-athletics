@@ -9,7 +9,7 @@ const LIST = raw.schools || raw;
 // A name reduced to a comparison key, applied the same way to roster names and
 // incoming schedule names so "Western" and "Western High School" agree.
 function norm(n) {
-    return String(n).toLowerCase().replace(/&/g, 'and')
+    return String(n).toLowerCase().replace(/\([^)]*\)/g, ' ').replace(/\s@\s.*$/, ' ').replace(/&/g, 'and')
         .replace(/\b(high|school|senior|the|of|at|baltimore|city schools|hs|h s)\b/g, ' ')
         .replace(/[^a-z0-9]/g, '');
 }
