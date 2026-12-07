@@ -1,5 +1,50 @@
 {
-  "_comment": "Hero photo slider. Each slide needs 'image' (a path under images/, landscape, roughly 2000x800 or wider) and 'alt'. While this list is empty the hero shows its plain gradient, so add City Schools photos here when they arrive.",
+  "_comment": "Hero photo slider: winter sports. Each slide needs 'image' (landscape, 1920x1080 or wider, under images/photos/) and 'alt'.",
   "intervalMs": 5000,
-  "slides": []
+  "slides": [
+    {
+      "image": "images/photos/ice-hockey.jpg",
+      "alt": "Ice hockey: Poly and City College battle for the puck"
+    },
+    {
+      "image": "images/photos/boys-basketball.jpg",
+      "alt": "Boys basketball: City College drives against Dunbar"
+    },
+    {
+      "image": "images/photos/girls-basketball.jpg",
+      "alt": "Girls basketball: Poly brings the ball up against Dunbar"
+    },
+    {
+      "image": "images/photos/boys-wrestling.jpg",
+      "alt": "Boys wrestling: City College and Poly square off"
+    },
+    {
+      "image": "images/photos/girls-wrestling.jpg",
+      "alt": "Girls wrestling: City College and Poly at the start of a match"
+    },
+    {
+      "image": "images/photos/boys-swimming.jpg",
+      "alt": "Boys swimming: a City College swimmer in the butterfly"
+    },
+    {
+      "image": "images/photos/girls-swimming.jpg",
+      "alt": "Girls swimming: a Western swimmer comes up for air"
+    },
+    {
+      "image": "images/photos/boys-indoor-track.jpg",
+      "alt": "Boys indoor track: a City College hurdler clears the barrier"
+    },
+    {
+      "image": "images/photos/girls-indoor-track.jpg",
+      "alt": "Girls indoor track: Frederick Douglass and Patterson in the relay"
+    },
+    {
+      "image": "images/photos/boys-fencing.jpg",
+      "alt": "Boys fencing: a City College fencer on guard"
+    },
+    {
+      "image": "images/photos/girls-fencing.jpg",
+      "alt": "Girls fencing: a Poly fencer lunges"
+    }
+  ]
 }
