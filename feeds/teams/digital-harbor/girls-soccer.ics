@@ -73,8 +73,8 @@ UID:ds:4672:7583830@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261005T154500
 DTEND;TZID=America/New_York:20261005T174500
-SUMMARY:Digital Harbor High School at Ben Franklin @ Masonville Cove (Var
- sity Girls Girls Soccer)
+SUMMARY:Digital Harbor High School at Benjamin Franklin High School (Vars
+ ity Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -82,8 +82,8 @@ UID:ds:4672:7583832@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261007T154500
 DTEND;TZID=America/New_York:20261007T174500
-SUMMARY:Digital Harbor High School at National Academy Foundation (NAF) (
- Varsity Girls Girls Soccer)
+SUMMARY:Digital Harbor High School at National Academy Foundation (Varsit
+ y Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

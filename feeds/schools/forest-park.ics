@@ -99,8 +99,8 @@ UID:ds:1038:7586279@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260909T154500
 DTEND;TZID=America/New_York:20260909T174500
-SUMMARY:Forest Park High School vs National Academy Foundation (NAF) (Var
- sity Girls Volleyball)
+SUMMARY:Forest Park High School vs National Academy Foundation (Varsity G
+ irls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -199,7 +199,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260917T154500
 DTEND;TZID=America/New_York:20260917T174500
 SUMMARY:Forest Park High School at Academy for College and Career Explora
- tion (ACCE) (Varsity Girls Flag Football)
+ tion (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -217,7 +217,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260918T154500
 DTEND;TZID=America/New_York:20260918T174500
 SUMMARY:Forest Park High School at Academy for College and Career Explora
- tion (ACCE) (Varsity Girls Volleyball)
+ tion (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -244,7 +244,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260918T171500
 DTEND;TZID=America/New_York:20260918T191500
 SUMMARY:Forest Park High School at Academy for College and Career Explora
- tion (ACCE) (Varsity Girls Volleyball)
+ tion (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -271,7 +271,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260922T170000
 DTEND;TZID=America/New_York:20260922T190000
 SUMMARY:Forest Park High School at Academy for College and Career Explora
- tion (ACCE) (Varsity Boys Boys Soccer)
+ tion (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -531,8 +531,8 @@ UID:ds:1038:7590557@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261008T154500
 DTEND;TZID=America/New_York:20261008T174500
-SUMMARY:Forest Park High School at Ben Franklin @ Masonville Cove (Varsit
- y Boys Boys Soccer)
+SUMMARY:Forest Park High School at Benjamin Franklin High School (Varsity
+  Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -603,8 +603,8 @@ UID:ds:1038:7590556@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261015T140000
 DTEND;TZID=America/New_York:20261015T160000
-SUMMARY:Forest Park High School at National Academy Foundation (NAF) (Var
- sity Boys Boys Soccer)
+SUMMARY:Forest Park High School at National Academy Foundation (Varsity B
+ oys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -658,7 +658,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261020T154500
 DTEND;TZID=America/New_York:20261020T174500
 SUMMARY:Forest Park High School at Academy for College and Career Explora
- tion (ACCE) (Varsity Boys Boys Soccer)
+ tion (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1027,7 +1027,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T154500
 DTEND;TZID=America/New_York:20270120T174500
 SUMMARY:Forest Park High School at Academy for College and Career Explora
- tion (ACCE) (Varsity Boys Wrestling)
+ tion (Varsity Boys Wrestling)
 DESCRIPTION:Varsity Boys Wrestling - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

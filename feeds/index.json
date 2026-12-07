@@ -1,6 +1,6 @@
 {
   "conference": "Baltimore City Schools Athletics",
-  "generated": "2026-12-07T17:15:51.685Z",
+  "generated": "2026-12-07T17:28:37.936Z",
   "all": "feeds/all.ics",
   "rss": "feeds/rss.xml",
   "teams": "feeds/teams.json",
@@ -10,7 +10,7 @@
       "slug": "acce",
       "path": "feeds/schools/acce.ics",
       "rss": "feeds/schools/acce.xml",
-      "games": 67
+      "games": 120
     },
     {
       "name": "Baltimore City College",
@@ -31,7 +31,7 @@
       "slug": "benjamin-franklin",
       "path": "feeds/schools/benjamin-franklin.ics",
       "rss": "feeds/schools/benjamin-franklin.xml",
-      "games": 74
+      "games": 131
     },
     {
       "name": "Carver Vocational-Technical High School",
@@ -108,7 +108,7 @@
       "slug": "naf",
       "path": "feeds/schools/naf.ics",
       "rss": "feeds/schools/naf.xml",
-      "games": 63
+      "games": 118
     },
     {
       "name": "Patterson High School",

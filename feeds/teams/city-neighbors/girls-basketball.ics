@@ -37,8 +37,8 @@ UID:ds:41571:7793176@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T154500
 DTEND;TZID=America/New_York:20261222T174500
-SUMMARY:City Neighbors High School at National Academy Foundation (NAF) (
- Varsity Girls Girls Basketball)
+SUMMARY:City Neighbors High School at National Academy Foundation (Varsit
+ y Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -92,7 +92,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T154500
 DTEND;TZID=America/New_York:20270111T174500
 SUMMARY:City Neighbors High School at Academy for College and Career Expl
- oration (ACCE) (Varsity Girls Girls Basketball)
+ oration (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -146,7 +146,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T154500
 DTEND;TZID=America/New_York:20270126T174500
 SUMMARY:City Neighbors High School at Academy for College and Career Expl
- oration (ACCE) (Varsity Girls Girls Basketball)
+ oration (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -154,8 +154,8 @@ UID:ds:41571:7793272@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270202T154500
 DTEND;TZID=America/New_York:20270202T174500
-SUMMARY:City Neighbors High School at National Academy Foundation (NAF) (
- Varsity Girls Girls Basketball)
+SUMMARY:City Neighbors High School at National Academy Foundation (Varsit
+ y Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -181,8 +181,8 @@ UID:ds:41571:7793283@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270204T154500
 DTEND;TZID=America/New_York:20270204T174500
-SUMMARY:City Neighbors High School at Ben Franklin @ Masonville Cove (Var
- sity Girls Girls Basketball)
+SUMMARY:City Neighbors High School at Benjamin Franklin High School (Vars
+ ity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

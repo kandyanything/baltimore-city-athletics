@@ -42,6 +42,15 @@ SUMMARY:Academy for College and Career Exploration vs Forest Park High Sc
 DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:1038:7586369@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260917T154500
+DTEND;TZID=America/New_York:20260917T174500
+SUMMARY:Forest Park High School at Academy for College and Career Explora
+ tion (Varsity Girls Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:38229:7586345@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260922T154500
@@ -49,6 +58,15 @@ DTEND;TZID=America/New_York:20260922T174500
 SUMMARY:Academy for College and Career Exploration at Mergenthaler Vocati
  onal-Technical High School (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1108:7586345@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260922T154500
+DTEND;TZID=America/New_York:20260922T174500
+SUMMARY:Mergenthaler Vocational-Technical High School vs Academy for Coll
+ ege and Career Exploration (Varsity Girls Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:38229:7586396@baltimore-city-schools-athletics
@@ -60,6 +78,15 @@ SUMMARY:Academy for College and Career Exploration vs Western High School
 DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:1232:7586396@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260928T154500
+DTEND;TZID=America/New_York:20260928T174500
+SUMMARY:Western High School at Academy for College and Career Exploration
+  (Varsity Girls Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:38229:7586344@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261005T154500
@@ -69,13 +96,31 @@ SUMMARY:Academy for College and Career Exploration at Green Street Academ
 DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:41846:7586344@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261005T154500
+DTEND;TZID=America/New_York:20261005T174500
+SUMMARY:Green Street Academy vs Academy for College and Career Exploratio
+ n (Varsity Girls Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:38229:7586346@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261008T154500
 DTEND;TZID=America/New_York:20261008T174500
 SUMMARY:Academy for College and Career Exploration at National Academy Fo
- undation (NAF) (Varsity Girls Flag Football)
+ undation (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39881:7586346@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261008T154500
+DTEND;TZID=America/New_York:20261008T174500
+SUMMARY:National Academy Foundation vs Academy for College and Career Exp
+ loration (Varsity Girls Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:38229:7586343@baltimore-city-schools-athletics
@@ -85,5 +130,14 @@ DTEND;TZID=America/New_York:20261012T174500
 SUMMARY:Academy for College and Career Exploration at Digital Harbor High
   School (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:4672:7586343@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261012T154500
+DTEND;TZID=America/New_York:20261012T174500
+SUMMARY:Digital Harbor High School vs Academy for College and Career Expl
+ oration (Varsity Girls Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 END:VCALENDAR

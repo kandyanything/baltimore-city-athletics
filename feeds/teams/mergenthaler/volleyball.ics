@@ -128,7 +128,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260930T154500
 DTEND;TZID=America/New_York:20260930T174500
 SUMMARY:Mergenthaler Vocational-Technical High School at Academy for Coll
- ege and Career Exploration (ACCE) (Varsity Girls Volleyball)
+ ege and Career Exploration (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -146,7 +146,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260930T171500
 DTEND;TZID=America/New_York:20260930T191500
 SUMMARY:Mergenthaler Vocational-Technical High School at Academy for Coll
- ege and Career Exploration (ACCE) (Varsity Girls Volleyball)
+ ege and Career Exploration (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT

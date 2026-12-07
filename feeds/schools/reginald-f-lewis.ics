@@ -127,8 +127,8 @@ UID:ds:4671:7586309@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260916T154500
 DTEND;TZID=America/New_York:20260916T174500
-SUMMARY:Reginald F. Lewis High School at National Academy Foundation (NAF
- ) (Varsity Girls Volleyball)
+SUMMARY:Reginald F. Lewis High School at National Academy Foundation (Var
+ sity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -145,8 +145,8 @@ UID:ds:4671:7586310@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260916T171500
 DTEND;TZID=America/New_York:20260916T191500
-SUMMARY:Reginald F. Lewis High School at National Academy Foundation (NAF
- ) (Varsity Girls Volleyball)
+SUMMARY:Reginald F. Lewis High School at National Academy Foundation (Var
+ sity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -164,7 +164,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260917T154500
 DTEND;TZID=America/New_York:20260917T174500
 SUMMARY:Reginald F. Lewis High School vs Academy for College and Career E
- xploration (ACCE) (Varsity Boys Boys Soccer)
+ xploration (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -343,8 +343,8 @@ UID:ds:4671:7586303@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261007T154500
 DTEND;TZID=America/New_York:20261007T174500
-SUMMARY:Reginald F. Lewis High School at Ben Franklin @ Masonville Cove (
- Varsity Girls Volleyball)
+SUMMARY:Reginald F. Lewis High School at Benjamin Franklin High School (V
+ arsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -361,8 +361,8 @@ UID:ds:4671:7586304@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261007T171500
 DTEND;TZID=America/New_York:20261007T191500
-SUMMARY:Reginald F. Lewis High School at Ben Franklin @ Masonville Cove (
- Varsity Girls Volleyball)
+SUMMARY:Reginald F. Lewis High School at Benjamin Franklin High School (V
+ arsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -434,7 +434,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261013T154500
 DTEND;TZID=America/New_York:20261013T174500
 SUMMARY:Reginald F. Lewis High School at Academy for College and Career E
- xploration (ACCE) (Varsity Boys Boys Soccer)
+ xploration (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -604,8 +604,8 @@ UID:ds:4671:7586118@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261030T150000
 DTEND;TZID=America/New_York:20261030T170000
-SUMMARY:Reginald F. Lewis High School vs Ben Franklin @ Masonville Cove (
- Varsity Boys Football)
+SUMMARY:Reginald F. Lewis High School vs Benjamin Franklin High School (V
+ arsity Boys Football)
 DESCRIPTION:Varsity Boys Football - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -622,8 +622,8 @@ UID:ds:4671:7793151@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T154500
 DTEND;TZID=America/New_York:20261208T174500
-SUMMARY:Reginald F. Lewis High School at Ben Franklin @ Masonville Cove (
- Varsity Girls Girls Basketball)
+SUMMARY:Reginald F. Lewis High School at Benjamin Franklin High School (V
+ arsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -766,8 +766,8 @@ UID:ds:4671:7793242@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T154500
 DTEND;TZID=America/New_York:20270121T174500
-SUMMARY:Reginald F. Lewis High School at National Academy Foundation (NAF
- ) (Varsity Girls Girls Basketball)
+SUMMARY:Reginald F. Lewis High School at National Academy Foundation (Var
+ sity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -839,7 +839,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270216T154500
 DTEND;TZID=America/New_York:20270216T174500
 SUMMARY:Reginald F. Lewis High School at Academy for College and Career E
- xploration (ACCE) (Varsity Girls Girls Basketball)
+ xploration (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 END:VCALENDAR

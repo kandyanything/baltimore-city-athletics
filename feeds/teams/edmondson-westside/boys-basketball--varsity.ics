@@ -28,8 +28,8 @@ UID:ds:1031:7738383@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T154500
 DTEND;TZID=America/New_York:20261209T174500
-SUMMARY:Edmondson-Westside High School vs National Academy Foundation (NA
- F) (Varsity Boys Boys Basketball)
+SUMMARY:Edmondson-Westside High School vs National Academy Foundation (Va
+ rsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -109,8 +109,8 @@ UID:ds:1031:7738679@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T173000
 DTEND;TZID=America/New_York:20270119T193000
-SUMMARY:Edmondson-Westside High School at Ben Franklin @ Masonville Cove 
- (Varsity Boys Boys Basketball)
+SUMMARY:Edmondson-Westside High School at Benjamin Franklin High School (
+ Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT

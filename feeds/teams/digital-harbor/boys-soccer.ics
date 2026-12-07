@@ -28,8 +28,8 @@ UID:ds:4672:7583793@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260908T154500
 DTEND;TZID=America/New_York:20260908T174500
-SUMMARY:Digital Harbor High School vs National Academy Foundation (NAF) (
- Varsity Boys Boys Soccer)
+SUMMARY:Digital Harbor High School vs National Academy Foundation (Varsit
+ y Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -55,8 +55,8 @@ UID:ds:4672:7583767@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260915T154500
 DTEND;TZID=America/New_York:20260915T174500
-SUMMARY:Digital Harbor High School at Ben Franklin @ Masonville Cove (Var
- sity Boys Boys Soccer)
+SUMMARY:Digital Harbor High School at Benjamin Franklin High School (Vars
+ ity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

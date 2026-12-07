@@ -27,8 +27,8 @@ UID:ds:41846:7759199@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261121T100000
 DTEND;TZID=America/New_York:20261121T120000
-SUMMARY:Green Street Academy vs National Academy Foundation (NAF) (Varsit
- y Boys Boys Basketball)
+SUMMARY:Green Street Academy vs National Academy Foundation (Varsity Boys
+  Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
@@ -153,8 +153,8 @@ UID:ds:1031:7738383@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T154500
 DTEND;TZID=America/New_York:20261209T174500
-SUMMARY:Edmondson-Westside High School vs National Academy Foundation (NA
- F) (Varsity Boys Boys Basketball)
+SUMMARY:Edmondson-Westside High School vs National Academy Foundation (Va
+ rsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -171,8 +171,8 @@ UID:ds:975:7692659@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T154500
 DTEND;TZID=America/New_York:20261210T174500
-SUMMARY:Baltimore Polytechnic Institute vs Ben Franklin @ Masonville Cove
-  (Varsity Boys Boys Basketball)
+SUMMARY:Baltimore Polytechnic Institute vs Benjamin Franklin High School 
+ (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -474,8 +474,8 @@ UID:ds:1149:7730651@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T171500
 DTEND;TZID=America/New_York:20270105T191500
-SUMMARY:Patterson High School at Ben Franklin @ Masonville Cove (Varsity 
- Boys Boys Basketball)
+SUMMARY:Patterson High School at Benjamin Franklin High School (Varsity B
+ oys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -618,8 +618,8 @@ UID:ds:1031:7738679@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T173000
 DTEND;TZID=America/New_York:20270119T193000
-SUMMARY:Edmondson-Westside High School at Ben Franklin @ Masonville Cove 
- (Varsity Boys Boys Basketball)
+SUMMARY:Edmondson-Westside High School at Benjamin Franklin High School (
+ Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -860,8 +860,8 @@ UID:ds:39438:7773515@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270218T171500
 DTEND;TZID=America/New_York:20270218T191500
-SUMMARY:REACH Lake Clifton vs National Academy Foundation (NAF) (Varsity 
- Boys Boys Basketball)
+SUMMARY:REACH Lake Clifton vs National Academy Foundation (Varsity Boys B
+ oys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT

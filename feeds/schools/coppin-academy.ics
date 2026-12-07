@@ -134,8 +134,8 @@ UID:ds:39385:7586277@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261007T154500
 DTEND;TZID=America/New_York:20261007T174500
-SUMMARY:Coppin Academy vs National Academy Foundation (NAF) (Varsity Girl
- s Volleyball)
+SUMMARY:Coppin Academy vs National Academy Foundation (Varsity Girls Voll
+ eyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -310,8 +310,8 @@ UID:ds:39385:7586188@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261026T154500
 DTEND;TZID=America/New_York:20261026T174500
-SUMMARY:Coppin Academy at Ben Franklin @ Masonville Cove (Varsity Girls V
- olleyball)
+SUMMARY:Coppin Academy at Benjamin Franklin High School (Varsity Girls Vo
+ lleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -345,8 +345,8 @@ UID:ds:39385:7793158@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T154500
 DTEND;TZID=America/New_York:20261210T174500
-SUMMARY:Coppin Academy vs National Academy Foundation (NAF) (Varsity Girl
- s Girls Basketball)
+SUMMARY:Coppin Academy vs National Academy Foundation (Varsity Girls Girl
+ s Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -471,8 +471,8 @@ UID:ds:39385:7793237@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T154500
 DTEND;TZID=America/New_York:20270121T174500
-SUMMARY:Coppin Academy at Academy for College and Career Exploration (ACC
- E) (Varsity Girls Girls Basketball)
+SUMMARY:Coppin Academy at Academy for College and Career Exploration (Var
+ sity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -480,8 +480,8 @@ UID:ds:39385:7793249@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T154500
 DTEND;TZID=America/New_York:20270126T174500
-SUMMARY:Coppin Academy at National Academy Foundation (NAF) (Varsity Girl
- s Girls Basketball)
+SUMMARY:Coppin Academy at National Academy Foundation (Varsity Girls Girl
+ s Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

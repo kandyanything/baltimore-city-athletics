@@ -37,8 +37,8 @@ UID:ds:4672:7586381@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260914T154500
 DTEND;TZID=America/New_York:20260914T174500
-SUMMARY:Digital Harbor High School vs National Academy Foundation (NAF) (
- Varsity Girls Flag Football)
+SUMMARY:Digital Harbor High School vs National Academy Foundation (Varsit
+ y Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -110,7 +110,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261012T154500
 DTEND;TZID=America/New_York:20261012T174500
 SUMMARY:Digital Harbor High School vs Academy for College and Career Expl
- oration (ACCE) (Varsity Girls Flag Football)
+ oration (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 END:VCALENDAR

@@ -37,8 +37,8 @@ UID:ds:975:7608536@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260909T154500
 DTEND;TZID=America/New_York:20260909T174500
-SUMMARY:Baltimore Polytechnic Institute vs Ben Franklin @ Masonville Cove
-  (Varsity Girls Volleyball)
+SUMMARY:Baltimore Polytechnic Institute vs Benjamin Franklin High School 
+ (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -227,7 +227,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261021T154500
 DTEND;TZID=America/New_York:20261021T174500
 SUMMARY:Baltimore Polytechnic Institute at Academy for College and Career
-  Exploration (ACCE) (Varsity Girls Volleyball)
+  Exploration (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -245,7 +245,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261021T171500
 DTEND;TZID=America/New_York:20261021T191500
 SUMMARY:Baltimore Polytechnic Institute at Academy for College and Career
-  Exploration (ACCE) (Varsity Girls Volleyball)
+  Exploration (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 5:15 PM
 END:VEVENT
 END:VCALENDAR

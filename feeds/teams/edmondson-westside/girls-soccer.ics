@@ -28,8 +28,8 @@ UID:ds:1031:7583843@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260909T154500
 DTEND;TZID=America/New_York:20260909T174500
-SUMMARY:Edmondson-Westside High School vs National Academy Foundation (NA
- F) (Varsity Girls Girls Soccer)
+SUMMARY:Edmondson-Westside High School vs National Academy Foundation (Va
+ rsity Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -109,8 +109,8 @@ UID:ds:1031:7583823@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261023T154500
 DTEND;TZID=America/New_York:20261023T174500
-SUMMARY:Edmondson-Westside High School vs Ben Franklin @ Masonville Cove 
- (Varsity Girls Girls Soccer)
+SUMMARY:Edmondson-Westside High School vs Benjamin Franklin High School (
+ Varsity Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 3:45 PM
 END:VEVENT
 END:VCALENDAR

@@ -46,8 +46,8 @@ UID:ds:1038:7586279@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260909T154500
 DTEND;TZID=America/New_York:20260909T174500
-SUMMARY:Forest Park High School vs National Academy Foundation (NAF) (Var
- sity Girls Volleyball)
+SUMMARY:Forest Park High School vs National Academy Foundation (Varsity G
+ irls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -101,7 +101,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260918T154500
 DTEND;TZID=America/New_York:20260918T174500
 SUMMARY:Forest Park High School at Academy for College and Career Explora
- tion (ACCE) (Varsity Girls Volleyball)
+ tion (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -119,7 +119,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260918T171500
 DTEND;TZID=America/New_York:20260918T191500
 SUMMARY:Forest Park High School at Academy for College and Career Explora
- tion (ACCE) (Varsity Girls Volleyball)
+ tion (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT

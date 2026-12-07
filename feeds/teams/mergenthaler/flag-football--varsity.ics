@@ -47,7 +47,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260922T154500
 DTEND;TZID=America/New_York:20260922T174500
 SUMMARY:Mergenthaler Vocational-Technical High School vs Academy for Coll
- ege and Career Exploration (ACCE) (Varsity Girls Flag Football)
+ ege and Career Exploration (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -92,7 +92,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261012T154500
 DTEND;TZID=America/New_York:20261012T174500
 SUMMARY:Mergenthaler Vocational-Technical High School at National Academy
-  Foundation (NAF) (Varsity Girls Flag Football)
+  Foundation (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

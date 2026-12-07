@@ -42,6 +42,15 @@ SUMMARY:Academy for College and Career Exploration at Edmondson-Westside
 DESCRIPTION:Junior Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:1031:7586147@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260916T154500
+DTEND;TZID=America/New_York:20260916T174500
+SUMMARY:Edmondson-Westside High School vs Academy for College and Career 
+ Exploration (Junior Varsity Girls Volleyball)
+DESCRIPTION:Junior Varsity Girls Volleyball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:38229:7598536@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260923T154500
@@ -49,6 +58,15 @@ DTEND;TZID=America/New_York:20260923T174500
 SUMMARY:Academy for College and Career Exploration at Southwestern Multi-
  Plex (Junior Varsity Girls Volleyball)
 DESCRIPTION:Junior Varsity Girls Volleyball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7598536@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260923T154500
+DTEND;TZID=America/New_York:20260923T174500
+SUMMARY:Southwestern Multi-Plex vs Academy for College and Career Explora
+ tion (Junior Varsity Girls Volleyball)
+DESCRIPTION:Junior Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:38229:7493569@baltimore-city-schools-athletics

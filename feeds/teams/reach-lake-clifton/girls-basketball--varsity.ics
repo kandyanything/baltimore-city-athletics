@@ -73,8 +73,8 @@ UID:ds:39438:7773260@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T154500
 DTEND;TZID=America/New_York:20261218T174500
-SUMMARY:REACH Lake Clifton vs National Academy Foundation (NAF) (Varsity 
- Girls Girls Basketball)
+SUMMARY:REACH Lake Clifton vs National Academy Foundation (Varsity Girls 
+ Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -208,8 +208,8 @@ UID:ds:39438:7793235@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T154500
 DTEND;TZID=America/New_York:20270121T174500
-SUMMARY:REACH Lake Clifton vs Ben Franklin @ Masonville Cove (Varsity Gir
- ls Girls Basketball)
+SUMMARY:REACH Lake Clifton vs Benjamin Franklin High School (Varsity Girl
+ s Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -240,7 +240,7 @@ SUMMARY:Edmondson-Westside High School at REACH Lake Clifton (Varsity Gir
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39438:7739006@baltimore-city-schools-athletics
+UID:ds:39438:7793260@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T154500
 DTEND;TZID=America/New_York:20270128T174500
@@ -316,8 +316,8 @@ UID:ds:39438:7793309@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270211T154500
 DTEND;TZID=America/New_York:20270211T174500
-SUMMARY:REACH Lake Clifton at Ben Franklin @ Masonville Cove (Varsity Gir
- ls Girls Basketball)
+SUMMARY:REACH Lake Clifton at Benjamin Franklin High School (Varsity Girl
+ s Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 END:VCALENDAR

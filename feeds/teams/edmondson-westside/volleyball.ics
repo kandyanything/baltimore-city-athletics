@@ -92,7 +92,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260916T154500
 DTEND;TZID=America/New_York:20260916T174500
 SUMMARY:Edmondson-Westside High School vs Academy for College and Career 
- Exploration (ACCE) (Junior Varsity Girls Volleyball)
+ Exploration (Junior Varsity Girls Volleyball)
 DESCRIPTION:Junior Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -110,7 +110,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260916T171500
 DTEND;TZID=America/New_York:20260916T191500
 SUMMARY:Edmondson-Westside High School vs Academy for College and Career 
- Exploration (ACCE) (Varsity Girls Volleyball)
+ Exploration (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT

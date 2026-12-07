@@ -55,8 +55,8 @@ UID:ds:1031:7583760@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260922T154500
 DTEND;TZID=America/New_York:20260922T174500
-SUMMARY:Edmondson-Westside High School vs Ben Franklin @ Masonville Cove 
- (Varsity Boys Boys Soccer)
+SUMMARY:Edmondson-Westside High School vs Benjamin Franklin High School (
+ Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -64,8 +64,8 @@ UID:ds:1031:7583795@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260924T154500
 DTEND;TZID=America/New_York:20260924T174500
-SUMMARY:Edmondson-Westside High School vs National Academy Foundation (NA
- F) (Varsity Boys Boys Soccer)
+SUMMARY:Edmondson-Westside High School vs National Academy Foundation (Va
+ rsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -100,8 +100,8 @@ UID:ds:1031:7583779@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261006T154500
 DTEND;TZID=America/New_York:20261006T174500
-SUMMARY:Edmondson-Westside High School at Ben Franklin @ Masonville Cove 
- (Varsity Boys Boys Soccer)
+SUMMARY:Edmondson-Westside High School at Benjamin Franklin High School (
+ Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -109,8 +109,8 @@ UID:ds:1031:7583782@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261013T154500
 DTEND;TZID=America/New_York:20261013T174500
-SUMMARY:Edmondson-Westside High School at National Academy Foundation (NA
- F) (Varsity Boys Boys Soccer)
+SUMMARY:Edmondson-Westside High School at National Academy Foundation (Va
+ rsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

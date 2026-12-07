@@ -55,8 +55,8 @@ UID:ds:41571:7586186@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260925T154500
 DTEND;TZID=America/New_York:20260925T174500
-SUMMARY:City Neighbors High School at National Academy Foundation (NAF) (
- Varsity Girls Volleyball)
+SUMMARY:City Neighbors High School at National Academy Foundation (Varsit
+ y Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -118,8 +118,8 @@ UID:ds:41571:7586183@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261012T154500
 DTEND;TZID=America/New_York:20261012T174500
-SUMMARY:City Neighbors High School at Ben Franklin @ Masonville Cove (Var
- sity Girls Volleyball)
+SUMMARY:City Neighbors High School at Benjamin Franklin High School (Vars
+ ity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

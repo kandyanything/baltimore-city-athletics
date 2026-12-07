@@ -100,8 +100,8 @@ UID:ds:1149:7793186@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T154500
 DTEND;TZID=America/New_York:20270105T174500
-SUMMARY:Patterson High School vs Ben Franklin @ Masonville Cove (Varsity 
- Girls Girls Basketball)
+SUMMARY:Patterson High School vs Benjamin Franklin High School (Varsity G
+ irls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -126,8 +126,8 @@ UID:ds:1149:7793199@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T154500
 DTEND;TZID=America/New_York:20270107T174500
-SUMMARY:Patterson High School at National Academy Foundation (NAF) (Varsi
- ty Girls Girls Basketball)
+SUMMARY:Patterson High School at National Academy Foundation (Varsity Gir
+ ls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -181,7 +181,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T154500
 DTEND;TZID=America/New_York:20270119T174500
 SUMMARY:Patterson High School vs Academy for College and Career Explorati
- on (ACCE) (Varsity Girls Girls Basketball)
+ on (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -235,7 +235,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270209T154500
 DTEND;TZID=America/New_York:20270209T174500
 SUMMARY:Patterson High School at Academy for College and Career Explorati
- on (ACCE) (Varsity Girls Girls Basketball)
+ on (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

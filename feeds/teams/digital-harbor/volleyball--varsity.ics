@@ -46,8 +46,8 @@ UID:ds:4672:7586155@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260916T154500
 DTEND;TZID=America/New_York:20260916T174500
-SUMMARY:Digital Harbor High School vs Ben Franklin @ Masonville Cove (Var
- sity Girls Volleyball)
+SUMMARY:Digital Harbor High School vs Benjamin Franklin High School (Vars
+ ity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -163,8 +163,8 @@ UID:ds:4672:7586204@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261009T154500
 DTEND;TZID=America/New_York:20261009T174500
-SUMMARY:Digital Harbor High School at National Academy Foundation (NAF) (
- Varsity Girls Volleyball)
+SUMMARY:Digital Harbor High School at National Academy Foundation (Varsit
+ y Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

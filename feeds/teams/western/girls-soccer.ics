@@ -37,8 +37,8 @@ UID:ds:1232:7583825@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260909T154500
 DTEND;TZID=America/New_York:20260909T174500
-SUMMARY:Western High School vs Ben Franklin @ Masonville Cove (Varsity Gi
- rls Girls Soccer)
+SUMMARY:Western High School vs Benjamin Franklin High School (Varsity Gir
+ ls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -64,8 +64,8 @@ UID:ds:1232:7583857@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260916T154500
 DTEND;TZID=America/New_York:20260916T174500
-SUMMARY:Western High School at National Academy Foundation (NAF) (Varsity
-  Girls Girls Soccer)
+SUMMARY:Western High School at National Academy Foundation (Varsity Girls
+  Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

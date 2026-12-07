@@ -65,7 +65,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260928T154500
 DTEND;TZID=America/New_York:20260928T174500
 SUMMARY:Western High School at Academy for College and Career Exploration
-  (ACCE) (Varsity Girls Flag Football)
+  (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -100,8 +100,8 @@ UID:ds:1232:7586384@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261015T154500
 DTEND;TZID=America/New_York:20261015T174500
-SUMMARY:Western High School vs National Academy Foundation (NAF) (Varsity
-  Girls Flag Football)
+SUMMARY:Western High School vs National Academy Foundation (Varsity Girls
+  Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

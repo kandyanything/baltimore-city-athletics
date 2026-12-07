@@ -38,7 +38,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260909T154500
 DTEND;TZID=America/New_York:20260909T174500
 SUMMARY:REACH Lake Clifton at Academy for College and Career Exploration 
- (ACCE) (Varsity Girls Volleyball)
+ (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -145,8 +145,8 @@ UID:ds:39438:7586156@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260925T154500
 DTEND;TZID=America/New_York:20260925T174500
-SUMMARY:REACH Lake Clifton vs Ben Franklin @ Masonville Cove (Varsity Gir
- ls Volleyball)
+SUMMARY:REACH Lake Clifton vs Benjamin Franklin High School (Varsity Girl
+ s Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -163,8 +163,8 @@ UID:ds:39438:7586157@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260925T171500
 DTEND;TZID=America/New_York:20260925T191500
-SUMMARY:REACH Lake Clifton vs Ben Franklin @ Masonville Cove (Varsity Gir
- ls Volleyball)
+SUMMARY:REACH Lake Clifton vs Benjamin Franklin High School (Varsity Girl
+ s Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -296,8 +296,8 @@ UID:ds:39438:7586263@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261014T154500
 DTEND;TZID=America/New_York:20261014T174500
-SUMMARY:REACH Lake Clifton at National Academy Foundation (NAF) (Varsity 
- Girls Volleyball)
+SUMMARY:REACH Lake Clifton at National Academy Foundation (Varsity Girls 
+ Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

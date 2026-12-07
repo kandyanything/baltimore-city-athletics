@@ -109,8 +109,8 @@ UID:ds:975:7583762@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260908T154500
 DTEND;TZID=America/New_York:20260908T174500
-SUMMARY:Baltimore Polytechnic Institute vs Ben Franklin @ Masonville Cove
-  (Varsity Boys Boys Soccer)
+SUMMARY:Baltimore Polytechnic Institute vs Benjamin Franklin High School 
+ (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -154,8 +154,8 @@ UID:ds:975:7608536@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260909T154500
 DTEND;TZID=America/New_York:20260909T174500
-SUMMARY:Baltimore Polytechnic Institute vs Ben Franklin @ Masonville Cove
-  (Varsity Girls Volleyball)
+SUMMARY:Baltimore Polytechnic Institute vs Benjamin Franklin High School 
+ (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -487,8 +487,8 @@ UID:ds:975:7586383@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260928T154500
 DTEND;TZID=America/New_York:20260928T174500
-SUMMARY:Baltimore Polytechnic Institute vs National Academy Foundation (N
- AF) (Varsity Girls Flag Football)
+SUMMARY:Baltimore Polytechnic Institute vs National Academy Foundation (V
+ arsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -793,8 +793,8 @@ UID:ds:975:7586421@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261014T161500
 DTEND;TZID=America/New_York:20261014T181500
-SUMMARY:Baltimore Polytechnic Institute at Ben Franklin @ Masonville Cove
-  (Varsity Coed Coed Cross Country)
+SUMMARY:Baltimore Polytechnic Institute at Benjamin Franklin High School 
+ (Varsity Coed Coed Cross Country)
 DESCRIPTION:Varsity Coed Coed Cross Country - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -847,8 +847,8 @@ UID:ds:975:7583824@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261019T154500
 DTEND;TZID=America/New_York:20261019T174500
-SUMMARY:Baltimore Polytechnic Institute vs Ben Franklin @ Masonville Cove
-  (Varsity Girls Girls Soccer)
+SUMMARY:Baltimore Polytechnic Institute vs Benjamin Franklin High School 
+ (Varsity Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -929,7 +929,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261021T154500
 DTEND;TZID=America/New_York:20261021T174500
 SUMMARY:Baltimore Polytechnic Institute at Academy for College and Career
-  Exploration (ACCE) (Varsity Girls Volleyball)
+  Exploration (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -947,7 +947,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261021T171500
 DTEND;TZID=America/New_York:20261021T191500
 SUMMARY:Baltimore Polytechnic Institute at Academy for College and Career
-  Exploration (ACCE) (Varsity Girls Volleyball)
+  Exploration (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -964,8 +964,8 @@ UID:ds:975:7583852@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261023T154500
 DTEND;TZID=America/New_York:20261023T174500
-SUMMARY:Baltimore Polytechnic Institute at National Academy Foundation (N
- AF) (Varsity Girls Girls Soccer)
+SUMMARY:Baltimore Polytechnic Institute at National Academy Foundation (V
+ arsity Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1126,8 +1126,8 @@ UID:ds:975:7692629@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T154500
 DTEND;TZID=America/New_York:20261210T174500
-SUMMARY:Baltimore Polytechnic Institute vs Ben Franklin @ Masonville Cove
-  (Junior Varsity Boys Boys Basketball)
+SUMMARY:Baltimore Polytechnic Institute vs Benjamin Franklin High School 
+ (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1135,8 +1135,8 @@ UID:ds:975:7692659@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T154500
 DTEND;TZID=America/New_York:20261210T174500
-SUMMARY:Baltimore Polytechnic Institute vs Ben Franklin @ Masonville Cove
-  (Varsity Boys Boys Basketball)
+SUMMARY:Baltimore Polytechnic Institute vs Benjamin Franklin High School 
+ (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1478,7 +1478,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T154500
 DTEND;TZID=America/New_York:20270120T174500
 SUMMARY:Baltimore Polytechnic Institute at Academy for College and Career
-  Exploration (ACCE) (Varsity Boys Wrestling)
+  Exploration (Varsity Boys Wrestling)
 DESCRIPTION:Varsity Boys Wrestling - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

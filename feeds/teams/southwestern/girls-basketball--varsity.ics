@@ -83,7 +83,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T154500
 DTEND;TZID=America/New_York:20261222T174500
 SUMMARY:Southwestern Multi-Plex at Academy for College and Career Explora
- tion (ACCE) (Varsity Girls Girls Basketball)
+ tion (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -154,8 +154,8 @@ UID:ds:1198:7793233@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T154500
 DTEND;TZID=America/New_York:20270119T174500
-SUMMARY:Southwestern Multi-Plex vs National Academy Foundation (NAF) (Var
- sity Girls Girls Basketball)
+SUMMARY:Southwestern Multi-Plex vs National Academy Foundation (Varsity G
+ irls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -227,7 +227,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270202T154500
 DTEND;TZID=America/New_York:20270202T174500
 SUMMARY:Southwestern Multi-Plex vs Academy for College and Career Explora
- tion (ACCE) (Varsity Girls Girls Basketball)
+ tion (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -244,8 +244,8 @@ UID:ds:1198:7793299@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270209T154500
 DTEND;TZID=America/New_York:20270209T174500
-SUMMARY:Southwestern Multi-Plex at National Academy Foundation (NAF) (Var
- sity Girls Girls Basketball)
+SUMMARY:Southwestern Multi-Plex at National Academy Foundation (Varsity G
+ irls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

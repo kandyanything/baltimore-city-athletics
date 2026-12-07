@@ -64,8 +64,8 @@ UID:ds:974:7583822@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260923T154500
 DTEND;TZID=America/New_York:20260923T174500
-SUMMARY:Baltimore City College vs Ben Franklin @ Masonville Cove (Varsity
-  Girls Girls Soccer)
+SUMMARY:Baltimore City College vs Benjamin Franklin High School (Varsity 
+ Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -91,8 +91,8 @@ UID:ds:974:7583828@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260930T154500
 DTEND;TZID=America/New_York:20260930T174500
-SUMMARY:Baltimore City College at National Academy Foundation (NAF) (Vars
- ity Girls Girls Soccer)
+SUMMARY:Baltimore City College at National Academy Foundation (Varsity Gi
+ rls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

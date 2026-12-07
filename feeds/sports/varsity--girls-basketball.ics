@@ -118,7 +118,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T154500
 DTEND;TZID=America/New_York:20261208T174500
 SUMMARY:Carver Vocational-Technical High School vs Academy for College an
- d Career Exploration (ACCE) (Varsity Girls Girls Basketball)
+ d Career Exploration (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -180,8 +180,8 @@ UID:ds:4671:7793151@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T154500
 DTEND;TZID=America/New_York:20261208T174500
-SUMMARY:Reginald F. Lewis High School at Ben Franklin @ Masonville Cove (
- Varsity Girls Girls Basketball)
+SUMMARY:Reginald F. Lewis High School at Benjamin Franklin High School (V
+ arsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -234,8 +234,8 @@ UID:ds:39385:7793158@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T154500
 DTEND;TZID=America/New_York:20261210T174500
-SUMMARY:Coppin Academy vs National Academy Foundation (NAF) (Varsity Girl
- s Girls Basketball)
+SUMMARY:Coppin Academy vs National Academy Foundation (Varsity Girls Girl
+ s Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -379,7 +379,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T154500
 DTEND;TZID=America/New_York:20261217T174500
 SUMMARY:Academy for College and Career Exploration at National Academy Fo
- undation (NAF) (Varsity Girls Girls Basketball)
+ undation (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -433,7 +433,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T154500
 DTEND;TZID=America/New_York:20261217T174500
 SUMMARY:National Academy Foundation vs Academy for College and Career Exp
- loration (ACCE) (Varsity Girls Girls Basketball)
+ loration (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -495,8 +495,8 @@ UID:ds:39438:7773260@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T154500
 DTEND;TZID=America/New_York:20261218T174500
-SUMMARY:REACH Lake Clifton vs National Academy Foundation (NAF) (Varsity 
- Girls Girls Basketball)
+SUMMARY:REACH Lake Clifton vs National Academy Foundation (Varsity Girls 
+ Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -549,8 +549,8 @@ UID:ds:974:7793175@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T154500
 DTEND;TZID=America/New_York:20261222T174500
-SUMMARY:Baltimore City College at Ben Franklin @ Masonville Cove (Varsity
-  Girls Girls Basketball)
+SUMMARY:Baltimore City College at Benjamin Franklin High School (Varsity 
+ Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -567,8 +567,8 @@ UID:ds:41571:7793176@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T154500
 DTEND;TZID=America/New_York:20261222T174500
-SUMMARY:City Neighbors High School at National Academy Foundation (NAF) (
- Varsity Girls Girls Basketball)
+SUMMARY:City Neighbors High School at National Academy Foundation (Varsit
+ y Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -631,7 +631,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T154500
 DTEND;TZID=America/New_York:20261222T174500
 SUMMARY:Southwestern Multi-Plex at Academy for College and Career Explora
- tion (ACCE) (Varsity Girls Girls Basketball)
+ tion (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -730,7 +730,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T154500
 DTEND;TZID=America/New_York:20270105T174500
 SUMMARY:Mergenthaler Vocational-Technical High School vs Academy for Coll
- ege and Career Exploration (ACCE) (Varsity Girls Girls Basketball)
+ ege and Career Exploration (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -738,8 +738,8 @@ UID:ds:1149:7793186@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T154500
 DTEND;TZID=America/New_York:20270105T174500
-SUMMARY:Patterson High School vs Ben Franklin @ Masonville Cove (Varsity 
- Girls Girls Basketball)
+SUMMARY:Patterson High School vs Benjamin Franklin High School (Varsity G
+ irls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -810,7 +810,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T154500
 DTEND;TZID=America/New_York:20270107T174500
 SUMMARY:Frederick Douglass High School vs Academy for College and Career 
- Exploration (ACCE) (Varsity Girls Girls Basketball)
+ Exploration (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -845,8 +845,8 @@ UID:ds:1149:7793199@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T154500
 DTEND;TZID=America/New_York:20270107T174500
-SUMMARY:Patterson High School at National Academy Foundation (NAF) (Varsi
- ty Girls Girls Basketball)
+SUMMARY:Patterson High School at National Academy Foundation (Varsity Gir
+ ls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -900,7 +900,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T154500
 DTEND;TZID=America/New_York:20270111T174500
 SUMMARY:City Neighbors High School at Academy for College and Career Expl
- oration (ACCE) (Varsity Girls Girls Basketball)
+ oration (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -944,8 +944,8 @@ UID:ds:4672:7793207@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T154500
 DTEND;TZID=America/New_York:20270112T174500
-SUMMARY:Digital Harbor High School at Ben Franklin @ Masonville Cove (Var
- sity Girls Girls Basketball)
+SUMMARY:Digital Harbor High School at Benjamin Franklin High School (Vars
+ ity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -953,8 +953,8 @@ UID:ds:1044:7793209@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T154500
 DTEND;TZID=America/New_York:20270112T174500
-SUMMARY:Frederick Douglass High School vs National Academy Foundation (NA
- F) (Varsity Girls Girls Basketball)
+SUMMARY:Frederick Douglass High School vs National Academy Foundation (Va
+ rsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1107,7 +1107,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T154500
 DTEND;TZID=America/New_York:20270114T174500
 SUMMARY:Green Street Academy at Academy for College and Career Exploratio
- n (ACCE) (Varsity Girls Girls Basketball)
+ n (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1124,8 +1124,8 @@ UID:ds:1108:7793221@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T154500
 DTEND;TZID=America/New_York:20270114T174500
-SUMMARY:Mergenthaler Vocational-Technical High School at Ben Franklin @ M
- asonville Cove (Varsity Girls Girls Basketball)
+SUMMARY:Mergenthaler Vocational-Technical High School at Benjamin Frankli
+ n High School (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1241,8 +1241,8 @@ UID:ds:1031:7793226@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T154500
 DTEND;TZID=America/New_York:20270119T174500
-SUMMARY:Edmondson-Westside High School vs Ben Franklin @ Masonville Cove 
- (Varsity Girls Girls Basketball)
+SUMMARY:Edmondson-Westside High School vs Benjamin Franklin High School (
+ Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1269,7 +1269,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T154500
 DTEND;TZID=America/New_York:20270119T174500
 SUMMARY:Patterson High School vs Academy for College and Career Explorati
- on (ACCE) (Varsity Girls Girls Basketball)
+ on (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1277,8 +1277,8 @@ UID:ds:1198:7793233@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T154500
 DTEND;TZID=America/New_York:20270119T174500
-SUMMARY:Southwestern Multi-Plex vs National Academy Foundation (NAF) (Var
- sity Girls Girls Basketball)
+SUMMARY:Southwestern Multi-Plex vs National Academy Foundation (Varsity G
+ irls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1349,8 +1349,8 @@ UID:ds:39385:7793237@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T154500
 DTEND;TZID=America/New_York:20270121T174500
-SUMMARY:Coppin Academy at Academy for College and Career Exploration (ACC
- E) (Varsity Girls Girls Basketball)
+SUMMARY:Coppin Academy at Academy for College and Career Exploration (Var
+ sity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1385,8 +1385,8 @@ UID:ds:39438:7793235@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T154500
 DTEND;TZID=America/New_York:20270121T174500
-SUMMARY:REACH Lake Clifton vs Ben Franklin @ Masonville Cove (Varsity Gir
- ls Girls Basketball)
+SUMMARY:REACH Lake Clifton vs Benjamin Franklin High School (Varsity Girl
+ s Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1403,8 +1403,8 @@ UID:ds:4671:7793242@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T154500
 DTEND;TZID=America/New_York:20270121T174500
-SUMMARY:Reginald F. Lewis High School at National Academy Foundation (NAF
- ) (Varsity Girls Girls Basketball)
+SUMMARY:Reginald F. Lewis High School at National Academy Foundation (Var
+ sity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1476,7 +1476,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T154500
 DTEND;TZID=America/New_York:20270126T174500
 SUMMARY:City Neighbors High School at Academy for College and Career Expl
- oration (ACCE) (Varsity Girls Girls Basketball)
+ oration (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1484,8 +1484,8 @@ UID:ds:39385:7793249@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T154500
 DTEND;TZID=America/New_York:20270126T174500
-SUMMARY:Coppin Academy at National Academy Foundation (NAF) (Varsity Girl
- s Girls Basketball)
+SUMMARY:Coppin Academy at National Academy Foundation (Varsity Girls Girl
+ s Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1584,7 +1584,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T154500
 DTEND;TZID=America/New_York:20270128T174500
 SUMMARY:Academy for College and Career Exploration vs National Academy Fo
- undation (NAF) (Varsity Girls Girls Basketball)
+ undation (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1624,7 +1624,7 @@ SUMMARY:Green Street Academy vs Frederick Douglass High School (Varsity G
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39438:7739006@baltimore-city-schools-athletics
+UID:ds:39438:7793260@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T154500
 DTEND;TZID=America/New_York:20270128T174500
@@ -1638,7 +1638,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T154500
 DTEND;TZID=America/New_York:20270128T174500
 SUMMARY:National Academy Foundation at Academy for College and Career Exp
- loration (ACCE) (Varsity Girls Girls Basketball)
+ loration (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1727,8 +1727,8 @@ UID:ds:1003:7793270@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270202T154500
 DTEND;TZID=America/New_York:20270202T174500
-SUMMARY:Carver Vocational-Technical High School vs Ben Franklin @ Masonvi
- lle Cove (Varsity Girls Girls Basketball)
+SUMMARY:Carver Vocational-Technical High School vs Benjamin Franklin High
+  School (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1736,8 +1736,8 @@ UID:ds:41571:7793272@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270202T154500
 DTEND;TZID=America/New_York:20270202T174500
-SUMMARY:City Neighbors High School at National Academy Foundation (NAF) (
- Varsity Girls Girls Basketball)
+SUMMARY:City Neighbors High School at National Academy Foundation (Varsit
+ y Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1782,7 +1782,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270202T154500
 DTEND;TZID=America/New_York:20270202T174500
 SUMMARY:Southwestern Multi-Plex vs Academy for College and Career Explora
- tion (ACCE) (Varsity Girls Girls Basketball)
+ tion (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1844,8 +1844,8 @@ UID:ds:41571:7793283@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270204T154500
 DTEND;TZID=America/New_York:20270204T174500
-SUMMARY:City Neighbors High School at Ben Franklin @ Masonville Cove (Var
- sity Girls Girls Basketball)
+SUMMARY:City Neighbors High School at Benjamin Franklin High School (Vars
+ ity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1863,7 +1863,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270204T154500
 DTEND;TZID=America/New_York:20270204T174500
 SUMMARY:Digital Harbor High School vs Academy for College and Career Expl
- oration (ACCE) (Varsity Girls Girls Basketball)
+ oration (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1880,8 +1880,8 @@ UID:ds:1044:7793284@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270204T154500
 DTEND;TZID=America/New_York:20270204T174500
-SUMMARY:Frederick Douglass High School at National Academy Foundation (NA
- F) (Varsity Girls Girls Basketball)
+SUMMARY:Frederick Douglass High School at National Academy Foundation (Va
+ rsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -2025,7 +2025,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270209T154500
 DTEND;TZID=America/New_York:20270209T174500
 SUMMARY:Patterson High School at Academy for College and Career Explorati
- on (ACCE) (Varsity Girls Girls Basketball)
+ on (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -2033,8 +2033,8 @@ UID:ds:1198:7793299@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270209T154500
 DTEND;TZID=America/New_York:20270209T174500
-SUMMARY:Southwestern Multi-Plex at National Academy Foundation (NAF) (Var
- sity Girls Girls Basketball)
+SUMMARY:Southwestern Multi-Plex at National Academy Foundation (Varsity G
+ irls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -2042,8 +2042,8 @@ UID:ds:1232:7793291@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270209T154500
 DTEND;TZID=America/New_York:20270209T174500
-SUMMARY:Western High School vs Ben Franklin @ Masonville Cove (Varsity Gi
- rls Girls Basketball)
+SUMMARY:Western High School vs Benjamin Franklin High School (Varsity Gir
+ ls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -2151,7 +2151,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270211T154500
 DTEND;TZID=America/New_York:20270211T174500
 SUMMARY:Green Street Academy vs Academy for College and Career Exploratio
- n (ACCE) (Varsity Girls Girls Basketball)
+ n (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -2159,8 +2159,8 @@ UID:ds:39438:7793309@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270211T154500
 DTEND;TZID=America/New_York:20270211T174500
-SUMMARY:REACH Lake Clifton at Ben Franklin @ Masonville Cove (Varsity Gir
- ls Girls Basketball)
+SUMMARY:REACH Lake Clifton at Benjamin Franklin High School (Varsity Girl
+ s Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -2249,8 +2249,8 @@ UID:ds:4672:7793315@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270216T154500
 DTEND;TZID=America/New_York:20270216T174500
-SUMMARY:Digital Harbor High School vs Ben Franklin @ Masonville Cove (Var
- sity Girls Girls Basketball)
+SUMMARY:Digital Harbor High School vs Benjamin Franklin High School (Vars
+ ity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -2276,8 +2276,8 @@ UID:ds:41846:7793319@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270216T154500
 DTEND;TZID=America/New_York:20270216T174500
-SUMMARY:Green Street Academy at National Academy Foundation (NAF) (Varsit
- y Girls Girls Basketball)
+SUMMARY:Green Street Academy at National Academy Foundation (Varsity Girl
+ s Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -2295,7 +2295,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270216T154500
 DTEND;TZID=America/New_York:20270216T174500
 SUMMARY:Reginald F. Lewis High School at Academy for College and Career E
- xploration (ACCE) (Varsity Girls Girls Basketball)
+ xploration (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

@@ -63,8 +63,8 @@ UID:ds:975:7583762@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260908T154500
 DTEND;TZID=America/New_York:20260908T174500
-SUMMARY:Baltimore Polytechnic Institute vs Ben Franklin @ Masonville Cove
-  (Varsity Boys Boys Soccer)
+SUMMARY:Baltimore Polytechnic Institute vs Benjamin Franklin High School 
+ (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -81,8 +81,8 @@ UID:ds:4672:7583793@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260908T154500
 DTEND;TZID=America/New_York:20260908T174500
-SUMMARY:Digital Harbor High School vs National Academy Foundation (NAF) (
- Varsity Boys Boys Soccer)
+SUMMARY:Digital Harbor High School vs National Academy Foundation (Varsit
+ y Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -100,7 +100,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260908T154500
 DTEND;TZID=America/New_York:20260908T174500
 SUMMARY:Mergenthaler Vocational-Technical High School vs Academy for Coll
- ege and Career Exploration (ACCE) (Varsity Boys Boys Soccer)
+ ege and Career Exploration (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -127,7 +127,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260910T154500
 DTEND;TZID=America/New_York:20260910T174500
 SUMMARY:Academy for College and Career Exploration at National Academy Fo
- undation (NAF) (Varsity Boys Boys Soccer)
+ undation (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -136,7 +136,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260910T154500
 DTEND;TZID=America/New_York:20260910T174500
 SUMMARY:National Academy Foundation vs Academy for College and Career Exp
- loration (ACCE) (Varsity Boys Boys Soccer)
+ loration (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -206,8 +206,8 @@ UID:ds:4672:7583767@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260915T154500
 DTEND;TZID=America/New_York:20260915T174500
-SUMMARY:Digital Harbor High School at Ben Franklin @ Masonville Cove (Var
- sity Boys Boys Soccer)
+SUMMARY:Digital Harbor High School at Benjamin Franklin High School (Vars
+ ity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -225,7 +225,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260915T154500
 DTEND;TZID=America/New_York:20260915T174500
 SUMMARY:Frederick Douglass High School at Academy for College and Career 
- Exploration (ACCE) (Varsity Boys Boys Soccer)
+ Exploration (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -242,8 +242,8 @@ UID:ds:1149:7583798@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260915T154500
 DTEND;TZID=America/New_York:20260915T174500
-SUMMARY:Patterson High School at National Academy Foundation (NAF) (Varsi
- ty Boys Boys Soccer)
+SUMMARY:Patterson High School at National Academy Foundation (Varsity Boy
+ s Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -270,7 +270,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260917T154500
 DTEND;TZID=America/New_York:20260917T174500
 SUMMARY:Reginald F. Lewis High School vs Academy for College and Career E
- xploration (ACCE) (Varsity Boys Boys Soccer)
+ xploration (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -323,8 +323,8 @@ UID:ds:1031:7583760@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260922T154500
 DTEND;TZID=America/New_York:20260922T174500
-SUMMARY:Edmondson-Westside High School vs Ben Franklin @ Masonville Cove 
- (Varsity Boys Boys Soccer)
+SUMMARY:Edmondson-Westside High School vs Benjamin Franklin High School (
+ Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -360,7 +360,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260922T170000
 DTEND;TZID=America/New_York:20260922T190000
 SUMMARY:Forest Park High School at Academy for College and Career Explora
- tion (ACCE) (Varsity Boys Boys Soccer)
+ tion (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -395,8 +395,8 @@ UID:ds:1031:7583795@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260924T154500
 DTEND;TZID=America/New_York:20260924T174500
-SUMMARY:Edmondson-Westside High School vs National Academy Foundation (NA
- F) (Varsity Boys Boys Soccer)
+SUMMARY:Edmondson-Westside High School vs National Academy Foundation (Va
+ rsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -458,8 +458,8 @@ UID:ds:39203:7583761@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260929T154500
 DTEND;TZID=America/New_York:20260929T174500
-SUMMARY:Benjamin Franklin High School at National Academy Foundation (NAF
- ) (Varsity Boys Boys Soccer)
+SUMMARY:Benjamin Franklin High School at National Academy Foundation (Var
+ sity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -486,7 +486,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260929T154500
 DTEND;TZID=America/New_York:20260929T174500
 SUMMARY:Mergenthaler Vocational-Technical High School at Academy for Coll
- ege and Career Exploration (ACCE) (Varsity Boys Boys Soccer)
+ ege and Career Exploration (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -494,8 +494,8 @@ UID:ds:39881:7583761@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260929T154500
 DTEND;TZID=America/New_York:20260929T174500
-SUMMARY:National Academy Foundation vs Ben Franklin @ Masonville Cove (Va
- rsity Boys Boys Soccer)
+SUMMARY:National Academy Foundation vs Benjamin Franklin High School (Var
+ sity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -557,8 +557,8 @@ UID:ds:1031:7583779@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261006T154500
 DTEND;TZID=America/New_York:20261006T174500
-SUMMARY:Edmondson-Westside High School at Ben Franklin @ Masonville Cove 
- (Varsity Boys Boys Soccer)
+SUMMARY:Edmondson-Westside High School at Benjamin Franklin High School (
+ Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -576,7 +576,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261006T154500
 DTEND;TZID=America/New_York:20261006T174500
 SUMMARY:Frederick Douglass High School vs Academy for College and Career 
- Exploration (ACCE) (Varsity Boys Boys Soccer)
+ Exploration (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -620,8 +620,8 @@ UID:ds:1038:7590557@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261008T154500
 DTEND;TZID=America/New_York:20261008T174500
-SUMMARY:Forest Park High School at Ben Franklin @ Masonville Cove (Varsit
- y Boys Boys Soccer)
+SUMMARY:Forest Park High School at Benjamin Franklin High School (Varsity
+  Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -692,8 +692,8 @@ UID:ds:1031:7583782@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261013T154500
 DTEND;TZID=America/New_York:20261013T174500
-SUMMARY:Edmondson-Westside High School at National Academy Foundation (NA
- F) (Varsity Boys Boys Soccer)
+SUMMARY:Edmondson-Westside High School at National Academy Foundation (Va
+ rsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -720,7 +720,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261013T154500
 DTEND;TZID=America/New_York:20261013T174500
 SUMMARY:Reginald F. Lewis High School at Academy for College and Career E
- xploration (ACCE) (Varsity Boys Boys Soccer)
+ xploration (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -737,8 +737,8 @@ UID:ds:1038:7590556@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261015T140000
 DTEND;TZID=America/New_York:20261015T160000
-SUMMARY:Forest Park High School at National Academy Foundation (NAF) (Var
- sity Boys Boys Soccer)
+SUMMARY:Forest Park High School at National Academy Foundation (Varsity B
+ oys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -809,8 +809,8 @@ UID:ds:39203:7583792@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261020T154500
 DTEND;TZID=America/New_York:20261020T174500
-SUMMARY:Benjamin Franklin High School vs National Academy Foundation (NAF
- ) (Varsity Boys Boys Soccer)
+SUMMARY:Benjamin Franklin High School vs National Academy Foundation (Var
+ sity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -828,7 +828,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261020T154500
 DTEND;TZID=America/New_York:20261020T174500
 SUMMARY:Forest Park High School at Academy for College and Career Explora
- tion (ACCE) (Varsity Boys Boys Soccer)
+ tion (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -845,8 +845,8 @@ UID:ds:39881:7583792@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261020T154500
 DTEND;TZID=America/New_York:20261020T174500
-SUMMARY:National Academy Foundation at Ben Franklin @ Masonville Cove (Va
- rsity Boys Boys Soccer)
+SUMMARY:National Academy Foundation at Benjamin Franklin High School (Var
+ sity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -881,8 +881,8 @@ UID:ds:38229:7591710@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261022T154500
 DTEND;TZID=America/New_York:20261022T174500
-SUMMARY:Academy for College and Career Exploration at Ben Franklin @ Maso
- nville Cove (Varsity Boys Boys Soccer)
+SUMMARY:Academy for College and Career Exploration at Benjamin Franklin H
+ igh School (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -891,7 +891,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261022T154500
 DTEND;TZID=America/New_York:20261022T174500
 SUMMARY:Benjamin Franklin High School vs Academy for College and Career E
- xploration (ACCE) (Varsity Boys Boys Soccer)
+ xploration (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

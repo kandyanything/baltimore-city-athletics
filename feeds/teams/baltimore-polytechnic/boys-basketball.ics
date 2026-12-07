@@ -73,8 +73,8 @@ UID:ds:975:7692629@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T154500
 DTEND;TZID=America/New_York:20261210T174500
-SUMMARY:Baltimore Polytechnic Institute vs Ben Franklin @ Masonville Cove
-  (Junior Varsity Boys Boys Basketball)
+SUMMARY:Baltimore Polytechnic Institute vs Benjamin Franklin High School 
+ (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -82,8 +82,8 @@ UID:ds:975:7692659@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T154500
 DTEND;TZID=America/New_York:20261210T174500
-SUMMARY:Baltimore Polytechnic Institute vs Ben Franklin @ Masonville Cove
-  (Varsity Boys Boys Basketball)
+SUMMARY:Baltimore Polytechnic Institute vs Benjamin Franklin High School 
+ (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

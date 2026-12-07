@@ -55,8 +55,8 @@ UID:ds:4671:7586309@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260916T154500
 DTEND;TZID=America/New_York:20260916T174500
-SUMMARY:Reginald F. Lewis High School at National Academy Foundation (NAF
- ) (Varsity Girls Volleyball)
+SUMMARY:Reginald F. Lewis High School at National Academy Foundation (Var
+ sity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -73,8 +73,8 @@ UID:ds:4671:7586310@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260916T171500
 DTEND;TZID=America/New_York:20260916T191500
-SUMMARY:Reginald F. Lewis High School at National Academy Foundation (NAF
- ) (Varsity Girls Volleyball)
+SUMMARY:Reginald F. Lewis High School at National Academy Foundation (Var
+ sity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -181,8 +181,8 @@ UID:ds:4671:7586303@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261007T154500
 DTEND;TZID=America/New_York:20261007T174500
-SUMMARY:Reginald F. Lewis High School at Ben Franklin @ Masonville Cove (
- Varsity Girls Volleyball)
+SUMMARY:Reginald F. Lewis High School at Benjamin Franklin High School (V
+ arsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -199,8 +199,8 @@ UID:ds:4671:7586304@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261007T171500
 DTEND;TZID=America/New_York:20261007T191500
-SUMMARY:Reginald F. Lewis High School at Ben Franklin @ Masonville Cove (
- Varsity Girls Volleyball)
+SUMMARY:Reginald F. Lewis High School at Benjamin Franklin High School (V
+ arsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT

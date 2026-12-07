@@ -73,7 +73,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260911T150000
 DTEND;TZID=America/New_York:20260911T170000
 SUMMARY:Carver Vocational-Technical High School at National Academy Found
- ation (NAF) (Varsity Girls Flag Football)
+ ation (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -117,8 +117,8 @@ UID:ds:4672:7586381@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260914T154500
 DTEND;TZID=America/New_York:20260914T174500
-SUMMARY:Digital Harbor High School vs National Academy Foundation (NAF) (
- Varsity Girls Flag Football)
+SUMMARY:Digital Harbor High School vs National Academy Foundation (Varsit
+ y Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -181,7 +181,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260917T154500
 DTEND;TZID=America/New_York:20260917T174500
 SUMMARY:Forest Park High School at Academy for College and Career Explora
- tion (ACCE) (Varsity Girls Flag Football)
+ tion (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -235,7 +235,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260922T154500
 DTEND;TZID=America/New_York:20260922T174500
 SUMMARY:Mergenthaler Vocational-Technical High School vs Academy for Coll
- ege and Career Exploration (ACCE) (Varsity Girls Flag Football)
+ ege and Career Exploration (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -243,8 +243,8 @@ UID:ds:41571:7595659@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260923T154500
 DTEND;TZID=America/New_York:20260923T174500
-SUMMARY:City Neighbors High School at National Academy Foundation (NAF) (
- Varsity Girls Flag Football)
+SUMMARY:City Neighbors High School at National Academy Foundation (Varsit
+ y Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -315,8 +315,8 @@ UID:ds:975:7586383@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260928T154500
 DTEND;TZID=America/New_York:20260928T174500
-SUMMARY:Baltimore Polytechnic Institute vs National Academy Foundation (N
- AF) (Varsity Girls Flag Football)
+SUMMARY:Baltimore Polytechnic Institute vs National Academy Foundation (V
+ arsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -361,7 +361,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260928T154500
 DTEND;TZID=America/New_York:20260928T174500
 SUMMARY:Western High School at Academy for College and Career Exploration
-  (ACCE) (Varsity Girls Flag Football)
+  (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -369,8 +369,8 @@ UID:ds:39438:7595683@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260930T154500
 DTEND;TZID=America/New_York:20260930T174500
-SUMMARY:REACH Lake Clifton at National Academy Foundation (NAF) (Varsity 
- Girls Flag Football)
+SUMMARY:REACH Lake Clifton at National Academy Foundation (Varsity Girls 
+ Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -460,7 +460,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261005T154500
 DTEND;TZID=America/New_York:20261005T174500
 SUMMARY:Green Street Academy vs Academy for College and Career Exploratio
- n (ACCE) (Varsity Girls Flag Football)
+ n (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -487,7 +487,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261008T154500
 DTEND;TZID=America/New_York:20261008T174500
 SUMMARY:Academy for College and Career Exploration at National Academy Fo
- undation (NAF) (Varsity Girls Flag Football)
+ undation (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -523,7 +523,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261008T154500
 DTEND;TZID=America/New_York:20261008T174500
 SUMMARY:National Academy Foundation vs Academy for College and Career Exp
- loration (ACCE) (Varsity Girls Flag Football)
+ loration (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -568,7 +568,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261012T154500
 DTEND;TZID=America/New_York:20261012T174500
 SUMMARY:Digital Harbor High School vs Academy for College and Career Expl
- oration (ACCE) (Varsity Girls Flag Football)
+ oration (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -577,7 +577,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261012T154500
 DTEND;TZID=America/New_York:20261012T174500
 SUMMARY:Mergenthaler Vocational-Technical High School at National Academy
-  Foundation (NAF) (Varsity Girls Flag Football)
+  Foundation (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -666,8 +666,8 @@ UID:ds:1232:7586384@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261015T154500
 DTEND;TZID=America/New_York:20261015T174500
-SUMMARY:Western High School vs National Academy Foundation (NAF) (Varsity
-  Girls Flag Football)
+SUMMARY:Western High School vs National Academy Foundation (Varsity Girls
+  Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -720,8 +720,8 @@ UID:ds:41846:7714850@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261023T140000
 DTEND;TZID=America/New_York:20261023T160000
-SUMMARY:Green Street Academy at National Academy Foundation (NAF) (Varsit
- y Girls Flag Football)
+SUMMARY:Green Street Academy at National Academy Foundation (Varsity Girl
+ s Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Away - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT

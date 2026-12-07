@@ -92,7 +92,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T154500
 DTEND;TZID=America/New_York:20270105T174500
 SUMMARY:Mergenthaler Vocational-Technical High School vs Academy for Coll
- ege and Career Exploration (ACCE) (Varsity Girls Girls Basketball)
+ ege and Career Exploration (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -127,8 +127,8 @@ UID:ds:1108:7793221@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T154500
 DTEND;TZID=America/New_York:20270114T174500
-SUMMARY:Mergenthaler Vocational-Technical High School at Ben Franklin @ M
- asonville Cove (Varsity Girls Girls Basketball)
+SUMMARY:Mergenthaler Vocational-Technical High School at Benjamin Frankli
+ n High School (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

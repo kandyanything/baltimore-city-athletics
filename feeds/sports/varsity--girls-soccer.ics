@@ -72,8 +72,8 @@ UID:ds:1031:7583843@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260909T154500
 DTEND;TZID=America/New_York:20260909T174500
-SUMMARY:Edmondson-Westside High School vs National Academy Foundation (NA
- F) (Varsity Girls Girls Soccer)
+SUMMARY:Edmondson-Westside High School vs National Academy Foundation (Va
+ rsity Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -90,8 +90,8 @@ UID:ds:1232:7583825@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260909T154500
 DTEND;TZID=America/New_York:20260909T174500
-SUMMARY:Western High School vs Ben Franklin @ Masonville Cove (Varsity Gi
- rls Girls Soccer)
+SUMMARY:Western High School vs Benjamin Franklin High School (Varsity Gir
+ ls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -162,8 +162,8 @@ UID:ds:1149:7583845@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260916T154500
 DTEND;TZID=America/New_York:20260916T174500
-SUMMARY:Patterson High School at Ben Franklin @ Masonville Cove (Varsity 
- Girls Girls Soccer)
+SUMMARY:Patterson High School at Benjamin Franklin High School (Varsity G
+ irls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -171,8 +171,8 @@ UID:ds:1232:7583857@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260916T154500
 DTEND;TZID=America/New_York:20260916T174500
-SUMMARY:Western High School at National Academy Foundation (NAF) (Varsity
-  Girls Girls Soccer)
+SUMMARY:Western High School at National Academy Foundation (Varsity Girls
+  Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -180,8 +180,8 @@ UID:ds:974:7583822@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260923T154500
 DTEND;TZID=America/New_York:20260923T174500
-SUMMARY:Baltimore City College vs Ben Franklin @ Masonville Cove (Varsity
-  Girls Girls Soccer)
+SUMMARY:Baltimore City College vs Benjamin Franklin High School (Varsity 
+ Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -225,8 +225,8 @@ UID:ds:1149:7583844@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260923T154500
 DTEND;TZID=America/New_York:20260923T174500
-SUMMARY:Patterson High School vs National Academy Foundation (NAF) (Varsi
- ty Girls Girls Soccer)
+SUMMARY:Patterson High School vs National Academy Foundation (Varsity Gir
+ ls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -261,8 +261,8 @@ UID:ds:974:7583828@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260930T154500
 DTEND;TZID=America/New_York:20260930T174500
-SUMMARY:Baltimore City College at National Academy Foundation (NAF) (Vars
- ity Girls Girls Soccer)
+SUMMARY:Baltimore City College at National Academy Foundation (Varsity Gi
+ rls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -324,8 +324,8 @@ UID:ds:4672:7583830@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261005T154500
 DTEND;TZID=America/New_York:20261005T174500
-SUMMARY:Digital Harbor High School at Ben Franklin @ Masonville Cove (Var
- sity Girls Girls Soccer)
+SUMMARY:Digital Harbor High School at Benjamin Franklin High School (Vars
+ ity Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -369,8 +369,8 @@ UID:ds:4672:7583832@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261007T154500
 DTEND;TZID=America/New_York:20261007T174500
-SUMMARY:Digital Harbor High School at National Academy Foundation (NAF) (
- Varsity Girls Girls Soccer)
+SUMMARY:Digital Harbor High School at National Academy Foundation (Varsit
+ y Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -423,8 +423,8 @@ UID:ds:39203:7583841@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261012T154500
 DTEND;TZID=America/New_York:20261012T174500
-SUMMARY:Benjamin Franklin High School vs National Academy Foundation (NAF
- ) (Varsity Girls Girls Soccer)
+SUMMARY:Benjamin Franklin High School vs National Academy Foundation (Var
+ sity Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -441,8 +441,8 @@ UID:ds:39881:7583841@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261012T154500
 DTEND;TZID=America/New_York:20261012T174500
-SUMMARY:National Academy Foundation at Ben Franklin @ Masonville Cove (Va
- rsity Girls Girls Soccer)
+SUMMARY:National Academy Foundation at Benjamin Franklin High School (Var
+ sity Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -486,8 +486,8 @@ UID:ds:975:7583824@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261019T154500
 DTEND;TZID=America/New_York:20261019T174500
-SUMMARY:Baltimore Polytechnic Institute vs Ben Franklin @ Masonville Cove
-  (Varsity Girls Girls Soccer)
+SUMMARY:Baltimore Polytechnic Institute vs Benjamin Franklin High School 
+ (Varsity Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -558,8 +558,8 @@ UID:ds:975:7583852@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261023T154500
 DTEND;TZID=America/New_York:20261023T174500
-SUMMARY:Baltimore Polytechnic Institute at National Academy Foundation (N
- AF) (Varsity Girls Girls Soccer)
+SUMMARY:Baltimore Polytechnic Institute at National Academy Foundation (V
+ arsity Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -585,8 +585,8 @@ UID:ds:1031:7583823@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261023T154500
 DTEND;TZID=America/New_York:20261023T174500
-SUMMARY:Edmondson-Westside High School vs Ben Franklin @ Masonville Cove 
- (Varsity Girls Girls Soccer)
+SUMMARY:Edmondson-Westside High School vs Benjamin Franklin High School (
+ Varsity Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

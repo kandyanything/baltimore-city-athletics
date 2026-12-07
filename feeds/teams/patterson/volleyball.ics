@@ -55,8 +55,8 @@ UID:ds:1149:7595719@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260914T154500
 DTEND;TZID=America/New_York:20260914T174500
-SUMMARY:Patterson High School vs National Academy Foundation (NAF) (Varsi
- ty Girls Volleyball)
+SUMMARY:Patterson High School vs National Academy Foundation (Varsity Gir
+ ls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -154,8 +154,8 @@ UID:ds:1149:7586158@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261002T154500
 DTEND;TZID=America/New_York:20261002T174500
-SUMMARY:Patterson High School vs Ben Franklin @ Masonville Cove (Varsity 
- Girls Volleyball)
+SUMMARY:Patterson High School vs Benjamin Franklin High School (Varsity G
+ irls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -172,8 +172,8 @@ UID:ds:1149:7586159@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261002T171500
 DTEND;TZID=America/New_York:20261002T191500
-SUMMARY:Patterson High School vs Ben Franklin @ Masonville Cove (Varsity 
- Girls Volleyball)
+SUMMARY:Patterson High School vs Benjamin Franklin High School (Varsity G
+ irls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -323,8 +323,8 @@ UID:ds:1149:7586280@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261026T154500
 DTEND;TZID=America/New_York:20261026T174500
-SUMMARY:Patterson High School vs National Academy Foundation (NAF) (Varsi
- ty Girls Volleyball)
+SUMMARY:Patterson High School vs National Academy Foundation (Varsity Gir
+ ls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

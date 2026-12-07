@@ -64,8 +64,8 @@ UID:ds:975:7586421@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261014T161500
 DTEND;TZID=America/New_York:20261014T181500
-SUMMARY:Baltimore Polytechnic Institute at Ben Franklin @ Masonville Cove
-  (Varsity Coed Coed Cross Country)
+SUMMARY:Baltimore Polytechnic Institute at Benjamin Franklin High School 
+ (Varsity Coed Coed Cross Country)
 DESCRIPTION:Varsity Coed Coed Cross Country - Away - 4:15 PM
 END:VEVENT
 END:VCALENDAR

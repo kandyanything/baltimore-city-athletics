@@ -73,8 +73,8 @@ UID:ds:1031:7593988@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261007T154500
 DTEND;TZID=America/New_York:20261007T174500
-SUMMARY:Edmondson-Westside High School vs Ben Franklin @ Masonville Cove 
- (Varsity Coed Coed Cross Country)
+SUMMARY:Edmondson-Westside High School vs Benjamin Franklin High School (
+ Varsity Coed Coed Cross Country)
 DESCRIPTION:Varsity Coed Coed Cross Country - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -82,8 +82,8 @@ UID:ds:1031:7586421@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261014T161500
 DTEND;TZID=America/New_York:20261014T181500
-SUMMARY:Edmondson-Westside High School at Ben Franklin @ Masonville Cove 
- (Varsity Coed Coed Cross Country)
+SUMMARY:Edmondson-Westside High School at Benjamin Franklin High School (
+ Varsity Coed Coed Cross Country)
 DESCRIPTION:Varsity Coed Coed Cross Country - Away - 4:15 PM
 END:VEVENT
 END:VCALENDAR

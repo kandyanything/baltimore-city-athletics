@@ -74,7 +74,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260911T150000
 DTEND;TZID=America/New_York:20260911T170000
 SUMMARY:Carver Vocational-Technical High School at National Academy Found
- ation (NAF) (Varsity Girls Flag Football)
+ ation (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -326,7 +326,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261002T154500
 DTEND;TZID=America/New_York:20261002T174500
 SUMMARY:Carver Vocational-Technical High School at National Academy Found
- ation (NAF) (Varsity Girls Volleyball)
+ ation (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -487,8 +487,8 @@ UID:ds:1003:7586421@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261014T161500
 DTEND;TZID=America/New_York:20261014T181500
-SUMMARY:Carver Vocational-Technical High School at Ben Franklin @ Masonvi
- lle Cove (Varsity Coed Coed Cross Country)
+SUMMARY:Carver Vocational-Technical High School at Benjamin Franklin High
+  School (Varsity Coed Coed Cross Country)
 DESCRIPTION:Varsity Coed Coed Cross Country - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -523,8 +523,8 @@ UID:ds:1003:7586153@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261021T154500
 DTEND;TZID=America/New_York:20261021T174500
-SUMMARY:Carver Vocational-Technical High School vs Ben Franklin @ Masonvi
- lle Cove (Varsity Girls Volleyball)
+SUMMARY:Carver Vocational-Technical High School vs Benjamin Franklin High
+  School (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -541,8 +541,8 @@ UID:ds:1003:7586154@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261021T171500
 DTEND;TZID=America/New_York:20261021T191500
-SUMMARY:Carver Vocational-Technical High School vs Ben Franklin @ Masonvi
- lle Cove (Varsity Girls Volleyball)
+SUMMARY:Carver Vocational-Technical High School vs Benjamin Franklin High
+  School (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -568,8 +568,8 @@ UID:ds:1003:7586038@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261023T150000
 DTEND;TZID=America/New_York:20261023T170000
-SUMMARY:Carver Vocational-Technical High School at Ben Franklin @ Masonvi
- lle Cove (Varsity Boys Football)
+SUMMARY:Carver Vocational-Technical High School at Benjamin Franklin High
+  School (Varsity Boys Football)
 DESCRIPTION:Varsity Boys Football - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -614,7 +614,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T154500
 DTEND;TZID=America/New_York:20261208T174500
 SUMMARY:Carver Vocational-Technical High School vs Academy for College an
- d Career Exploration (ACCE) (Varsity Girls Girls Basketball)
+ d Career Exploration (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -753,15 +753,6 @@ SUMMARY:Carver Vocational-Technical High School vs Paul Laurence Dunbar H
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:1003:7777737@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270128T154500
-DTEND;TZID=America/New_York:20270128T174500
-SUMMARY:Carver Vocational-Technical High School at Paul Laurence Dunbar H
- igh School (Junior Varsity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:1003:7793258@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T154500
@@ -769,6 +760,15 @@ DTEND;TZID=America/New_York:20270128T174500
 SUMMARY:Carver Vocational-Technical High School at Paul Laurence Dunbar H
  igh School (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1003:7777737@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270128T154500
+DTEND;TZID=America/New_York:20270128T174500
+SUMMARY:Carver Vocational-Technical High School at Paul Laurence Dunbar H
+ igh School (Junior Varsity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1003:7777641@baltimore-city-schools-athletics
@@ -802,8 +802,8 @@ UID:ds:1003:7793270@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270202T154500
 DTEND;TZID=America/New_York:20270202T174500
-SUMMARY:Carver Vocational-Technical High School vs Ben Franklin @ Masonvi
- lle Cove (Varsity Girls Girls Basketball)
+SUMMARY:Carver Vocational-Technical High School vs Benjamin Franklin High
+  School (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

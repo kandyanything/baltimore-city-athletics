@@ -92,7 +92,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T154500
 DTEND;TZID=America/New_York:20270107T174500
 SUMMARY:Frederick Douglass High School vs Academy for College and Career 
- Exploration (ACCE) (Varsity Girls Girls Basketball)
+ Exploration (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -100,8 +100,8 @@ UID:ds:1044:7793209@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T154500
 DTEND;TZID=America/New_York:20270112T174500
-SUMMARY:Frederick Douglass High School vs National Academy Foundation (NA
- F) (Varsity Girls Girls Basketball)
+SUMMARY:Frederick Douglass High School vs National Academy Foundation (Va
+ rsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -172,8 +172,8 @@ UID:ds:1044:7793284@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270204T154500
 DTEND;TZID=America/New_York:20270204T174500
-SUMMARY:Frederick Douglass High School at National Academy Foundation (NA
- F) (Varsity Girls Girls Basketball)
+SUMMARY:Frederick Douglass High School at National Academy Foundation (Va
+ rsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

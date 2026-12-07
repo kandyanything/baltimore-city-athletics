@@ -422,8 +422,8 @@ UID:ds:1031:7586075@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261002T154500
 DTEND;TZID=America/New_York:20261002T174500
-SUMMARY:Edmondson-Westside High School vs Ben Franklin @ Masonville Cove 
- (Varsity Boys Football)
+SUMMARY:Edmondson-Westside High School vs Benjamin Franklin High School (
+ Varsity Boys Football)
 DESCRIPTION:Varsity Boys Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -584,8 +584,8 @@ UID:ds:39438:7586041@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261015T154500
 DTEND;TZID=America/New_York:20261015T174500
-SUMMARY:REACH Lake Clifton at Ben Franklin @ Masonville Cove (Varsity Boy
- s Football)
+SUMMARY:REACH Lake Clifton at Benjamin Franklin High School (Varsity Boys
+  Football)
 DESCRIPTION:Varsity Boys Football - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -629,8 +629,8 @@ UID:ds:1003:7586038@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261023T150000
 DTEND;TZID=America/New_York:20261023T170000
-SUMMARY:Carver Vocational-Technical High School at Ben Franklin @ Masonvi
- lle Cove (Varsity Boys Football)
+SUMMARY:Carver Vocational-Technical High School at Benjamin Franklin High
+  School (Varsity Boys Football)
 DESCRIPTION:Varsity Boys Football - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -728,8 +728,8 @@ UID:ds:4671:7586118@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261030T150000
 DTEND;TZID=America/New_York:20261030T170000
-SUMMARY:Reginald F. Lewis High School vs Ben Franklin @ Masonville Cove (
- Varsity Boys Football)
+SUMMARY:Reginald F. Lewis High School vs Benjamin Franklin High School (V
+ arsity Boys Football)
 DESCRIPTION:Varsity Boys Football - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT

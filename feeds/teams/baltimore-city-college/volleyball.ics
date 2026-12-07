@@ -227,7 +227,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261014T154500
 DTEND;TZID=America/New_York:20261014T174500
 SUMMARY:Baltimore City College vs Academy for College and Career Explorat
- ion (ACCE) (Varsity Girls Volleyball)
+ ion (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -245,7 +245,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261014T171500
 DTEND;TZID=America/New_York:20261014T191500
 SUMMARY:Baltimore City College vs Academy for College and Career Explorat
- ion (ACCE) (Varsity Girls Volleyball)
+ ion (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 5:15 PM
 END:VEVENT
 END:VCALENDAR

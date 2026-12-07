@@ -74,7 +74,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260908T154500
 DTEND;TZID=America/New_York:20260908T174500
 SUMMARY:Mergenthaler Vocational-Technical High School vs Academy for Coll
- ege and Career Exploration (ACCE) (Varsity Boys Boys Soccer)
+ ege and Career Exploration (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -362,7 +362,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260922T154500
 DTEND;TZID=America/New_York:20260922T174500
 SUMMARY:Mergenthaler Vocational-Technical High School vs Academy for Coll
- ege and Career Exploration (ACCE) (Varsity Girls Flag Football)
+ ege and Career Exploration (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -470,7 +470,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260929T154500
 DTEND;TZID=America/New_York:20260929T174500
 SUMMARY:Mergenthaler Vocational-Technical High School at Academy for Coll
- ege and Career Exploration (ACCE) (Varsity Boys Boys Soccer)
+ ege and Career Exploration (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -497,7 +497,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260930T154500
 DTEND;TZID=America/New_York:20260930T174500
 SUMMARY:Mergenthaler Vocational-Technical High School at Academy for Coll
- ege and Career Exploration (ACCE) (Varsity Girls Volleyball)
+ ege and Career Exploration (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -515,7 +515,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260930T171500
 DTEND;TZID=America/New_York:20260930T191500
 SUMMARY:Mergenthaler Vocational-Technical High School at Academy for Coll
- ege and Career Exploration (ACCE) (Varsity Girls Volleyball)
+ ege and Career Exploration (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -641,7 +641,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261012T154500
 DTEND;TZID=America/New_York:20261012T174500
 SUMMARY:Mergenthaler Vocational-Technical High School at National Academy
-  Foundation (NAF) (Varsity Girls Flag Football)
+  Foundation (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -983,7 +983,7 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T154500
 DTEND;TZID=America/New_York:20270105T174500
 SUMMARY:Mergenthaler Vocational-Technical High School vs Academy for Coll
- ege and Career Exploration (ACCE) (Varsity Girls Girls Basketball)
+ ege and Career Exploration (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1072,8 +1072,8 @@ UID:ds:1108:7793221@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T154500
 DTEND;TZID=America/New_York:20270114T174500
-SUMMARY:Mergenthaler Vocational-Technical High School at Ben Franklin @ M
- asonville Cove (Varsity Girls Girls Basketball)
+SUMMARY:Mergenthaler Vocational-Technical High School at Benjamin Frankli
+ n High School (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT

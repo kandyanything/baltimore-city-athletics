@@ -64,8 +64,8 @@ UID:ds:1044:7586207@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260918T154500
 DTEND;TZID=America/New_York:20260918T174500
-SUMMARY:Frederick Douglass High School at Ben Franklin @ Masonville Cove 
- (Varsity Girls Volleyball)
+SUMMARY:Frederick Douglass High School at Benjamin Franklin High School (
+ Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -244,8 +244,8 @@ UID:ds:1044:7586278@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261027T154500
 DTEND;TZID=America/New_York:20261027T174500
-SUMMARY:Frederick Douglass High School vs National Academy Foundation (NA
- F) (Varsity Girls Volleyball)
+SUMMARY:Frederick Douglass High School vs National Academy Foundation (Va
+ rsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
