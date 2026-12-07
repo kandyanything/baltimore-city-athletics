@@ -81,3 +81,14 @@
 
 /* hero photos sit back a little behind the headline and Next Up */
 .hero .slide img { filter: saturate(.85) brightness(.88); }
+
+/* mission: homepage band and About page lead */
+.mission-band { padding-bottom: 0; }
+.mission-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(28px, 5vw, 80px); align-items: start; padding-bottom: clamp(36px, 5vw, 64px); border-bottom: 1px solid var(--line); }
+.mission-grid h2 { font-size: clamp(40px, 5.2vw, 72px); line-height: .95; margin-top: 10px; }
+.mission-copy { display: grid; gap: 16px; justify-items: start; }
+.mission-copy p { color: var(--ink-2); font-size: 17px; line-height: 1.65; max-width: 62ch; }
+.mission-lead { font-size: 20px !important; line-height: 1.55 !important; color: var(--ink) !important; }
+.mission-copy .btn { margin-top: 6px; }
+.prose .mission-lead { margin-bottom: 4px; }
+@media (max-width: 860px) { .mission-grid { grid-template-columns: 1fr; } }
