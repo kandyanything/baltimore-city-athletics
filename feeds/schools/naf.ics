@@ -267,15 +267,6 @@ SUMMARY:National Academy Foundation vs City Neighbors High School (Varsit
 DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39881:7583844@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260923T154500
-DTEND;TZID=America/New_York:20260923T174500
-SUMMARY:National Academy Foundation at Patterson High School (Varsity Gir
- ls Girls Soccer)
-DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:39881:7586332@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260923T154500
@@ -283,6 +274,15 @@ DTEND;TZID=America/New_York:20260923T174500
 SUMMARY:National Academy Foundation vs Western High School (Varsity Girls
   Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39881:7583844@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260923T154500
+DTEND;TZID=America/New_York:20260923T174500
+SUMMARY:National Academy Foundation at Patterson High School (Varsity Gir
+ ls Girls Soccer)
+DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1149:7583844@baltimore-city-schools-athletics
@@ -573,15 +573,6 @@ SUMMARY:Mergenthaler Vocational-Technical High School at National Academy
 DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39881:7583841@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261012T154500
-DTEND;TZID=America/New_York:20261012T174500
-SUMMARY:National Academy Foundation at Benjamin Franklin High School (Var
- sity Girls Girls Soccer)
-DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:39881:7586378@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261012T154500
@@ -589,6 +580,15 @@ DTEND;TZID=America/New_York:20261012T174500
 SUMMARY:National Academy Foundation vs Mergenthaler Vocational-Technical 
  High School (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39881:7583841@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261012T154500
+DTEND;TZID=America/New_York:20261012T174500
+SUMMARY:National Academy Foundation at Benjamin Franklin High School (Var
+ sity Girls Girls Soccer)
+DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1031:7583782@baltimore-city-schools-athletics
@@ -1005,15 +1005,6 @@ SUMMARY:National Academy Foundation at Frederick Douglass High School (Va
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39881:7845460@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270119T154500
-DTEND;TZID=America/New_York:20270119T174500
-SUMMARY:National Academy Foundation vs Southwestern Multi-Plex (Varsity B
- oys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:39881:7793233@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T154500
@@ -1021,6 +1012,15 @@ DTEND;TZID=America/New_York:20270119T174500
 SUMMARY:National Academy Foundation at Southwestern Multi-Plex (Varsity G
  irls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39881:7845460@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270119T154500
+DTEND;TZID=America/New_York:20270119T174500
+SUMMARY:National Academy Foundation vs Southwestern Multi-Plex (Varsity B
+ oys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1198:7793233@baltimore-city-schools-athletics
@@ -1122,15 +1122,6 @@ SUMMARY:National Academy Foundation at Coppin Academy (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:38229:7845455@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270128T154500
-DTEND;TZID=America/New_York:20270128T174500
-SUMMARY:Academy for College and Career Exploration at National Academy Fo
- undation (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:38229:7793263@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T154500
@@ -1140,13 +1131,13 @@ SUMMARY:Academy for College and Career Exploration vs National Academy Fo
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39881:7845455@baltimore-city-schools-athletics
+UID:ds:38229:7845455@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T154500
 DTEND;TZID=America/New_York:20270128T174500
-SUMMARY:National Academy Foundation vs Academy for College and Career Exp
- loration (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
+SUMMARY:Academy for College and Career Exploration at National Academy Fo
+ undation (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39881:7793263@baltimore-city-schools-athletics
@@ -1156,6 +1147,15 @@ DTEND;TZID=America/New_York:20270128T174500
 SUMMARY:National Academy Foundation at Academy for College and Career Exp
  loration (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39881:7845455@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270128T154500
+DTEND;TZID=America/New_York:20270128T174500
+SUMMARY:National Academy Foundation vs Academy for College and Career Exp
+ loration (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:41571:7793272@baltimore-city-schools-athletics
