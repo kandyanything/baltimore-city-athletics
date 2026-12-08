@@ -87,15 +87,6 @@ SUMMARY:REACH Lake Clifton at Paul Laurence Dunbar High School (Junior Va
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:4672:7777731@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270121T154500
-DTEND;TZID=America/New_York:20270121T174500
-SUMMARY:Digital Harbor High School vs Paul Laurence Dunbar High School (J
- unior Varsity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:975:7777734@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T154500

@@ -4,7 +4,7 @@
     <title>Baltimore City Schools Athletics — Reginald F. Lewis High School</title>
     <link>/</link>
     <description>Upcoming games for Reginald F. Lewis High School.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 17:28:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:06:01 GMT</lastBuildDate>
     <item>
       <title>Benjamin Franklin High School vs Reginald F. Lewis High School — Varsity Girls Girls Basketball</title>
       <description>2026-12-08 3:45 PM — Scheduled</description>
@@ -12,10 +12,34 @@
       <guid isPermaLink="false">ds:39203:7793151</guid>
     </item>
     <item>
+      <title>Benjamin Franklin High School at Reginald F. Lewis High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2026-12-08 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 08 Dec 2026 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:39203:7845503</guid>
+    </item>
+    <item>
       <title>Reginald F. Lewis High School at Benjamin Franklin High School — Varsity Girls Girls Basketball</title>
       <description>2026-12-08 3:45 PM — Scheduled</description>
       <pubDate>Tue, 08 Dec 2026 19:45:00 GMT</pubDate>
       <guid isPermaLink="false">ds:4671:7793151</guid>
+    </item>
+    <item>
+      <title>Reginald F. Lewis High School vs Benjamin Franklin High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2026-12-08 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 08 Dec 2026 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:4671:7845503</guid>
+    </item>
+    <item>
+      <title>Benjamin Franklin High School at Reginald F. Lewis High School — Varsity Boys Boys Basketball</title>
+      <description>2026-12-08 5:30 PM — Scheduled</description>
+      <pubDate>Tue, 08 Dec 2026 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:39203:7845469</guid>
+    </item>
+    <item>
+      <title>Reginald F. Lewis High School vs Benjamin Franklin High School — Varsity Boys Boys Basketball</title>
+      <description>2026-12-08 5:30 PM — Scheduled</description>
+      <pubDate>Tue, 08 Dec 2026 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:4671:7845469</guid>
     </item>
     <item>
       <title>Reginald F. Lewis High School at Southwestern Multi-Plex — Varsity Girls Girls Basketball</title>
@@ -54,6 +78,12 @@
       <guid isPermaLink="false">ds:1149:7614118</guid>
     </item>
     <item>
+      <title>Patterson High School at Reginald F. Lewis High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2026-12-17 3:45 PM — Scheduled</description>
+      <pubDate>Thu, 17 Dec 2026 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1149:7845557</guid>
+    </item>
+    <item>
       <title>Patterson High School at Reginald F. Lewis High School — Varsity Boys Boys Basketball</title>
       <description>2026-12-17 5:15 PM — Scheduled</description>
       <pubDate>Thu, 17 Dec 2026 21:15:00 GMT</pubDate>
@@ -66,10 +96,28 @@
       <guid isPermaLink="false">ds:1044:7793177</guid>
     </item>
     <item>
+      <title>Frederick Douglass High School vs Reginald F. Lewis High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2026-12-22 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 22 Dec 2026 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1044:7845543</guid>
+    </item>
+    <item>
+      <title>Frederick Douglass High School vs Reginald F. Lewis High School — Varsity Boys Boys Basketball</title>
+      <description>2026-12-22 5:30 PM — Scheduled</description>
+      <pubDate>Tue, 22 Dec 2026 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1044:7845434</guid>
+    </item>
+    <item>
       <title>REACH Lake Clifton at Reginald F. Lewis High School — Varsity Girls Girls Basketball</title>
       <description>2027-01-05 3:45 PM — Scheduled</description>
       <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
       <guid isPermaLink="false">ds:39438:7793191</guid>
+    </item>
+    <item>
+      <title>REACH Lake Clifton vs Reginald F. Lewis High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:39438:7845545</guid>
     </item>
     <item>
       <title>Reginald F. Lewis High School vs REACH Lake Clifton — Varsity Girls Girls Basketball</title>
@@ -78,16 +126,52 @@
       <guid isPermaLink="false">ds:4671:7793191</guid>
     </item>
     <item>
+      <title>Reginald F. Lewis High School at REACH Lake Clifton — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:4671:7845545</guid>
+    </item>
+    <item>
+      <title>REACH Lake Clifton vs Reginald F. Lewis High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 5:30 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:39438:7845448</guid>
+    </item>
+    <item>
+      <title>Reginald F. Lewis High School at REACH Lake Clifton — Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 5:30 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:4671:7845448</guid>
+    </item>
+    <item>
+      <title>Green Street Academy vs Reginald F. Lewis High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-01-07 3:45 PM — Scheduled</description>
+      <pubDate>Thu, 07 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41846:7845544</guid>
+    </item>
+    <item>
       <title>Green Street Academy at Reginald F. Lewis High School — Varsity Girls Girls Basketball</title>
       <description>2027-01-07 3:45 PM — Scheduled</description>
       <pubDate>Thu, 07 Jan 2027 19:45:00 GMT</pubDate>
       <guid isPermaLink="false">ds:41846:7793198</guid>
     </item>
     <item>
+      <title>Green Street Academy vs Reginald F. Lewis High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-07 5:30 PM — Scheduled</description>
+      <pubDate>Thu, 07 Jan 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41846:7845442</guid>
+    </item>
+    <item>
       <title>City Neighbors High School at Reginald F. Lewis High School — Varsity Girls Girls Basketball</title>
       <description>2027-01-12 3:45 PM — Scheduled</description>
       <pubDate>Tue, 12 Jan 2027 19:45:00 GMT</pubDate>
       <guid isPermaLink="false">ds:41571:7793206</guid>
+    </item>
+    <item>
+      <title>City Neighbors High School at Reginald F. Lewis High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-12 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 12 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41571:7845470</guid>
     </item>
     <item>
       <title>Edmondson-Westside High School vs Reginald F. Lewis High School — Varsity Boys Wrestling</title>
@@ -102,10 +186,28 @@
       <guid isPermaLink="false">ds:39385:7793220</guid>
     </item>
     <item>
+      <title>Coppin Academy at Reginald F. Lewis High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-01-14 3:45 PM — Scheduled</description>
+      <pubDate>Thu, 14 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:39385:7845510</guid>
+    </item>
+    <item>
+      <title>Coppin Academy at Reginald F. Lewis High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-14 5:30 PM — Scheduled</description>
+      <pubDate>Thu, 14 Jan 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:39385:7845471</guid>
+    </item>
+    <item>
       <title>National Academy Foundation vs Reginald F. Lewis High School — Varsity Girls Girls Basketball</title>
       <description>2027-01-21 3:45 PM — Scheduled</description>
       <pubDate>Thu, 21 Jan 2027 19:45:00 GMT</pubDate>
       <guid isPermaLink="false">ds:39881:7793242</guid>
+    </item>
+    <item>
+      <title>National Academy Foundation at Reginald F. Lewis High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-21 3:45 PM — Scheduled</description>
+      <pubDate>Thu, 21 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:39881:7845473</guid>
     </item>
     <item>
       <title>Reginald F. Lewis High School at National Academy Foundation — Varsity Girls Girls Basketball</title>
@@ -114,10 +216,22 @@
       <guid isPermaLink="false">ds:4671:7793242</guid>
     </item>
     <item>
+      <title>Reginald F. Lewis High School vs National Academy Foundation — Varsity Boys Boys Basketball</title>
+      <description>2027-01-21 3:45 PM — Scheduled</description>
+      <pubDate>Thu, 21 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:4671:7845473</guid>
+    </item>
+    <item>
       <title>Reginald F. Lewis High School at Southwestern Multi-Plex — Varsity Girls Girls Basketball</title>
       <description>2027-01-26 3:45 PM — Scheduled</description>
       <pubDate>Tue, 26 Jan 2027 19:45:00 GMT</pubDate>
       <guid isPermaLink="false">ds:4671:7793252</guid>
+    </item>
+    <item>
+      <title>Reginald F. Lewis High School vs Southwestern Multi-Plex — Varsity Boys Boys Basketball</title>
+      <description>2027-01-26 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 26 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:4671:7845474</guid>
     </item>
     <item>
       <title>Southwestern Multi-Plex vs Reginald F. Lewis High School — Varsity Girls Girls Basketball</title>
@@ -126,10 +240,28 @@
       <guid isPermaLink="false">ds:1198:7793252</guid>
     </item>
     <item>
+      <title>Southwestern Multi-Plex at Reginald F. Lewis High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-26 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 26 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1198:7845474</guid>
+    </item>
+    <item>
       <title>Patterson High School at Reginald F. Lewis High School — Varsity Girls Girls Basketball</title>
       <description>2027-01-28 3:45 PM — Scheduled</description>
       <pubDate>Thu, 28 Jan 2027 19:45:00 GMT</pubDate>
       <guid isPermaLink="false">ds:1149:7793264</guid>
+    </item>
+    <item>
+      <title>Patterson High School vs Reginald F. Lewis High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-01-28 3:45 PM — Scheduled</description>
+      <pubDate>Thu, 28 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1149:7845547</guid>
+    </item>
+    <item>
+      <title>Patterson High School vs Reginald F. Lewis High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-28 5:30 PM — Scheduled</description>
+      <pubDate>Thu, 28 Jan 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1149:7845465</guid>
     </item>
     <item>
       <title>Frederick Douglass High School vs Reginald F. Lewis High School — Varsity Girls Girls Basketball</title>
@@ -138,10 +270,34 @@
       <guid isPermaLink="false">ds:1044:7793275</guid>
     </item>
     <item>
+      <title>Frederick Douglass High School at Reginald F. Lewis High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-02-02 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 02 Feb 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1044:7845519</guid>
+    </item>
+    <item>
+      <title>Frederick Douglass High School at Reginald F. Lewis High School — Varsity Boys Boys Basketball</title>
+      <description>2027-02-02 5:30 PM — Scheduled</description>
+      <pubDate>Tue, 02 Feb 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1044:7845472</guid>
+    </item>
+    <item>
       <title>Mergenthaler Vocational-Technical High School at Reginald F. Lewis High School — Varsity Girls Girls Basketball</title>
       <description>2027-02-04 3:45 PM — Scheduled</description>
       <pubDate>Thu, 04 Feb 2027 19:45:00 GMT</pubDate>
       <guid isPermaLink="false">ds:1108:7793288</guid>
+    </item>
+    <item>
+      <title>Mergenthaler Vocational-Technical High School vs Reginald F. Lewis High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-02-04 3:45 PM — Scheduled</description>
+      <pubDate>Thu, 04 Feb 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1108:7845546</guid>
+    </item>
+    <item>
+      <title>Mergenthaler Vocational-Technical High School vs Reginald F. Lewis High School — Varsity Boys Boys Basketball</title>
+      <description>2027-02-04 5:30 PM — Scheduled</description>
+      <pubDate>Thu, 04 Feb 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1108:7845454</guid>
     </item>
   </channel>
 </rss>
