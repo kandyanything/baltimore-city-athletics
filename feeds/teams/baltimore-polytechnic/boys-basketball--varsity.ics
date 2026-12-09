@@ -105,13 +105,31 @@ SUMMARY:Baltimore Polytechnic Institute vs Carver Vocational-Technical Hi
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:975:7692668@baltimore-city-schools-athletics
+UID:ds:975:7847022@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T171500
-DTEND;TZID=America/New_York:20261222T191500
-SUMMARY:Baltimore Polytechnic Institute vs Carver Vocational-Technical Hi
- gh School (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
+DTSTART;TZID=America/New_York:20261229T164500
+DTEND;TZID=America/New_York:20261229T184500
+SUMMARY:Baltimore Polytechnic Institute vs Towson High School (Varsity Bo
+ ys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:975:7847036@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T200000
+SUMMARY:Baltimore Polytechnic Institute vs Guilford Park High School (Var
+ sity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:975:7780206@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270102T170000
+DTEND;TZID=America/New_York:20270102T190000
+SUMMARY:Baltimore Polytechnic Institute vs McDonogh School (Varsity Boys 
+ Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7780209@baltimore-city-schools-athletics
@@ -130,6 +148,15 @@ DTEND;TZID=America/New_York:20270107T191500
 SUMMARY:Baltimore Polytechnic Institute at Digital Harbor High School (Va
  rsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:975:7780215@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270109T150000
+DTEND;TZID=America/New_York:20270109T170000
+SUMMARY:Baltimore Polytechnic Institute vs Boys Latin School of Maryland 
+ (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7692736@baltimore-city-schools-athletics
@@ -152,11 +179,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:974:7692745@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270119T171500
-DTEND;TZID=America/New_York:20270119T191500
+DTSTART;TZID=America/New_York:20270119T170000
+DTEND;TZID=America/New_York:20270119T190000
 SUMMARY:Baltimore City College vs Baltimore Polytechnic Institute (Varsit
  y Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7692747@baltimore-city-schools-athletics
@@ -181,9 +208,9 @@ UID:ds:975:7692796@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270202T171500
 DTEND;TZID=America/New_York:20270202T191500
-SUMMARY:Baltimore Polytechnic Institute at Archbishop Curley High School 
+SUMMARY:Baltimore Polytechnic Institute vs Archbishop Curley High School 
  (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7845402@baltimore-city-schools-athletics
@@ -193,15 +220,6 @@ DTEND;TZID=America/New_York:20270204T174500
 SUMMARY:Baltimore Polytechnic Institute at Carver Vocational-Technical Hi
  gh School (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:975:7692760@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270204T171500
-DTEND;TZID=America/New_York:20270204T191500
-SUMMARY:Baltimore Polytechnic Institute at Carver Vocational-Technical Hi
- gh School (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7692765@baltimore-city-schools-athletics

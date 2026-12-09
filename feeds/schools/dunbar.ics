@@ -1311,15 +1311,6 @@ SUMMARY:Digital Harbor High School at Paul Laurence Dunbar High School (V
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:975:7777734@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270126T154500
-DTEND;TZID=America/New_York:20270126T174500
-SUMMARY:Baltimore Polytechnic Institute at Paul Laurence Dunbar High Scho
- ol (Junior Varsity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:975:7692750@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T154500
@@ -1329,13 +1320,13 @@ SUMMARY:Baltimore Polytechnic Institute vs Paul Laurence Dunbar High Scho
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:975:7692753@baltimore-city-schools-athletics
+UID:ds:975:7777734@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270126T171500
-DTEND;TZID=America/New_York:20270126T191500
-SUMMARY:Baltimore Polytechnic Institute vs Paul Laurence Dunbar High Scho
- ol (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
+DTSTART;TZID=America/New_York:20270126T154500
+DTEND;TZID=America/New_York:20270126T174500
+SUMMARY:Baltimore Polytechnic Institute at Paul Laurence Dunbar High Scho
+ ol (Junior Varsity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7777733@baltimore-city-schools-athletics
@@ -1347,13 +1338,13 @@ SUMMARY:Baltimore Polytechnic Institute at Paul Laurence Dunbar High Scho
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:975:7793257@baltimore-city-schools-athletics
+UID:ds:975:7692753@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270126T173000
-DTEND;TZID=America/New_York:20270126T193000
-SUMMARY:Baltimore Polytechnic Institute at Paul Laurence Dunbar High Scho
- ol (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
+DTSTART;TZID=America/New_York:20270126T171500
+DTEND;TZID=America/New_York:20270126T191500
+SUMMARY:Baltimore Polytechnic Institute vs Paul Laurence Dunbar High Scho
+ ol (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7692778@baltimore-city-schools-athletics

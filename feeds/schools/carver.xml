@@ -4,31 +4,7 @@
     <title>Baltimore City Schools Athletics — Carver Vocational-Technical High School</title>
     <link>/</link>
     <description>Upcoming games for Carver Vocational-Technical High School.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 17:48:27 GMT</lastBuildDate>
-    <item>
-      <title>Academy for College and Career Exploration vs Carver Vocational-Technical High School — Varsity Boys Boys Basketball</title>
-      <description>2026-12-08 3:45 PM — Scheduled</description>
-      <pubDate>Tue, 08 Dec 2026 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:38229:7845381</guid>
-    </item>
-    <item>
-      <title>Academy for College and Career Exploration at Carver Vocational-Technical High School — Varsity Girls Girls Basketball</title>
-      <description>2026-12-08 3:45 PM — Scheduled</description>
-      <pubDate>Tue, 08 Dec 2026 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:38229:7793145</guid>
-    </item>
-    <item>
-      <title>Carver Vocational-Technical High School vs Academy for College and Career Exploration — Varsity Girls Girls Basketball</title>
-      <description>2026-12-08 3:45 PM — Scheduled</description>
-      <pubDate>Tue, 08 Dec 2026 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:1003:7793145</guid>
-    </item>
-    <item>
-      <title>Carver Vocational-Technical High School at Academy for College and Career Exploration — Varsity Boys Boys Basketball</title>
-      <description>2026-12-08 3:45 PM — Scheduled</description>
-      <pubDate>Tue, 08 Dec 2026 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:1003:7845381</guid>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 03:17:03 GMT</lastBuildDate>
     <item>
       <title>Carver Vocational-Technical High School at Mergenthaler Vocational-Technical High School — Varsity Girls Girls Basketball</title>
       <description>2026-12-10 3:45 PM — Scheduled</description>
@@ -76,12 +52,6 @@
       <description>2026-12-22 3:45 PM — Scheduled</description>
       <pubDate>Tue, 22 Dec 2026 19:45:00 GMT</pubDate>
       <guid isPermaLink="false">ds:975:7845467</guid>
-    </item>
-    <item>
-      <title>Baltimore Polytechnic Institute vs Carver Vocational-Technical High School — Varsity Boys Boys Basketball</title>
-      <description>2026-12-22 5:15 PM — Scheduled</description>
-      <pubDate>Tue, 22 Dec 2026 21:15:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:975:7692668</guid>
     </item>
     <item>
       <title>Green Street Academy at Carver Vocational-Technical High School — Varsity Boys Boys Basketball</title>
@@ -228,12 +198,6 @@
       <guid isPermaLink="false">ds:1003:7845391</guid>
     </item>
     <item>
-      <title>Baltimore Polytechnic Institute at Carver Vocational-Technical High School — Junior Varsity Boys Boys Basketball</title>
-      <description>2027-02-04 3:45 PM — Scheduled</description>
-      <pubDate>Thu, 04 Feb 2027 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:975:7692759</guid>
-    </item>
-    <item>
       <title>Baltimore Polytechnic Institute vs Carver Vocational-Technical High School — Varsity Girls Girls Basketball</title>
       <description>2027-02-04 3:45 PM — Scheduled</description>
       <pubDate>Thu, 04 Feb 2027 19:45:00 GMT</pubDate>
@@ -244,12 +208,6 @@
       <description>2027-02-04 3:45 PM — Scheduled</description>
       <pubDate>Thu, 04 Feb 2027 19:45:00 GMT</pubDate>
       <guid isPermaLink="false">ds:975:7845402</guid>
-    </item>
-    <item>
-      <title>Baltimore Polytechnic Institute at Carver Vocational-Technical High School — Varsity Boys Boys Basketball</title>
-      <description>2027-02-04 5:15 PM — Scheduled</description>
-      <pubDate>Thu, 04 Feb 2027 21:15:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:975:7692760</guid>
     </item>
   </channel>
 </rss>

@@ -877,15 +877,6 @@ SUMMARY:National Academy Foundation vs Western High School (Varsity Girls
 DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:1198:7598536@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260923T154500
-DTEND;TZID=America/New_York:20260923T174500
-SUMMARY:Southwestern Multi-Plex vs Academy for College and Career Explora
- tion (Junior Varsity Girls Volleyball)
-DESCRIPTION:Junior Varsity Girls Volleyball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:1198:7586151@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260923T154500
@@ -893,6 +884,15 @@ DTEND;TZID=America/New_York:20260923T174500
 SUMMARY:Southwestern Multi-Plex vs Academy for College and Career Explora
  tion (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7598536@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260923T154500
+DTEND;TZID=America/New_York:20260923T174500
+SUMMARY:Southwestern Multi-Plex vs Academy for College and Career Explora
+ tion (Junior Varsity Girls Volleyball)
+DESCRIPTION:Junior Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1232:7586332@baltimore-city-schools-athletics

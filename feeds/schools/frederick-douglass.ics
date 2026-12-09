@@ -762,15 +762,6 @@ SUMMARY:Frederick Douglass High School vs National Academy Foundation (Va
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39881:7845459@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270112T154500
-DTEND;TZID=America/New_York:20270112T174500
-SUMMARY:National Academy Foundation vs Frederick Douglass High School (Va
- rsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:39881:7793209@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T154500
@@ -780,13 +771,13 @@ SUMMARY:National Academy Foundation at Frederick Douglass High School (Va
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:1044:7755887@baltimore-city-schools-athletics
+UID:ds:39881:7845459@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270113T154500
-DTEND;TZID=America/New_York:20270113T174500
-SUMMARY:Frederick Douglass High School at Edmondson-Westside High School 
- (Varsity Boys Wrestling)
-DESCRIPTION:Varsity Boys Wrestling - Away - 3:45 PM
+DTSTART;TZID=America/New_York:20270112T154500
+DTEND;TZID=America/New_York:20270112T174500
+SUMMARY:National Academy Foundation vs Frederick Douglass High School (Va
+ rsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1044:7777773@baltimore-city-schools-athletics
@@ -796,6 +787,15 @@ DTEND;TZID=America/New_York:20270113T174500
 SUMMARY:Frederick Douglass High School at Paul Laurence Dunbar High Schoo
  l (Varsity Coed Coed Swimming)
 DESCRIPTION:Varsity Coed Coed Swimming - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1044:7755887@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270113T154500
+DTEND;TZID=America/New_York:20270113T174500
+SUMMARY:Frederick Douglass High School at Edmondson-Westside High School 
+ (Varsity Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1044:7845436@baltimore-city-schools-athletics

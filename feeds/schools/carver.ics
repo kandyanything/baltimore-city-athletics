@@ -492,15 +492,6 @@ SUMMARY:Carver Vocational-Technical High School at Benjamin Franklin High
 DESCRIPTION:Varsity Coed Coed Cross Country - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:41846:7586349@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261015T154500
-DTEND;TZID=America/New_York:20261015T174500
-SUMMARY:Green Street Academy vs Carver Vocational-Technical High School (
- Varsity Girls Flag Football)
-DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:1003:7586047@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261015T154500
@@ -508,6 +499,15 @@ DTEND;TZID=America/New_York:20261015T174500
 SUMMARY:Carver Vocational-Technical High School vs Reginald F. Lewis High
   School (Varsity Boys Football)
 DESCRIPTION:Varsity Boys Football - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:41846:7586349@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261015T154500
+DTEND;TZID=America/New_York:20261015T174500
+SUMMARY:Green Street Academy vs Carver Vocational-Technical High School (
+ Varsity Girls Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39203:7586153@baltimore-city-schools-athletics
@@ -706,15 +706,6 @@ DTEND;TZID=America/New_York:20261222T174500
 SUMMARY:Baltimore Polytechnic Institute vs Carver Vocational-Technical Hi
  gh School (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:975:7692668@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T171500
-DTEND;TZID=America/New_York:20261222T191500
-SUMMARY:Baltimore Polytechnic Institute vs Carver Vocational-Technical Hi
- gh School (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:41846:7845399@baltimore-city-schools-athletics
@@ -933,15 +924,6 @@ SUMMARY:Carver Vocational-Technical High School at Benjamin Franklin High
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:975:7692759@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270204T154500
-DTEND;TZID=America/New_York:20270204T174500
-SUMMARY:Baltimore Polytechnic Institute at Carver Vocational-Technical Hi
- gh School (Junior Varsity Boys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:975:7793281@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270204T154500
@@ -958,15 +940,6 @@ DTEND;TZID=America/New_York:20270204T174500
 SUMMARY:Baltimore Polytechnic Institute at Carver Vocational-Technical Hi
  gh School (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:975:7692760@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270204T171500
-DTEND;TZID=America/New_York:20270204T191500
-SUMMARY:Baltimore Polytechnic Institute at Carver Vocational-Technical Hi
- gh School (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1003:7739014@baltimore-city-schools-athletics

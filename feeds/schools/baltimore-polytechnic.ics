@@ -1095,6 +1095,15 @@ SUMMARY:Baltimore Polytechnic Institute vs Mount Zion Baptist Christian S
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:975:7645937@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261209T154500
+DTEND;TZID=America/New_York:20261209T174500
+SUMMARY:Baltimore Polytechnic Institute vs Kenwood High School (Varsity B
+ oys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:975:7779829@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T154500
@@ -1120,15 +1129,6 @@ DTEND;TZID=America/New_York:20261209T174500
 SUMMARY:Western High School at Baltimore Polytechnic Institute (Varsity G
  irls Girls Swimming)
 DESCRIPTION:Varsity Girls Girls Swimming - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:975:7645937@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261209T173000
-DTEND;TZID=America/New_York:20261209T193000
-SUMMARY:Baltimore Polytechnic Institute vs Kenwood High School (Varsity B
- oys Wrestling)
-DESCRIPTION:Varsity Boys Wrestling - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7692629@baltimore-city-schools-athletics
@@ -1284,13 +1284,31 @@ SUMMARY:Baltimore Polytechnic Institute vs Carver Vocational-Technical Hi
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:975:7692668@baltimore-city-schools-athletics
+UID:ds:975:7847022@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T171500
-DTEND;TZID=America/New_York:20261222T191500
-SUMMARY:Baltimore Polytechnic Institute vs Carver Vocational-Technical Hi
- gh School (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
+DTSTART;TZID=America/New_York:20261229T164500
+DTEND;TZID=America/New_York:20261229T184500
+SUMMARY:Baltimore Polytechnic Institute vs Towson High School (Varsity Bo
+ ys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:975:7847036@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T200000
+SUMMARY:Baltimore Polytechnic Institute vs Guilford Park High School (Var
+ sity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:975:7780206@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270102T170000
+DTEND;TZID=America/New_York:20270102T190000
+SUMMARY:Baltimore Polytechnic Institute vs McDonogh School (Varsity Boys 
+ Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7780207@baltimore-city-schools-athletics
@@ -1347,6 +1365,15 @@ SUMMARY:Baltimore Polytechnic Institute at Digital Harbor High School (Va
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:975:7780215@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270109T150000
+DTEND;TZID=America/New_York:20270109T170000
+SUMMARY:Baltimore Polytechnic Institute vs Boys Latin School of Maryland 
+ (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:975:7793210@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T154500
@@ -1358,11 +1385,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7793214@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270112T173000
-DTEND;TZID=America/New_York:20270112T193000
+DTSTART;TZID=America/New_York:20270112T171500
+DTEND;TZID=America/New_York:20270112T191500
 SUMMARY:Baltimore Polytechnic Institute at Western High School (Varsity G
  irls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:974:7779877@baltimore-city-schools-athletics
@@ -1448,11 +1475,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:974:7692744@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270119T154500
-DTEND;TZID=America/New_York:20270119T174500
+DTSTART;TZID=America/New_York:20270119T153000
+DTEND;TZID=America/New_York:20270119T173000
 SUMMARY:Baltimore City College vs Baltimore Polytechnic Institute (Junior
   Varsity Boys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:45 PM
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:974:7793227@baltimore-city-schools-athletics
@@ -1466,11 +1493,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:974:7692745@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270119T171500
-DTEND;TZID=America/New_York:20270119T191500
+DTSTART;TZID=America/New_York:20270119T170000
+DTEND;TZID=America/New_York:20270119T190000
 SUMMARY:Baltimore City College vs Baltimore Polytechnic Institute (Varsit
  y Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:974:7793234@baltimore-city-schools-athletics
@@ -1500,15 +1527,6 @@ SUMMARY:Baltimore Polytechnic Institute vs Patterson High School (Varsity
 DESCRIPTION:Varsity Coed Coed Swimming - Home - 3:45 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:975:7692746@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270121T154500
-DTEND;TZID=America/New_York:20270121T174500
-SUMMARY:Baltimore Polytechnic Institute at Forest Park High School (Junio
- r Varsity Boys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:975:7793240@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T154500
@@ -1516,6 +1534,15 @@ DTEND;TZID=America/New_York:20270121T174500
 SUMMARY:Baltimore Polytechnic Institute vs Forest Park High School (Junio
  r Varsity Girls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:975:7692746@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T154500
+DTEND;TZID=America/New_York:20270121T174500
+SUMMARY:Baltimore Polytechnic Institute at Forest Park High School (Junio
+ r Varsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7692747@baltimore-city-schools-athletics
@@ -1529,11 +1556,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7793245@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270121T173000
-DTEND;TZID=America/New_York:20270121T193000
+DTSTART;TZID=America/New_York:20270121T171500
+DTEND;TZID=America/New_York:20270121T191500
 SUMMARY:Baltimore Polytechnic Institute vs Forest Park High School (Varsi
  ty Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7780137@baltimore-city-schools-athletics
@@ -1563,15 +1590,6 @@ SUMMARY:Western High School at Baltimore Polytechnic Institute (Varsity C
 DESCRIPTION:Varsity Coed Coed Swimming - Away - 3:45 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:975:7777734@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270126T154500
-DTEND;TZID=America/New_York:20270126T174500
-SUMMARY:Baltimore Polytechnic Institute at Paul Laurence Dunbar High Scho
- ol (Junior Varsity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:975:7692750@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T154500
@@ -1581,13 +1599,13 @@ SUMMARY:Baltimore Polytechnic Institute vs Paul Laurence Dunbar High Scho
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:975:7692753@baltimore-city-schools-athletics
+UID:ds:975:7777734@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270126T171500
-DTEND;TZID=America/New_York:20270126T191500
-SUMMARY:Baltimore Polytechnic Institute vs Paul Laurence Dunbar High Scho
- ol (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
+DTSTART;TZID=America/New_York:20270126T154500
+DTEND;TZID=America/New_York:20270126T174500
+SUMMARY:Baltimore Polytechnic Institute at Paul Laurence Dunbar High Scho
+ ol (Junior Varsity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7777733@baltimore-city-schools-athletics
@@ -1599,13 +1617,13 @@ SUMMARY:Baltimore Polytechnic Institute at Paul Laurence Dunbar High Scho
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:975:7793257@baltimore-city-schools-athletics
+UID:ds:975:7692753@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270126T173000
-DTEND;TZID=America/New_York:20270126T193000
-SUMMARY:Baltimore Polytechnic Institute at Paul Laurence Dunbar High Scho
- ol (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
+DTSTART;TZID=America/New_York:20270126T171500
+DTEND;TZID=America/New_York:20270126T191500
+SUMMARY:Baltimore Polytechnic Institute vs Paul Laurence Dunbar High Scho
+ ol (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7692778@baltimore-city-schools-athletics
@@ -1637,29 +1655,29 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7839886@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270201T153000
-DTEND;TZID=America/New_York:20270201T173000
+DTSTART;TZID=America/New_York:20270201T151500
+DTEND;TZID=America/New_York:20270201T171500
 SUMMARY:Baltimore Polytechnic Institute vs Park School (Junior Varsity Gi
  rls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 3:30 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 3:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7692794@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270202T154500
 DTEND;TZID=America/New_York:20270202T174500
-SUMMARY:Baltimore Polytechnic Institute at Archbishop Curley High School 
+SUMMARY:Baltimore Polytechnic Institute vs Archbishop Curley High School 
  (Junior Varsity Boys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7692796@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270202T171500
 DTEND;TZID=America/New_York:20270202T191500
-SUMMARY:Baltimore Polytechnic Institute at Archbishop Curley High School 
+SUMMARY:Baltimore Polytechnic Institute vs Archbishop Curley High School 
  (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7692779@baltimore-city-schools-athletics
@@ -1669,15 +1687,6 @@ DTEND;TZID=America/New_York:20270203T174500
 SUMMARY:Baltimore Polytechnic Institute vs Edmondson-Westside High School
   (Varsity Boys Wrestling)
 DESCRIPTION:Varsity Boys Wrestling - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:975:7692759@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270204T154500
-DTEND;TZID=America/New_York:20270204T174500
-SUMMARY:Baltimore Polytechnic Institute at Carver Vocational-Technical Hi
- gh School (Junior Varsity Boys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7780205@baltimore-city-schools-athletics
@@ -1705,15 +1714,6 @@ DTEND;TZID=America/New_York:20270204T174500
 SUMMARY:Baltimore Polytechnic Institute at Carver Vocational-Technical Hi
  gh School (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:975:7692760@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270204T171500
-DTEND;TZID=America/New_York:20270204T191500
-SUMMARY:Baltimore Polytechnic Institute at Carver Vocational-Technical Hi
- gh School (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7692764@baltimore-city-schools-athletics
@@ -1790,11 +1790,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7793314@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270211T173000
-DTEND;TZID=America/New_York:20270211T193000
+DTSTART;TZID=America/New_York:20270211T171500
+DTEND;TZID=America/New_York:20270211T191500
 SUMMARY:Baltimore Polytechnic Institute at Mergenthaler Vocational-Techni
  cal High School (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:974:7793323@baltimore-city-schools-athletics
