@@ -24,15 +24,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:1149:7793149@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261208T154500
-DTEND;TZID=America/New_York:20261208T174500
-SUMMARY:Patterson High School vs Paul Laurence Dunbar High School (Varsit
- y Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:1149:7614098@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T171500
@@ -44,38 +35,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:1232:7777715@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261210T171500
-DTEND;TZID=America/New_York:20261210T191500
+DTSTART;TZID=America/New_York:20261214T171500
+DTEND;TZID=America/New_York:20261214T191500
 SUMMARY:Western High School vs Paul Laurence Dunbar High School (Varsity 
  Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:1232:7793161@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261210T173000
-DTEND;TZID=America/New_York:20261210T193000
-SUMMARY:Western High School vs Paul Laurence Dunbar High School (Varsity 
- Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:974:7777717@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261217T171500
-DTEND;TZID=America/New_York:20261217T191500
+DTSTART;TZID=America/New_York:20261221T171500
+DTEND;TZID=America/New_York:20261221T191500
 SUMMARY:Baltimore City College vs Paul Laurence Dunbar High School (Varsi
  ty Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:974:7793172@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261217T173000
-DTEND;TZID=America/New_York:20261217T193000
-SUMMARY:Baltimore City College vs Paul Laurence Dunbar High School (Varsi
- ty Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1038:7777719@baltimore-city-schools-athletics
@@ -87,16 +60,7 @@ SUMMARY:Forest Park High School at Paul Laurence Dunbar High School (Vars
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:1038:7793184@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T173000
-DTEND;TZID=America/New_York:20261222T193000
-SUMMARY:Forest Park High School at Paul Laurence Dunbar High School (Vars
- ity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:41571:7793188@baltimore-city-schools-athletics
+UID:ds:41571:7777721@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T154500
 DTEND;TZID=America/New_York:20270105T174500
@@ -114,15 +78,6 @@ SUMMARY:Benjamin Franklin High School vs Paul Laurence Dunbar High School
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39203:7777722@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T171500
-DTEND;TZID=America/New_York:20270107T191500
-SUMMARY:Benjamin Franklin High School vs Paul Laurence Dunbar High School
-  (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:1108:7777724@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T171500
@@ -132,15 +87,6 @@ SUMMARY:Mergenthaler Vocational-Technical High School vs Paul Laurence Du
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:1108:7793213@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270112T173000
-DTEND;TZID=America/New_York:20270112T193000
-SUMMARY:Mergenthaler Vocational-Technical High School vs Paul Laurence Du
- nbar High School (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:39438:7793232@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T154500
@@ -148,15 +94,6 @@ DTEND;TZID=America/New_York:20270119T174500
 SUMMARY:REACH Lake Clifton at Paul Laurence Dunbar High School (Varsity G
  irls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:39438:7777727@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270119T171500
-DTEND;TZID=America/New_York:20270119T191500
-SUMMARY:REACH Lake Clifton at Paul Laurence Dunbar High School (Varsity G
- irls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7777733@baltimore-city-schools-athletics
@@ -177,24 +114,6 @@ SUMMARY:Carver Vocational-Technical High School at Paul Laurence Dunbar H
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:1003:7777736@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270128T171500
-DTEND;TZID=America/New_York:20270128T191500
-SUMMARY:Carver Vocational-Technical High School at Paul Laurence Dunbar H
- igh School (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:1031:7739007@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270202T154500
-DTEND;TZID=America/New_York:20270202T174500
-SUMMARY:Edmondson-Westside High School vs Paul Laurence Dunbar High Schoo
- l (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:1031:7793277@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270202T173000
@@ -213,15 +132,6 @@ SUMMARY:Forest Park High School vs Paul Laurence Dunbar High School (Vars
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:1038:7793290@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270204T173000
-DTEND;TZID=America/New_York:20270204T193000
-SUMMARY:Forest Park High School vs Paul Laurence Dunbar High School (Vars
- ity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:1108:7777741@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270209T171500
@@ -229,15 +139,6 @@ DTEND;TZID=America/New_York:20270209T191500
 SUMMARY:Mergenthaler Vocational-Technical High School at Paul Laurence Du
  nbar High School (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:1108:7793301@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270209T173000
-DTEND;TZID=America/New_York:20270209T193000
-SUMMARY:Mergenthaler Vocational-Technical High School at Paul Laurence Du
- nbar High School (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:974:7777744@baltimore-city-schools-athletics
@@ -265,15 +166,6 @@ DTEND;TZID=America/New_York:20270216T191500
 SUMMARY:Western High School at Paul Laurence Dunbar High School (Varsity 
  Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:1232:7793324@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270216T173000
-DTEND;TZID=America/New_York:20270216T193000
-SUMMARY:Western High School vs Paul Laurence Dunbar High School (Varsity 
- Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:41846:7728177@baltimore-city-schools-athletics

@@ -51,24 +51,6 @@ SUMMARY:Western High School vs Paul Laurence Dunbar High School (Junior V
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:1232:7777715@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261210T171500
-DTEND;TZID=America/New_York:20261210T191500
-SUMMARY:Western High School vs Paul Laurence Dunbar High School (Varsity 
- Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:1232:7793161@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261210T173000
-DTEND;TZID=America/New_York:20261210T193000
-SUMMARY:Western High School vs Paul Laurence Dunbar High School (Varsity 
- Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:1232:7843306@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T140000
@@ -76,6 +58,15 @@ DTEND;TZID=America/New_York:20261212T160000
 SUMMARY:Western High School at Oakland Mills High School (Varsity Girls G
  irls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1232:7777715@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261214T171500
+DTEND;TZID=America/New_York:20261214T191500
+SUMMARY:Western High School vs Paul Laurence Dunbar High School (Varsity 
+ Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1031:7738981@baltimore-city-schools-athletics
@@ -301,14 +292,5 @@ DTEND;TZID=America/New_York:20270216T191500
 SUMMARY:Western High School at Paul Laurence Dunbar High School (Varsity 
  Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:1232:7793324@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270216T173000
-DTEND;TZID=America/New_York:20270216T193000
-SUMMARY:Western High School vs Paul Laurence Dunbar High School (Varsity 
- Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 END:VCALENDAR

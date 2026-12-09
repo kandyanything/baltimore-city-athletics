@@ -26,11 +26,11 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:ds:974:7839679@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270114T034500
-DTEND;TZID=America/New_York:20270114T054500
+DTSTART;TZID=America/New_York:20270113T154500
+DTEND;TZID=America/New_York:20270113T174500
 SUMMARY:Baltimore City College at Baltimore Polytechnic Institute (Varsit
  y Coed Coed Swimming)
-DESCRIPTION:Varsity Coed Coed Swimming - Away - 3:45 AM
+DESCRIPTION:Varsity Coed Coed Swimming - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:974:7777774@baltimore-city-schools-athletics

@@ -681,6 +681,15 @@ SUMMARY:Reginald F. Lewis High School vs Benjamin Franklin High School (V
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:1044:7848552@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261209T154500
+DTEND;TZID=America/New_York:20261209T174500
+SUMMARY:Frederick Douglass High School at Reginald F. Lewis High School (
+ Varsity Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:4671:7793157@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T154500

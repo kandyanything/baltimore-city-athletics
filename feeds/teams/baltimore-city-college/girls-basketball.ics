@@ -62,20 +62,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:974:7777717@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261217T171500
-DTEND;TZID=America/New_York:20261217T191500
+DTSTART;TZID=America/New_York:20261221T171500
+DTEND;TZID=America/New_York:20261221T191500
 SUMMARY:Baltimore City College vs Paul Laurence Dunbar High School (Varsi
  ty Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:974:7793172@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261217T173000
-DTEND;TZID=America/New_York:20261217T193000
-SUMMARY:Baltimore City College vs Paul Laurence Dunbar High School (Varsi
- ty Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:974:7793175@baltimore-city-schools-athletics

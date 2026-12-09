@@ -1086,6 +1086,15 @@ SUMMARY:Mergenthaler Vocational-Technical High School at Academy for Coll
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:975:7839675@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270106T154500
+DTEND;TZID=America/New_York:20270106T174500
+SUMMARY:Baltimore Polytechnic Institute at Mergenthaler Vocational-Techni
+ cal High School (Varsity Coed Coed Swimming)
+DESCRIPTION:Varsity Coed Coed Swimming - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:975:7692774@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T154500
@@ -1093,15 +1102,6 @@ DTEND;TZID=America/New_York:20270106T174500
 SUMMARY:Baltimore Polytechnic Institute at Mergenthaler Vocational-Techni
  cal High School (Varsity Boys Wrestling)
 DESCRIPTION:Varsity Boys Wrestling - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:975:7839675@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T034500
-DTEND;TZID=America/New_York:20270107T054500
-SUMMARY:Baltimore Polytechnic Institute at Mergenthaler Vocational-Techni
- cal High School (Varsity Coed Coed Swimming)
-DESCRIPTION:Varsity Coed Coed Swimming - Away - 3:45 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1108:7793208@baltimore-city-schools-athletics
@@ -1138,15 +1138,6 @@ DTEND;TZID=America/New_York:20270112T191500
 SUMMARY:Mergenthaler Vocational-Technical High School at Paul Laurence Du
  nbar High School (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:1108:7793213@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270112T173000
-DTEND;TZID=America/New_York:20270112T193000
-SUMMARY:Mergenthaler Vocational-Technical High School vs Paul Laurence Du
- nbar High School (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1108:7777773@baltimore-city-schools-athletics
@@ -1435,15 +1426,6 @@ DTEND;TZID=America/New_York:20270209T191500
 SUMMARY:Mergenthaler Vocational-Technical High School at Paul Laurence Du
  nbar High School (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:1108:7793301@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270209T173000
-DTEND;TZID=America/New_York:20270209T193000
-SUMMARY:Mergenthaler Vocational-Technical High School at Paul Laurence Du
- nbar High School (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7692766@baltimore-city-schools-athletics

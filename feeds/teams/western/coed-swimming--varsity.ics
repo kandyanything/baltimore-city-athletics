@@ -35,10 +35,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:1232:7839701@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270123T034500
-DTEND;TZID=America/New_York:20270123T054500
+DTSTART;TZID=America/New_York:20270122T154500
+DTEND;TZID=America/New_York:20270122T174500
 SUMMARY:Western High School at Baltimore Polytechnic Institute (Varsity C
  oed Coed Swimming)
-DESCRIPTION:Varsity Coed Coed Swimming - Away - 3:45 AM
+DESCRIPTION:Varsity Coed Coed Swimming - Away - 3:45 PM
 END:VEVENT
 END:VCALENDAR

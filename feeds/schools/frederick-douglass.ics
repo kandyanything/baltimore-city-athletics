@@ -159,15 +159,6 @@ SUMMARY:Frederick Douglass High School at Benjamin Franklin High School (
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:1044:7614121@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260923T154500
-DTEND;TZID=America/New_York:20260923T174500
-SUMMARY:Frederick Douglass High School vs Paul Laurence Dunbar High Schoo
- l (Junior Varsity Girls Volleyball)
-DESCRIPTION:Junior Varsity Girls Volleyball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:1044:7586220@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260923T154500
@@ -175,6 +166,15 @@ DTEND;TZID=America/New_York:20260923T174500
 SUMMARY:Frederick Douglass High School vs Paul Laurence Dunbar High Schoo
  l (Varsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1044:7614121@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260923T154500
+DTEND;TZID=America/New_York:20260923T174500
+SUMMARY:Frederick Douglass High School vs Paul Laurence Dunbar High Schoo
+ l (Junior Varsity Girls Volleyball)
+DESCRIPTION:Junior Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1044:7586221@baltimore-city-schools-athletics
@@ -600,6 +600,15 @@ SUMMARY:Baltimore Polytechnic Institute vs Frederick Douglass High School
 DESCRIPTION:Varsity Girls Girls Swimming - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:1044:7848552@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261209T154500
+DTEND;TZID=America/New_York:20261209T174500
+SUMMARY:Frederick Douglass High School at Reginald F. Lewis High School (
+ Varsity Boys Wrestling)
+DESCRIPTION:Varsity Boys Wrestling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:41846:7793168@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T154500
@@ -780,15 +789,6 @@ SUMMARY:National Academy Foundation vs Frederick Douglass High School (Va
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:1044:7777773@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270113T154500
-DTEND;TZID=America/New_York:20270113T174500
-SUMMARY:Frederick Douglass High School at Paul Laurence Dunbar High Schoo
- l (Varsity Coed Coed Swimming)
-DESCRIPTION:Varsity Coed Coed Swimming - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:1044:7755887@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T154500
@@ -796,6 +796,15 @@ DTEND;TZID=America/New_York:20270113T174500
 SUMMARY:Frederick Douglass High School at Edmondson-Westside High School 
  (Varsity Boys Wrestling)
 DESCRIPTION:Varsity Boys Wrestling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1044:7777773@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270113T154500
+DTEND;TZID=America/New_York:20270113T174500
+SUMMARY:Frederick Douglass High School at Paul Laurence Dunbar High Schoo
+ l (Varsity Coed Coed Swimming)
+DESCRIPTION:Varsity Coed Coed Swimming - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1044:7845436@baltimore-city-schools-athletics
@@ -890,11 +899,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7839701@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270123T034500
-DTEND;TZID=America/New_York:20270123T054500
+DTSTART;TZID=America/New_York:20270122T154500
+DTEND;TZID=America/New_York:20270122T174500
 SUMMARY:Baltimore Polytechnic Institute vs Frederick Douglass High School
   (Varsity Coed Coed Swimming)
-DESCRIPTION:Varsity Coed Coed Swimming - Home - 3:45 AM
+DESCRIPTION:Varsity Coed Coed Swimming - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1044:7692778@baltimore-city-schools-athletics
