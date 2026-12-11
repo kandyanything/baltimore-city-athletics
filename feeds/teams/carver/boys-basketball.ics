@@ -80,11 +80,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:41846:7845399@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270105T154500
-DTEND;TZID=America/New_York:20270105T174500
+DTSTART;TZID=America/New_York:20270105T171500
+DTEND;TZID=America/New_York:20270105T191500
 SUMMARY:Green Street Academy at Carver Vocational-Technical High School (
  Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1003:7845423@baltimore-city-schools-athletics
@@ -220,5 +220,23 @@ DTEND;TZID=America/New_York:20270216T174500
 SUMMARY:Carver Vocational-Technical High School at Mergenthaler Vocationa
  l-Technical High School (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1003:7857551@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270218T161000
+DTEND;TZID=America/New_York:20270218T181000
+SUMMARY:Carver Vocational-Technical High School vs Southwestern Multi-Ple
+ x (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:10 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7857551@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270218T161000
+DTEND;TZID=America/New_York:20270218T181000
+SUMMARY:Southwestern Multi-Plex at Carver Vocational-Technical High Schoo
+ l (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:10 PM
 END:VEVENT
 END:VCALENDAR

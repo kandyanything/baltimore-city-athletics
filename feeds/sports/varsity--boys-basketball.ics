@@ -447,11 +447,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:41846:7664957@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261214T184500
-DTEND;TZID=America/New_York:20261214T204500
+DTSTART;TZID=America/New_York:20261214T173000
+DTEND;TZID=America/New_York:20261214T193000
 SUMMARY:Green Street Academy vs Severna Park High School (Varsity Boys Bo
  ys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 6:45 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39438:7773158@baltimore-city-schools-athletics
@@ -593,9 +593,18 @@ UID:ds:41846:7845440@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T173000
 DTEND;TZID=America/New_York:20261217T193000
-SUMMARY:Green Street Academy vs Frederick Douglass High School (Varsity B
+SUMMARY:Green Street Academy at Frederick Douglass High School (Varsity B
  oys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:30 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7857544@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261218T154500
+DTEND;TZID=America/New_York:20261218T174500
+SUMMARY:Southwestern Multi-Plex vs Joppatowne High School (Varsity Boys B
+ oys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1031:7738580@baltimore-city-schools-athletics
@@ -751,12 +760,30 @@ SUMMARY:Digital Harbor High School at Dulaney High School (Varsity Boys B
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:41846:7857455@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261228T131500
+DTEND;TZID=America/New_York:20261228T151500
+SUMMARY:Green Street Academy at Albert Einstein High School (Varsity Boys
+  Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 1:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:39438:7773242@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261228T140000
 DTEND;TZID=America/New_York:20261228T160000
 SUMMARY:REACH Lake Clifton at TBD (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:41846:7857480@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261229T131500
+DTEND;TZID=America/New_York:20261229T151500
+SUMMARY:Green Street Academy vs Catonsville High School (Varsity Boys Boy
+ s Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 1:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39438:7773251@baltimore-city-schools-athletics
@@ -794,15 +821,6 @@ SUMMARY:Baltimore Polytechnic Institute vs McDonogh School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:41846:7845399@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270105T154500
-DTEND;TZID=America/New_York:20270105T174500
-SUMMARY:Green Street Academy at Carver Vocational-Technical High School (
- Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:41571:7845422@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T154500
@@ -812,6 +830,15 @@ SUMMARY:City Neighbors High School at Paul Laurence Dunbar High School (V
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:1198:7857546@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T155700
+DTEND;TZID=America/New_York:20270105T175700
+SUMMARY:Southwestern Multi-Plex vs Bard High School (Varsity Boys Boys Ba
+ sketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:57 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:39203:7730651@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T171500
@@ -819,6 +846,15 @@ DTEND;TZID=America/New_York:20270105T191500
 SUMMARY:Benjamin Franklin High School vs Patterson High School (Varsity B
  oys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:41846:7845399@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T171500
+DTEND;TZID=America/New_York:20270105T191500
+SUMMARY:Green Street Academy at Carver Vocational-Technical High School (
+ Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:41571:7777631@baltimore-city-schools-athletics
@@ -1289,15 +1325,6 @@ SUMMARY:Carver Vocational-Technical High School at Forest Park High Schoo
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:41846:7845438@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270119T154500
-DTEND;TZID=America/New_York:20270119T174500
-SUMMARY:Green Street Academy vs City Neighbors High School (Varsity Boys 
- Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:39881:7845460@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T154500
@@ -1323,6 +1350,15 @@ DTEND;TZID=America/New_York:20270119T190000
 SUMMARY:Baltimore City College vs Baltimore Polytechnic Institute (Varsit
  y Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:41846:7845438@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270119T171500
+DTEND;TZID=America/New_York:20270119T191500
+SUMMARY:Green Street Academy vs City Neighbors High School (Varsity Boys 
+ Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39438:7777636@baltimore-city-schools-athletics
@@ -1401,9 +1437,9 @@ UID:ds:41846:7845479@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T154500
 DTEND;TZID=America/New_York:20270121T174500
-SUMMARY:Green Street Academy at Southwestern Multi-Plex (Varsity Boys Boy
+SUMMARY:Green Street Academy vs Southwestern Multi-Plex (Varsity Boys Boy
  s Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39881:7845473@baltimore-city-schools-athletics
@@ -1428,9 +1464,9 @@ UID:ds:1198:7845479@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T154500
 DTEND;TZID=America/New_York:20270121T174500
-SUMMARY:Southwestern Multi-Plex vs Green Street Academy (Varsity Boys Boy
+SUMMARY:Southwestern Multi-Plex at Green Street Academy (Varsity Boys Boy
  s Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7692747@baltimore-city-schools-athletics
@@ -1707,9 +1743,9 @@ UID:ds:41846:7845432@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T173000
 DTEND;TZID=America/New_York:20270128T193000
-SUMMARY:Green Street Academy at Frederick Douglass High School (Varsity B
+SUMMARY:Green Street Academy vs Frederick Douglass High School (Varsity B
  oys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:30 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39438:7738966@baltimore-city-schools-athletics
@@ -1728,6 +1764,24 @@ DTEND;TZID=America/New_York:20270128T193000
 SUMMARY:Patterson High School vs Reginald F. Lewis High School (Varsity B
  oys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:4672:7857548@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270129T154500
+DTEND;TZID=America/New_York:20270129T174500
+SUMMARY:Digital Harbor High School at Southwestern Multi-Plex (Varsity Bo
+ ys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7857548@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270129T154500
+DTEND;TZID=America/New_York:20270129T174500
+SUMMARY:Southwestern Multi-Plex vs Digital Harbor High School (Varsity Bo
+ ys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1038:7588214@baltimore-city-schools-athletics
@@ -1845,6 +1899,15 @@ DTEND;TZID=America/New_York:20270202T193000
 SUMMARY:REACH Lake Clifton at Baltimore City College (Varsity Boys Boys B
  asketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:41846:7857545@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270202T174500
+DTEND;TZID=America/New_York:20270202T194500
+SUMMARY:Green Street Academy at Seed School of Maryland (Varsity Boys Boy
+ s Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39385:7845413@baltimore-city-schools-athletics
@@ -1972,13 +2035,22 @@ SUMMARY:Mergenthaler Vocational-Technical High School vs Reginald F. Lewi
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:41846:7845439@baltimore-city-schools-athletics
+UID:ds:39203:7857549@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270209T154500
-DTEND;TZID=America/New_York:20270209T174500
-SUMMARY:Green Street Academy vs City Neighbors High School (Varsity Boys 
- Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
+DTSTART;TZID=America/New_York:20270205T160600
+DTEND;TZID=America/New_York:20270205T180600
+SUMMARY:Benjamin Franklin High School at Southwestern Multi-Plex (Varsity
+  Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:06 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7857549@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270205T160600
+DTEND;TZID=America/New_York:20270205T180600
+SUMMARY:Southwestern Multi-Plex vs Benjamin Franklin High School (Varsity
+  Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:06 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39881:7845480@baltimore-city-schools-athletics
@@ -2005,6 +2077,15 @@ DTSTART;TZID=America/New_York:20270209T171500
 DTEND;TZID=America/New_York:20270209T191500
 SUMMARY:Baltimore Polytechnic Institute vs Edmondson-Westside High School
   (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:41846:7845439@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270209T171500
+DTEND;TZID=America/New_York:20270209T191500
+SUMMARY:Green Street Academy vs City Neighbors High School (Varsity Boys 
+ Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -2197,24 +2278,6 @@ SUMMARY:Coppin Academy vs City Neighbors High School (Varsity Boys Boys B
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:41846:7845443@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270216T154500
-DTEND;TZID=America/New_York:20270216T174500
-SUMMARY:Green Street Academy vs National Academy Foundation (Varsity Boys
-  Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:39881:7845443@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270216T154500
-DTEND;TZID=America/New_York:20270216T174500
-SUMMARY:National Academy Foundation at Green Street Academy (Varsity Boys
-  Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:974:7692769@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270216T171500
@@ -2224,6 +2287,15 @@ SUMMARY:Baltimore City College at Baltimore Polytechnic Institute (Varsit
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:41846:7845443@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270216T171500
+DTEND;TZID=America/New_York:20270216T191500
+SUMMARY:Green Street Academy vs National Academy Foundation (Varsity Boys
+  Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:39438:7773496@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270216T171500
@@ -2231,6 +2303,15 @@ DTEND;TZID=America/New_York:20270216T191500
 SUMMARY:REACH Lake Clifton vs Southwestern Multi-Plex (Varsity Boys Boys 
  Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39881:7845443@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270216T171500
+DTEND;TZID=America/New_York:20270216T191500
+SUMMARY:National Academy Foundation at Green Street Academy (Varsity Boys
+  Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1198:7773496@baltimore-city-schools-athletics
@@ -2294,6 +2375,24 @@ DTEND;TZID=America/New_York:20270216T193000
 SUMMARY:Reginald F. Lewis High School vs Academy for College and Career E
  xploration (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1003:7857551@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270218T161000
+DTEND;TZID=America/New_York:20270218T181000
+SUMMARY:Carver Vocational-Technical High School vs Southwestern Multi-Ple
+ x (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:10 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7857551@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270218T161000
+DTEND;TZID=America/New_York:20270218T181000
+SUMMARY:Southwestern Multi-Plex at Carver Vocational-Technical High Schoo
+ l (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:10 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39438:7773515@baltimore-city-schools-athletics

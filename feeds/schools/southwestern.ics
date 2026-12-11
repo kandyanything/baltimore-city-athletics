@@ -536,6 +536,33 @@ SUMMARY:Southwestern Multi-Plex vs Frederick Douglass High School (Junior
 DESCRIPTION:Junior Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:974:7857553@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T153000
+DTEND;TZID=America/New_York:20261210T173000
+SUMMARY:Baltimore City College at Southwestern Multi-Plex (Varsity Boys I
+ ndoor Track)
+DESCRIPTION:Varsity Boys Indoor Track - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1003:7857553@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T153000
+DTEND;TZID=America/New_York:20261210T173000
+SUMMARY:Carver Vocational-Technical High School at Southwestern Multi-Ple
+ x (Varsity Boys Indoor Track)
+DESCRIPTION:Varsity Boys Indoor Track - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7857553@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T153000
+DTEND;TZID=America/New_York:20261210T173000
+SUMMARY:Southwestern Multi-Plex vs Carver Vocational-Technical High Schoo
+ l (Varsity Boys Indoor Track)
+DESCRIPTION:Varsity Boys Indoor Track - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:4671:7793157@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T154500
@@ -590,6 +617,24 @@ SUMMARY:Southwestern Multi-Plex at Arundel High School (Varsity Girls Gir
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:1003:7857554@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T153000
+DTEND;TZID=America/New_York:20261215T173000
+SUMMARY:Carver Vocational-Technical High School at Southwestern Multi-Ple
+ x (Varsity Boys Indoor Track)
+DESCRIPTION:Varsity Boys Indoor Track - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7857554@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T153000
+DTEND;TZID=America/New_York:20261215T173000
+SUMMARY:Southwestern Multi-Plex vs Carver Vocational-Technical High Schoo
+ l (Varsity Boys Indoor Track)
+DESCRIPTION:Varsity Boys Indoor Track - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:39385:7845414@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T154500
@@ -624,6 +669,42 @@ DTEND;TZID=America/New_York:20261217T174500
 SUMMARY:Southwestern Multi-Plex at Coppin Academy (Varsity Boys Boys Bask
  etball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7857544@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261218T154500
+DTEND;TZID=America/New_York:20261218T174500
+SUMMARY:Southwestern Multi-Plex vs Joppatowne High School (Varsity Boys B
+ oys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1003:7857555@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261222T153000
+DTEND;TZID=America/New_York:20261222T173000
+SUMMARY:Carver Vocational-Technical High School at Southwestern Multi-Ple
+ x (Varsity Boys Indoor Track)
+DESCRIPTION:Varsity Boys Indoor Track - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1108:7857555@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261222T153000
+DTEND;TZID=America/New_York:20261222T173000
+SUMMARY:Mergenthaler Vocational-Technical High School at Southwestern Mul
+ ti-Plex (Varsity Boys Indoor Track)
+DESCRIPTION:Varsity Boys Indoor Track - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7857555@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261222T153000
+DTEND;TZID=America/New_York:20261222T173000
+SUMMARY:Southwestern Multi-Plex vs Mergenthaler Vocational-Technical High
+  School (Varsity Boys Indoor Track)
+DESCRIPTION:Varsity Boys Indoor Track - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:38229:7793182@baltimore-city-schools-athletics
@@ -662,6 +743,33 @@ SUMMARY:Southwestern Multi-Plex vs Academy for College and Career Explora
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:1198:7857546@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T155700
+DTEND;TZID=America/New_York:20270105T175700
+SUMMARY:Southwestern Multi-Plex vs Bard High School (Varsity Boys Boys Ba
+ sketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:57 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:4671:7857556@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T153000
+DTEND;TZID=America/New_York:20270107T173000
+SUMMARY:Reginald F. Lewis High School at Southwestern Multi-Plex (Varsity
+  Boys Indoor Track)
+DESCRIPTION:Varsity Boys Indoor Track - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7857556@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T153000
+DTEND;TZID=America/New_York:20270107T173000
+SUMMARY:Southwestern Multi-Plex vs Reginald F. Lewis High School (Varsity
+  Boys Indoor Track)
+DESCRIPTION:Varsity Boys Indoor Track - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:41571:7793193@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T154500
@@ -696,6 +804,24 @@ DTEND;TZID=America/New_York:20270107T174500
 SUMMARY:Southwestern Multi-Plex vs City Neighbors High School (Varsity Gi
  rls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1044:7857557@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T153000
+DTEND;TZID=America/New_York:20270112T173000
+SUMMARY:Frederick Douglass High School at Southwestern Multi-Plex (Varsit
+ y Boys Indoor Track)
+DESCRIPTION:Varsity Boys Indoor Track - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7857557@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T153000
+DTEND;TZID=America/New_York:20270112T173000
+SUMMARY:Southwestern Multi-Plex vs Frederick Douglass High School (Varsit
+ y Boys Indoor Track)
+DESCRIPTION:Varsity Boys Indoor Track - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1149:7793211@baltimore-city-schools-athletics
@@ -752,15 +878,6 @@ SUMMARY:Frederick Douglass High School at Southwestern Multi-Plex (Varsit
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:1198:7793218@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270114T154500
-DTEND;TZID=America/New_York:20270114T174500
-SUMMARY:Southwestern Multi-Plex vs Frederick Douglass High School (Varsit
- y Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:1198:7845436@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T154500
@@ -770,13 +887,13 @@ SUMMARY:Southwestern Multi-Plex at Frederick Douglass High School (Varsit
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39881:7793233@baltimore-city-schools-athletics
+UID:ds:1198:7793218@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270119T154500
-DTEND;TZID=America/New_York:20270119T174500
-SUMMARY:National Academy Foundation at Southwestern Multi-Plex (Varsity G
- irls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
+DTSTART;TZID=America/New_York:20270114T154500
+DTEND;TZID=America/New_York:20270114T174500
+SUMMARY:Southwestern Multi-Plex vs Frederick Douglass High School (Varsit
+ y Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39881:7845460@baltimore-city-schools-athletics
@@ -788,13 +905,13 @@ SUMMARY:National Academy Foundation vs Southwestern Multi-Plex (Varsity B
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:1198:7793233@baltimore-city-schools-athletics
+UID:ds:39881:7793233@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T154500
 DTEND;TZID=America/New_York:20270119T174500
-SUMMARY:Southwestern Multi-Plex vs National Academy Foundation (Varsity G
+SUMMARY:National Academy Foundation at Southwestern Multi-Plex (Varsity G
  irls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1198:7845460@baltimore-city-schools-athletics
@@ -806,13 +923,40 @@ SUMMARY:Southwestern Multi-Plex at National Academy Foundation (Varsity B
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:1198:7793233@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270119T154500
+DTEND;TZID=America/New_York:20270119T174500
+SUMMARY:Southwestern Multi-Plex vs National Academy Foundation (Varsity G
+ irls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:4671:7857558@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T153000
+DTEND;TZID=America/New_York:20270121T173000
+SUMMARY:Reginald F. Lewis High School at Southwestern Multi-Plex (Varsity
+  Boys Indoor Track)
+DESCRIPTION:Varsity Boys Indoor Track - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7857558@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T153000
+DTEND;TZID=America/New_York:20270121T173000
+SUMMARY:Southwestern Multi-Plex vs Reginald F. Lewis High School (Varsity
+  Boys Indoor Track)
+DESCRIPTION:Varsity Boys Indoor Track - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:41846:7845479@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T154500
 DTEND;TZID=America/New_York:20270121T174500
-SUMMARY:Green Street Academy at Southwestern Multi-Plex (Varsity Boys Boy
+SUMMARY:Green Street Academy vs Southwestern Multi-Plex (Varsity Boys Boy
  s Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:41846:7793241@baltimore-city-schools-athletics
@@ -824,6 +968,15 @@ SUMMARY:Green Street Academy at Southwestern Multi-Plex (Varsity Girls Gi
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:1198:7845479@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T154500
+DTEND;TZID=America/New_York:20270121T174500
+SUMMARY:Southwestern Multi-Plex at Green Street Academy (Varsity Boys Boy
+ s Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:1198:7793241@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T154500
@@ -831,15 +984,6 @@ DTEND;TZID=America/New_York:20270121T174500
 SUMMARY:Southwestern Multi-Plex vs Green Street Academy (Varsity Girls Gi
  rls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:1198:7845479@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270121T154500
-DTEND;TZID=America/New_York:20270121T174500
-SUMMARY:Southwestern Multi-Plex vs Green Street Academy (Varsity Boys Boy
- s Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:4671:7793252@baltimore-city-schools-athletics
@@ -860,15 +1004,6 @@ SUMMARY:Reginald F. Lewis High School vs Southwestern Multi-Plex (Varsity
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:1198:7793252@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270126T154500
-DTEND;TZID=America/New_York:20270126T174500
-SUMMARY:Southwestern Multi-Plex vs Reginald F. Lewis High School (Varsity
-  Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:1198:7845474@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T154500
@@ -876,6 +1011,15 @@ DTEND;TZID=America/New_York:20270126T174500
 SUMMARY:Southwestern Multi-Plex at Reginald F. Lewis High School (Varsity
   Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7793252@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270126T154500
+DTEND;TZID=America/New_York:20270126T174500
+SUMMARY:Southwestern Multi-Plex vs Reginald F. Lewis High School (Varsity
+  Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39385:7845477@baltimore-city-schools-athletics
@@ -896,6 +1040,15 @@ SUMMARY:Coppin Academy vs Southwestern Multi-Plex (Varsity Girls Girls Ba
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:1198:7845477@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270128T154500
+DTEND;TZID=America/New_York:20270128T174500
+SUMMARY:Southwestern Multi-Plex vs Coppin Academy (Varsity Boys Boys Bask
+ etball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:1198:7793265@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T154500
@@ -905,12 +1058,21 @@ SUMMARY:Southwestern Multi-Plex at Coppin Academy (Varsity Girls Girls Ba
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:1198:7845477@baltimore-city-schools-athletics
+UID:ds:4672:7857548@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270128T154500
-DTEND;TZID=America/New_York:20270128T174500
-SUMMARY:Southwestern Multi-Plex vs Coppin Academy (Varsity Boys Boys Bask
- etball)
+DTSTART;TZID=America/New_York:20270129T154500
+DTEND;TZID=America/New_York:20270129T174500
+SUMMARY:Digital Harbor High School at Southwestern Multi-Plex (Varsity Bo
+ ys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7857548@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270129T154500
+DTEND;TZID=America/New_York:20270129T174500
+SUMMARY:Southwestern Multi-Plex vs Digital Harbor High School (Varsity Bo
+ ys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -948,6 +1110,24 @@ DTEND;TZID=America/New_York:20270202T174500
 SUMMARY:Southwestern Multi-Plex at Academy for College and Career Explora
  tion (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39203:7857549@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270205T160600
+DTEND;TZID=America/New_York:20270205T180600
+SUMMARY:Benjamin Franklin High School at Southwestern Multi-Plex (Varsity
+  Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:06 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7857549@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270205T160600
+DTEND;TZID=America/New_York:20270205T180600
+SUMMARY:Southwestern Multi-Plex vs Benjamin Franklin High School (Varsity
+  Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:06 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39881:7793299@baltimore-city-schools-athletics
@@ -1074,5 +1254,23 @@ DTEND;TZID=America/New_York:20270217T174500
 SUMMARY:Southwestern Multi-Plex at Edmondson-Westside High School (Varsit
  y Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1003:7857551@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270218T161000
+DTEND;TZID=America/New_York:20270218T181000
+SUMMARY:Carver Vocational-Technical High School vs Southwestern Multi-Ple
+ x (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:10 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7857551@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270218T161000
+DTEND;TZID=America/New_York:20270218T181000
+SUMMARY:Southwestern Multi-Plex at Carver Vocational-Technical High Schoo
+ l (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:10 PM
 END:VEVENT
 END:VCALENDAR

@@ -843,6 +843,24 @@ SUMMARY:Reginald F. Lewis High School at REACH Lake Clifton (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:4671:7857556@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T153000
+DTEND;TZID=America/New_York:20270107T173000
+SUMMARY:Reginald F. Lewis High School at Southwestern Multi-Plex (Varsity
+  Boys Indoor Track)
+DESCRIPTION:Varsity Boys Indoor Track - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7857556@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T153000
+DTEND;TZID=America/New_York:20270107T173000
+SUMMARY:Southwestern Multi-Plex vs Reginald F. Lewis High School (Varsity
+  Boys Indoor Track)
+DESCRIPTION:Varsity Boys Indoor Track - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:41846:7845544@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T154500
@@ -924,6 +942,24 @@ SUMMARY:Coppin Academy at Reginald F. Lewis High School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:4671:7857558@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T153000
+DTEND;TZID=America/New_York:20270121T173000
+SUMMARY:Reginald F. Lewis High School at Southwestern Multi-Plex (Varsity
+  Boys Indoor Track)
+DESCRIPTION:Varsity Boys Indoor Track - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7857558@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T153000
+DTEND;TZID=America/New_York:20270121T173000
+SUMMARY:Southwestern Multi-Plex vs Reginald F. Lewis High School (Varsity
+  Boys Indoor Track)
+DESCRIPTION:Varsity Boys Indoor Track - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:39881:7793242@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T154500
@@ -978,15 +1014,6 @@ SUMMARY:Reginald F. Lewis High School vs Southwestern Multi-Plex (Varsity
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:1198:7793252@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270126T154500
-DTEND;TZID=America/New_York:20270126T174500
-SUMMARY:Southwestern Multi-Plex vs Reginald F. Lewis High School (Varsity
-  Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:1198:7845474@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T154500
@@ -994,6 +1021,15 @@ DTEND;TZID=America/New_York:20270126T174500
 SUMMARY:Southwestern Multi-Plex at Reginald F. Lewis High School (Varsity
   Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7793252@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270126T154500
+DTEND;TZID=America/New_York:20270126T174500
+SUMMARY:Southwestern Multi-Plex vs Reginald F. Lewis High School (Varsity
+  Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1149:7793264@baltimore-city-schools-athletics

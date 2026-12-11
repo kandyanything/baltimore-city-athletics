@@ -278,20 +278,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:41846:7845443@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270216T154500
-DTEND;TZID=America/New_York:20270216T174500
+DTSTART;TZID=America/New_York:20270216T171500
+DTEND;TZID=America/New_York:20270216T191500
 SUMMARY:Green Street Academy vs National Academy Foundation (Varsity Boys
   Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39881:7845443@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270216T154500
-DTEND;TZID=America/New_York:20270216T174500
+DTSTART;TZID=America/New_York:20270216T171500
+DTEND;TZID=America/New_York:20270216T191500
 SUMMARY:National Academy Foundation at Green Street Academy (Varsity Boys
   Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39438:7773515@baltimore-city-schools-athletics

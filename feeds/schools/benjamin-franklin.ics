@@ -1248,7 +1248,7 @@ SUMMARY:Benjamin Franklin High School vs Edmondson-Westside High School (
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:1031:7793226@baltimore-city-schools-athletics
+UID:ds:1031:7739001@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T154500
 DTEND;TZID=America/New_York:20270119T174500
@@ -1444,6 +1444,24 @@ DTEND;TZID=America/New_York:20270204T174500
 SUMMARY:City Neighbors High School at Benjamin Franklin High School (Vars
  ity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39203:7857549@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270205T160600
+DTEND;TZID=America/New_York:20270205T180600
+SUMMARY:Benjamin Franklin High School at Southwestern Multi-Plex (Varsity
+  Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:06 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1198:7857549@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270205T160600
+DTEND;TZID=America/New_York:20270205T180600
+SUMMARY:Southwestern Multi-Plex vs Benjamin Franklin High School (Varsity
+  Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:06 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39203:7793291@baltimore-city-schools-athletics

@@ -544,15 +544,6 @@ SUMMARY:National Academy Foundation at Baltimore City College (Varsity Co
 DESCRIPTION:Varsity Coed Coed Cross Country - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:974:7586080@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260925T154500
-DTEND;TZID=America/New_York:20260925T174500
-SUMMARY:Baltimore City College at Forest Park High School (Varsity Boys F
- ootball)
-DESCRIPTION:Varsity Boys Football - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:974:7586173@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260925T154500
@@ -560,6 +551,15 @@ DTEND;TZID=America/New_York:20260925T174500
 SUMMARY:Baltimore City College at Forest Park High School (Varsity Girls 
  Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:974:7586080@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260925T154500
+DTEND;TZID=America/New_York:20260925T174500
+SUMMARY:Baltimore City College at Forest Park High School (Varsity Boys F
+ ootball)
+DESCRIPTION:Varsity Boys Football - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:974:7586174@baltimore-city-schools-athletics
@@ -1064,6 +1064,15 @@ DTEND;TZID=America/New_York:20261207T180000
 SUMMARY:Baltimore City College at Loch Raven High School (Varsity Girls G
  irls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:974:7857553@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T153000
+DTEND;TZID=America/New_York:20261210T173000
+SUMMARY:Baltimore City College at Southwestern Multi-Plex (Varsity Boys I
+ ndoor Track)
+DESCRIPTION:Varsity Boys Indoor Track - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:974:7845505@baltimore-city-schools-athletics

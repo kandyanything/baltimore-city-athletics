@@ -4,7 +4,7 @@
     <title>Baltimore City Schools Athletics — Boys Basketball</title>
     <link>/</link>
     <description>Upcoming Boys Basketball games across Baltimore City Schools Athletics.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 05:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 22:52:20 GMT</lastBuildDate>
     <item>
       <title>Digital Harbor High School vs Woodlawn High School — Varsity Boys Boys Basketball</title>
       <description>2026-12-11 4:30 PM — Scheduled</description>
@@ -67,8 +67,8 @@
     </item>
     <item>
       <title>Green Street Academy vs Severna Park High School — Junior Varsity Boys Boys Basketball</title>
-      <description>2026-12-14 4:45 PM — Scheduled</description>
-      <pubDate>Mon, 14 Dec 2026 20:45:00 GMT</pubDate>
+      <description>2026-12-14 4:00 PM — Scheduled</description>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
       <guid isPermaLink="false">ds:41846:7664958</guid>
     </item>
     <item>
@@ -79,8 +79,8 @@
     </item>
     <item>
       <title>Green Street Academy vs Severna Park High School — Varsity Boys Boys Basketball</title>
-      <description>2026-12-14 6:45 PM — Scheduled</description>
-      <pubDate>Mon, 14 Dec 2026 22:45:00 GMT</pubDate>
+      <description>2026-12-14 5:30 PM — Scheduled</description>
+      <pubDate>Mon, 14 Dec 2026 21:30:00 GMT</pubDate>
       <guid isPermaLink="false">ds:41846:7664957</guid>
     </item>
     <item>
@@ -162,12 +162,6 @@
       <guid isPermaLink="false">ds:1038:7845526</guid>
     </item>
     <item>
-      <title>Green Street Academy vs Frederick Douglass High School — Junior Varsity Boys Boys Basketball</title>
-      <description>2026-12-17 3:45 PM — Scheduled</description>
-      <pubDate>Thu, 17 Dec 2026 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:41846:7845518</guid>
-    </item>
-    <item>
       <title>REACH Lake Clifton vs Carver Vocational-Technical High School — Varsity Boys Boys Basketball</title>
       <description>2026-12-17 3:45 PM — Scheduled</description>
       <pubDate>Thu, 17 Dec 2026 19:45:00 GMT</pubDate>
@@ -222,7 +216,7 @@
       <guid isPermaLink="false">ds:1038:7845394</guid>
     </item>
     <item>
-      <title>Green Street Academy vs Frederick Douglass High School — Varsity Boys Boys Basketball</title>
+      <title>Green Street Academy at Frederick Douglass High School — Varsity Boys Boys Basketball</title>
       <description>2026-12-17 5:30 PM — Scheduled</description>
       <pubDate>Thu, 17 Dec 2026 21:30:00 GMT</pubDate>
       <guid isPermaLink="false">ds:41846:7845440</guid>
@@ -238,6 +232,12 @@
       <description>2026-12-18 3:45 PM — Scheduled</description>
       <pubDate>Fri, 18 Dec 2026 19:45:00 GMT</pubDate>
       <guid isPermaLink="false">ds:4672:7846831</guid>
+    </item>
+    <item>
+      <title>Southwestern Multi-Plex vs Joppatowne High School — Varsity Boys Boys Basketball</title>
+      <description>2026-12-18 3:45 PM — Scheduled</description>
+      <pubDate>Fri, 18 Dec 2026 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1198:7857544</guid>
     </item>
     <item>
       <title>Edmondson-Westside High School vs Guilford Park High School — Varsity Boys Boys Basketball</title>
@@ -378,10 +378,22 @@
       <guid isPermaLink="false">ds:1108:7845453</guid>
     </item>
     <item>
+      <title>Green Street Academy at St. Vincent Pallotti High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2026-12-26 11:00 AM — Scheduled</description>
+      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41846:7857560</guid>
+    </item>
+    <item>
       <title>Digital Harbor High School at Dulaney High School — Varsity Boys Boys Basketball</title>
       <description>2026-12-26 1:30 PM — Scheduled</description>
       <pubDate>Sat, 26 Dec 2026 17:30:00 GMT</pubDate>
       <guid isPermaLink="false">ds:4672:7852829</guid>
+    </item>
+    <item>
+      <title>Green Street Academy at Albert Einstein High School — Varsity Boys Boys Basketball</title>
+      <description>2026-12-28 1:15 PM — Scheduled</description>
+      <pubDate>Mon, 28 Dec 2026 17:15:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41846:7857455</guid>
     </item>
     <item>
       <title>REACH Lake Clifton at TBD — Varsity Boys Boys Basketball</title>
@@ -390,10 +402,22 @@
       <guid isPermaLink="false">ds:39438:7773242</guid>
     </item>
     <item>
+      <title>Green Street Academy vs Catonsville High School — Varsity Boys Boys Basketball</title>
+      <description>2026-12-29 1:15 PM — Scheduled</description>
+      <pubDate>Tue, 29 Dec 2026 17:15:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41846:7857480</guid>
+    </item>
+    <item>
       <title>REACH Lake Clifton at TBD — Varsity Boys Boys Basketball</title>
       <description>2026-12-29 2:00 PM — Scheduled</description>
       <pubDate>Tue, 29 Dec 2026 18:00:00 GMT</pubDate>
       <guid isPermaLink="false">ds:39438:7773251</guid>
+    </item>
+    <item>
+      <title>Green Street Academy vs Glen Burnie High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2026-12-29 4:00 PM — Scheduled</description>
+      <pubDate>Tue, 29 Dec 2026 20:00:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41846:7857561</guid>
     </item>
     <item>
       <title>Baltimore Polytechnic Institute vs Towson High School — Varsity Boys Boys Basketball</title>
@@ -424,12 +448,6 @@
       <description>2027-01-05 3:45 PM — Scheduled</description>
       <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
       <guid isPermaLink="false">ds:39203:7845553</guid>
-    </item>
-    <item>
-      <title>Green Street Academy at Carver Vocational-Technical High School — Varsity Boys Boys Basketball</title>
-      <description>2027-01-05 3:45 PM — Scheduled</description>
-      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:41846:7845399</guid>
     </item>
     <item>
       <title>City Neighbors High School at Paul Laurence Dunbar High School — Varsity Boys Boys Basketball</title>
@@ -474,6 +492,12 @@
       <guid isPermaLink="false">ds:4671:7845545</guid>
     </item>
     <item>
+      <title>Southwestern Multi-Plex vs Bard High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 3:57 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:57:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1198:7857546</guid>
+    </item>
+    <item>
       <title>Baltimore Polytechnic Institute at The SEED School of Maryland — Junior Varsity Boys Boys Basketball</title>
       <description>2027-01-05 4:15 PM — Scheduled</description>
       <pubDate>Tue, 05 Jan 2027 20:15:00 GMT</pubDate>
@@ -484,6 +508,12 @@
       <description>2027-01-05 5:15 PM — Scheduled</description>
       <pubDate>Tue, 05 Jan 2027 21:15:00 GMT</pubDate>
       <guid isPermaLink="false">ds:39203:7730651</guid>
+    </item>
+    <item>
+      <title>Green Street Academy at Carver Vocational-Technical High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 5:15 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 21:15:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41846:7845399</guid>
     </item>
     <item>
       <title>City Neighbors High School at Paul Laurence Dunbar High School — Varsity Boys Boys Basketball</title>
@@ -942,12 +972,6 @@
       <guid isPermaLink="false">ds:1003:7845426</guid>
     </item>
     <item>
-      <title>Green Street Academy vs City Neighbors High School — Varsity Boys Boys Basketball</title>
-      <description>2027-01-19 3:45 PM — Scheduled</description>
-      <pubDate>Tue, 19 Jan 2027 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:41846:7845438</guid>
-    </item>
-    <item>
       <title>Coppin Academy at Frederick Douglass High School — Junior Varsity Boys Boys Basketball</title>
       <description>2027-01-19 3:45 PM — Scheduled</description>
       <pubDate>Tue, 19 Jan 2027 19:45:00 GMT</pubDate>
@@ -994,6 +1018,12 @@
       <description>2027-01-19 5:00 PM — Scheduled</description>
       <pubDate>Tue, 19 Jan 2027 21:00:00 GMT</pubDate>
       <guid isPermaLink="false">ds:974:7692745</guid>
+    </item>
+    <item>
+      <title>Green Street Academy vs City Neighbors High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-19 5:15 PM — Scheduled</description>
+      <pubDate>Tue, 19 Jan 2027 21:15:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41846:7845438</guid>
     </item>
     <item>
       <title>REACH Lake Clifton vs Paul Laurence Dunbar High School — Varsity Boys Boys Basketball</title>
@@ -1080,7 +1110,7 @@
       <guid isPermaLink="false">ds:1031:7845551</guid>
     </item>
     <item>
-      <title>Green Street Academy at Southwestern Multi-Plex — Varsity Boys Boys Basketball</title>
+      <title>Green Street Academy vs Southwestern Multi-Plex — Varsity Boys Boys Basketball</title>
       <description>2027-01-21 3:45 PM — Scheduled</description>
       <pubDate>Thu, 21 Jan 2027 19:45:00 GMT</pubDate>
       <guid isPermaLink="false">ds:41846:7845479</guid>
@@ -1104,7 +1134,7 @@
       <guid isPermaLink="false">ds:4671:7845473</guid>
     </item>
     <item>
-      <title>Southwestern Multi-Plex vs Green Street Academy — Varsity Boys Boys Basketball</title>
+      <title>Southwestern Multi-Plex at Green Street Academy — Varsity Boys Boys Basketball</title>
       <description>2027-01-21 3:45 PM — Scheduled</description>
       <pubDate>Thu, 21 Jan 2027 19:45:00 GMT</pubDate>
       <guid isPermaLink="false">ds:1198:7845479</guid>
@@ -1362,7 +1392,7 @@
       <guid isPermaLink="false">ds:1038:7845425</guid>
     </item>
     <item>
-      <title>Green Street Academy at Frederick Douglass High School — Varsity Boys Boys Basketball</title>
+      <title>Green Street Academy vs Frederick Douglass High School — Varsity Boys Boys Basketball</title>
       <description>2027-01-28 5:30 PM — Scheduled</description>
       <pubDate>Thu, 28 Jan 2027 21:30:00 GMT</pubDate>
       <guid isPermaLink="false">ds:41846:7845432</guid>
@@ -1378,6 +1408,18 @@
       <description>2027-01-28 5:30 PM — Scheduled</description>
       <pubDate>Thu, 28 Jan 2027 21:30:00 GMT</pubDate>
       <guid isPermaLink="false">ds:1149:7845465</guid>
+    </item>
+    <item>
+      <title>Digital Harbor High School at Southwestern Multi-Plex — Varsity Boys Boys Basketball</title>
+      <description>2027-01-29 3:45 PM — Scheduled</description>
+      <pubDate>Fri, 29 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:4672:7857548</guid>
+    </item>
+    <item>
+      <title>Southwestern Multi-Plex vs Digital Harbor High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-29 3:45 PM — Scheduled</description>
+      <pubDate>Fri, 29 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1198:7857548</guid>
     </item>
     <item>
       <title>Forest Park High School vs Chesapeake High School — Junior Varsity Boys Boys Basketball</title>
@@ -1498,6 +1540,12 @@
       <description>2027-02-02 5:30 PM — Scheduled</description>
       <pubDate>Tue, 02 Feb 2027 21:30:00 GMT</pubDate>
       <guid isPermaLink="false">ds:39438:7845405</guid>
+    </item>
+    <item>
+      <title>Green Street Academy at Seed School of Maryland — Varsity Boys Boys Basketball</title>
+      <description>2027-02-02 5:45 PM — Scheduled</description>
+      <pubDate>Tue, 02 Feb 2027 21:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41846:7857545</guid>
     </item>
     <item>
       <title>Coppin Academy vs Patterson High School — Junior Varsity Boys Boys Basketball</title>
@@ -1632,6 +1680,18 @@
       <guid isPermaLink="false">ds:1108:7845454</guid>
     </item>
     <item>
+      <title>Benjamin Franklin High School at Southwestern Multi-Plex — Varsity Boys Boys Basketball</title>
+      <description>2027-02-05 4:06 PM — Scheduled</description>
+      <pubDate>Fri, 05 Feb 2027 20:06:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:39203:7857549</guid>
+    </item>
+    <item>
+      <title>Southwestern Multi-Plex vs Benjamin Franklin High School — Varsity Boys Boys Basketball</title>
+      <description>2027-02-05 4:06 PM — Scheduled</description>
+      <pubDate>Fri, 05 Feb 2027 20:06:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1198:7857549</guid>
+    </item>
+    <item>
       <title>Academy for College and Career Exploration at Patterson High School — Junior Varsity Boys Boys Basketball</title>
       <description>2027-02-09 3:45 PM — Scheduled</description>
       <pubDate>Tue, 09 Feb 2027 19:45:00 GMT</pubDate>
@@ -1648,12 +1708,6 @@
       <description>2027-02-09 3:45 PM — Scheduled</description>
       <pubDate>Tue, 09 Feb 2027 19:45:00 GMT</pubDate>
       <guid isPermaLink="false">ds:975:7692764</guid>
-    </item>
-    <item>
-      <title>Green Street Academy vs City Neighbors High School — Varsity Boys Boys Basketball</title>
-      <description>2027-02-09 3:45 PM — Scheduled</description>
-      <pubDate>Tue, 09 Feb 2027 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:41846:7845439</guid>
     </item>
     <item>
       <title>Coppin Academy vs Frederick Douglass High School — Junior Varsity Boys Boys Basketball</title>
@@ -1702,6 +1756,12 @@
       <description>2027-02-09 5:15 PM — Scheduled</description>
       <pubDate>Tue, 09 Feb 2027 21:15:00 GMT</pubDate>
       <guid isPermaLink="false">ds:975:7692765</guid>
+    </item>
+    <item>
+      <title>Green Street Academy vs City Neighbors High School — Varsity Boys Boys Basketball</title>
+      <description>2027-02-09 5:15 PM — Scheduled</description>
+      <pubDate>Tue, 09 Feb 2027 21:15:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41846:7845439</guid>
     </item>
     <item>
       <title>Mergenthaler Vocational-Technical High School vs Paul Laurence Dunbar High School — Varsity Boys Boys Basketball</title>

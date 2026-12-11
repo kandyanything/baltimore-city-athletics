@@ -439,11 +439,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:41846:7845438@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270119T154500
-DTEND;TZID=America/New_York:20270119T174500
+DTSTART;TZID=America/New_York:20270119T171500
+DTEND;TZID=America/New_York:20270119T191500
 SUMMARY:Green Street Academy vs City Neighbors High School (Varsity Boys 
  Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:41571:7793236@baltimore-city-schools-athletics
@@ -583,11 +583,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:41846:7845439@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270209T154500
-DTEND;TZID=America/New_York:20270209T174500
+DTSTART;TZID=America/New_York:20270209T171500
+DTEND;TZID=America/New_York:20270209T191500
 SUMMARY:Green Street Academy vs City Neighbors High School (Varsity Boys 
  Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:41571:7793306@baltimore-city-schools-athletics
