@@ -1092,6 +1092,15 @@ SUMMARY:Mergenthaler Vocational-Technical High School vs REACH Lake Clift
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:4672:7852829@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261226T133000
+DTEND;TZID=America/New_York:20261226T153000
+SUMMARY:Digital Harbor High School at Dulaney High School (Varsity Boys B
+ oys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 1:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:39438:7773242@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261228T140000

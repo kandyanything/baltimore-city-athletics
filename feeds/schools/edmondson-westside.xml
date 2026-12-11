@@ -4,37 +4,7 @@
     <title>Baltimore City Schools Athletics — Edmondson-Westside High School</title>
     <link>/</link>
     <description>Upcoming games for Edmondson-Westside High School.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 09:18:06 GMT</lastBuildDate>
-    <item>
-      <title>Edmondson-Westside High School vs Forest Park High School — Varsity Girls Girls Basketball</title>
-      <description>2026-12-10 3:45 PM — Scheduled</description>
-      <pubDate>Thu, 10 Dec 2026 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:1031:7738980</guid>
-    </item>
-    <item>
-      <title>Edmondson-Westside High School vs Forest Park High School — Junior Varsity Girls Girls Basketball</title>
-      <description>2026-12-10 3:45 PM — Scheduled</description>
-      <pubDate>Thu, 10 Dec 2026 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:1031:7793156</guid>
-    </item>
-    <item>
-      <title>Edmondson-Westside High School at Forest Park High School — Junior Varsity Boys Boys Basketball</title>
-      <description>2026-12-10 3:45 PM — Scheduled</description>
-      <pubDate>Thu, 10 Dec 2026 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:1031:7845524</guid>
-    </item>
-    <item>
-      <title>Edmondson-Westside High School at Forest Park High School — Varsity Boys Boys Basketball</title>
-      <description>2026-12-10 5:30 PM — Scheduled</description>
-      <pubDate>Thu, 10 Dec 2026 21:30:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:1031:7738389</guid>
-    </item>
-    <item>
-      <title>Edmondson-Westside High School vs Forest Park High School — Varsity Girls Girls Basketball</title>
-      <description>2026-12-10 5:30 PM — Scheduled</description>
-      <pubDate>Thu, 10 Dec 2026 21:30:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:1031:7793162</guid>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 05:19:17 GMT</lastBuildDate>
     <item>
       <title>Edmondson-Westside High School vs Long Reach High School — Varsity Boys Boys Basketball</title>
       <description>2026-12-15 5:30 PM — Scheduled</description>
@@ -346,6 +316,36 @@
       <description>2027-02-04 5:30 PM — Scheduled</description>
       <pubDate>Thu, 04 Feb 2027 21:30:00 GMT</pubDate>
       <guid isPermaLink="false">ds:1031:7738969</guid>
+    </item>
+    <item>
+      <title>Baltimore Polytechnic Institute vs Edmondson-Westside High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-02-09 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 09 Feb 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:975:7692764</guid>
+    </item>
+    <item>
+      <title>Baltimore Polytechnic Institute at Edmondson-Westside High School — Varsity Girls Girls Basketball</title>
+      <description>2027-02-09 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 09 Feb 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:975:7739012</guid>
+    </item>
+    <item>
+      <title>Baltimore Polytechnic Institute at Edmondson-Westside High School — Junior Varsity Girls Girls Basketball</title>
+      <description>2027-02-09 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 09 Feb 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:975:7793298</guid>
+    </item>
+    <item>
+      <title>Baltimore Polytechnic Institute vs Edmondson-Westside High School — Varsity Boys Boys Basketball</title>
+      <description>2027-02-09 5:15 PM — Scheduled</description>
+      <pubDate>Tue, 09 Feb 2027 21:15:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:975:7692765</guid>
+    </item>
+    <item>
+      <title>Baltimore Polytechnic Institute at Edmondson-Westside High School — Varsity Girls Girls Basketball</title>
+      <description>2027-02-09 5:30 PM — Scheduled</description>
+      <pubDate>Tue, 09 Feb 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:975:7793302</guid>
     </item>
   </channel>
 </rss>

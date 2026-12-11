@@ -365,15 +365,6 @@ SUMMARY:Carver Vocational-Technical High School vs Forest Park High Schoo
 DESCRIPTION:Varsity Girls Volleyball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:974:7586173@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260925T154500
-DTEND;TZID=America/New_York:20260925T174500
-SUMMARY:Baltimore City College at Forest Park High School (Varsity Girls 
- Volleyball)
-DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:974:7586080@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260925T154500
@@ -381,6 +372,15 @@ DTEND;TZID=America/New_York:20260925T174500
 SUMMARY:Baltimore City College at Forest Park High School (Varsity Boys F
  ootball)
 DESCRIPTION:Varsity Boys Football - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:974:7586173@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260925T154500
+DTEND;TZID=America/New_York:20260925T174500
+SUMMARY:Baltimore City College at Forest Park High School (Varsity Girls 
+ Volleyball)
+DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:974:7586174@baltimore-city-schools-athletics
