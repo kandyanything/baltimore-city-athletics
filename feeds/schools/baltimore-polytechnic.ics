@@ -771,15 +771,6 @@ SUMMARY:Baltimore Polytechnic Institute at Patterson High School (Varsity
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:975:7586333@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261014T154500
-DTEND;TZID=America/New_York:20261014T174500
-SUMMARY:Baltimore Polytechnic Institute vs Western High School (Varsity G
- irls Volleyball)
-DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:975:7586046@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261014T154500
@@ -787,6 +778,15 @@ DTEND;TZID=America/New_York:20261014T174500
 SUMMARY:Baltimore Polytechnic Institute at Carver Vocational-Technical Hi
  gh School (Junior Varsity Boys Football)
 DESCRIPTION:Junior Varsity Boys Football - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:975:7586333@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261014T154500
+DTEND;TZID=America/New_York:20261014T174500
+SUMMARY:Baltimore Polytechnic Institute vs Western High School (Varsity G
+ irls Volleyball)
+DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7586421@baltimore-city-schools-athletics

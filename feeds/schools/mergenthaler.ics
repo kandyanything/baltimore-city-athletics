@@ -1257,15 +1257,6 @@ SUMMARY:Edmondson-Westside High School vs Mergenthaler Vocational-Technic
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:1031:7793239@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270121T154500
-DTEND;TZID=America/New_York:20270121T174500
-SUMMARY:Edmondson-Westside High School at Mergenthaler Vocational-Technic
- al High School (Junior Varsity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:1031:7739003@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T154500
@@ -1273,6 +1264,15 @@ DTEND;TZID=America/New_York:20270121T174500
 SUMMARY:Edmondson-Westside High School at Mergenthaler Vocational-Technic
  al High School (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1031:7793239@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T154500
+DTEND;TZID=America/New_York:20270121T174500
+SUMMARY:Edmondson-Westside High School at Mergenthaler Vocational-Technic
+ al High School (Junior Varsity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1031:7738727@baltimore-city-schools-athletics

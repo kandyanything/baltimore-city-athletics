@@ -573,15 +573,6 @@ SUMMARY:Mergenthaler Vocational-Technical High School at National Academy
 DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39881:7586378@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261012T154500
-DTEND;TZID=America/New_York:20261012T174500
-SUMMARY:National Academy Foundation vs Mergenthaler Vocational-Technical 
- High School (Varsity Girls Flag Football)
-DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:39881:7583841@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261012T154500
@@ -589,6 +580,15 @@ DTEND;TZID=America/New_York:20261012T174500
 SUMMARY:National Academy Foundation at Benjamin Franklin High School (Var
  sity Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39881:7586378@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261012T154500
+DTEND;TZID=America/New_York:20261012T174500
+SUMMARY:National Academy Foundation vs Mergenthaler Vocational-Technical 
+ High School (Varsity Girls Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1031:7583782@baltimore-city-schools-athletics
