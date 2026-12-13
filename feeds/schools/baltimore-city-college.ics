@@ -1669,6 +1669,15 @@ SUMMARY:Baltimore City College at Baltimore Polytechnic Institute (Varsit
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:974:7857663@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270222T154500
+DTEND;TZID=America/New_York:20270222T174500
+SUMMARY:Baltimore City College at Green Street Academy (Varsity Girls Gir
+ ls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:974:7827520@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270324T170000

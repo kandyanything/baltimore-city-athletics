@@ -194,4 +194,13 @@ SUMMARY:Baltimore City College vs Baltimore Polytechnic Institute (Varsit
  y Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:00 PM
 END:VEVENT
+BEGIN:VEVENT
+UID:ds:974:7857663@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270222T154500
+DTEND;TZID=America/New_York:20270222T174500
+SUMMARY:Baltimore City College at Green Street Academy (Varsity Girls Gir
+ ls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
+END:VEVENT
 END:VCALENDAR

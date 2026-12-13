@@ -82,9 +82,9 @@ UID:ds:41846:7793187@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T154500
 DTEND;TZID=America/New_York:20270105T174500
-SUMMARY:Green Street Academy vs Carver Vocational-Technical High School (
+SUMMARY:Green Street Academy at Carver Vocational-Technical High School (
  Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1003:7738990@baltimore-city-schools-athletics
