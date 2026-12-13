@@ -4,13 +4,7 @@
     <title>Baltimore City Schools Athletics — Green Street Academy</title>
     <link>/</link>
     <description>Upcoming games for Green Street Academy.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 13:16:35 GMT</lastBuildDate>
-    <item>
-      <title>Green Street Academy vs Dulaney High School — Varsity Boys Boys Basketball</title>
-      <description>2026-12-12 4:15 PM — Scheduled</description>
-      <pubDate>Sat, 12 Dec 2026 20:15:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:41846:7684924</guid>
-    </item>
+    <lastBuildDate>Sun, 13 Dec 2026 05:57:58 GMT</lastBuildDate>
     <item>
       <title>Green Street Academy vs Severna Park High School — Junior Varsity Boys Boys Basketball</title>
       <description>2026-12-14 4:00 PM — Scheduled</description>
@@ -280,6 +274,42 @@
       <description>2027-02-09 5:15 PM — Scheduled</description>
       <pubDate>Tue, 09 Feb 2027 21:15:00 GMT</pubDate>
       <guid isPermaLink="false">ds:41846:7845439</guid>
+    </item>
+    <item>
+      <title>Academy for College and Career Exploration at Green Street Academy — Varsity Girls Girls Basketball</title>
+      <description>2027-02-11 3:45 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:38229:7793303</guid>
+    </item>
+    <item>
+      <title>Academy for College and Career Exploration vs Green Street Academy — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-02-11 3:45 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:38229:7845530</guid>
+    </item>
+    <item>
+      <title>Green Street Academy vs Academy for College and Career Exploration — Varsity Girls Girls Basketball</title>
+      <description>2027-02-11 3:45 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41846:7793303</guid>
+    </item>
+    <item>
+      <title>Green Street Academy at Academy for College and Career Exploration — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-02-11 3:45 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41846:7845530</guid>
+    </item>
+    <item>
+      <title>Academy for College and Career Exploration vs Green Street Academy — Varsity Boys Boys Basketball</title>
+      <description>2027-02-11 5:30 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:38229:7845386</guid>
+    </item>
+    <item>
+      <title>Green Street Academy at Academy for College and Career Exploration — Varsity Boys Boys Basketball</title>
+      <description>2027-02-11 5:30 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41846:7845386</guid>
     </item>
   </channel>
 </rss>

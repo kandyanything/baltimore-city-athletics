@@ -4,13 +4,7 @@
     <title>Baltimore City Schools Athletics — Mergenthaler Vocational-Technical High School</title>
     <link>/</link>
     <description>Upcoming games for Mergenthaler Vocational-Technical High School.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 13:16:35 GMT</lastBuildDate>
-    <item>
-      <title>Mergenthaler Vocational-Technical High School vs Parkville High School — Varsity Boys Boys Basketball</title>
-      <description>2026-12-12 1:30 PM — Scheduled</description>
-      <pubDate>Sat, 12 Dec 2026 17:30:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:1108:7733104</guid>
-    </item>
+    <lastBuildDate>Sun, 13 Dec 2026 05:57:58 GMT</lastBuildDate>
     <item>
       <title>Baltimore Polytechnic Institute at Mergenthaler Vocational-Technical High School — Junior Varsity Boys Boys Basketball</title>
       <description>2026-12-17 3:45 PM — Scheduled</description>
@@ -358,6 +352,30 @@
       <description>2027-02-09 5:15 PM — Scheduled</description>
       <pubDate>Tue, 09 Feb 2027 21:15:00 GMT</pubDate>
       <guid isPermaLink="false">ds:1108:7777741</guid>
+    </item>
+    <item>
+      <title>Baltimore Polytechnic Institute vs Mergenthaler Vocational-Technical High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-02-11 3:45 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:975:7692766</guid>
+    </item>
+    <item>
+      <title>Baltimore Polytechnic Institute at Mergenthaler Vocational-Technical High School — Junior Varsity Girls Girls Basketball</title>
+      <description>2027-02-11 3:45 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:975:7793310</guid>
+    </item>
+    <item>
+      <title>Baltimore Polytechnic Institute vs Mergenthaler Vocational-Technical High School — Varsity Boys Boys Basketball</title>
+      <description>2027-02-11 5:15 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 21:15:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:975:7692767</guid>
+    </item>
+    <item>
+      <title>Baltimore Polytechnic Institute at Mergenthaler Vocational-Technical High School — Varsity Girls Girls Basketball</title>
+      <description>2027-02-11 5:15 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 21:15:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:975:7793314</guid>
     </item>
   </channel>
 </rss>

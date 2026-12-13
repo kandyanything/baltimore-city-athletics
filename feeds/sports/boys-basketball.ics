@@ -588,15 +588,6 @@ SUMMARY:Patterson High School vs TBD (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:41846:7684924@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261212T161500
-DTEND;TZID=America/New_York:20261212T181500
-SUMMARY:Green Street Academy vs Dulaney High School (Varsity Boys Boys Ba
- sketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:974:7685206@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T184500
@@ -604,6 +595,15 @@ DTEND;TZID=America/New_York:20261212T204500
 SUMMARY:Baltimore City College vs Overlea High School (Varsity Boys Boys 
  Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 6:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:41846:7684924@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T194500
+DTEND;TZID=America/New_York:20261212T214500
+SUMMARY:Green Street Academy vs Dulaney High School (Varsity Boys Boys Ba
+ sketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39385:7841581@baltimore-city-schools-athletics

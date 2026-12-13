@@ -4,43 +4,7 @@
     <title>Baltimore City Schools Athletics — Varsity Boys Basketball</title>
     <link>/</link>
     <description>Upcoming Varsity Boys Basketball games.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 13:16:35 GMT</lastBuildDate>
-    <item>
-      <title>Reginald F. Lewis High School at Loch Raven High School — Varsity Boys Boys Basketball</title>
-      <description>2026-12-12 10:00 AM — Scheduled</description>
-      <pubDate>Sat, 12 Dec 2026 14:00:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:4671:7686184</guid>
-    </item>
-    <item>
-      <title>Benjamin Franklin High School at Sparrows Point High School — Varsity Boys Boys Basketball</title>
-      <description>2026-12-12 11:00 AM — Scheduled</description>
-      <pubDate>Sat, 12 Dec 2026 15:00:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:39203:7709556</guid>
-    </item>
-    <item>
-      <title>Mergenthaler Vocational-Technical High School vs Parkville High School — Varsity Boys Boys Basketball</title>
-      <description>2026-12-12 1:30 PM — Scheduled</description>
-      <pubDate>Sat, 12 Dec 2026 17:30:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:1108:7733104</guid>
-    </item>
-    <item>
-      <title>Patterson High School vs TBD — Varsity Boys Boys Basketball</title>
-      <description>2026-12-12 2:00 PM — Scheduled</description>
-      <pubDate>Sat, 12 Dec 2026 18:00:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:1149:7622914</guid>
-    </item>
-    <item>
-      <title>Green Street Academy vs Dulaney High School — Varsity Boys Boys Basketball</title>
-      <description>2026-12-12 4:15 PM — Scheduled</description>
-      <pubDate>Sat, 12 Dec 2026 20:15:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:41846:7684924</guid>
-    </item>
-    <item>
-      <title>Baltimore City College vs Overlea High School — Varsity Boys Boys Basketball</title>
-      <description>2026-12-12 6:45 PM — Scheduled</description>
-      <pubDate>Sat, 12 Dec 2026 22:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:974:7685206</guid>
-    </item>
+    <lastBuildDate>Sun, 13 Dec 2026 05:57:58 GMT</lastBuildDate>
     <item>
       <title>Forest Park High School at Pikesville High School — Varsity Boys Boys Basketball</title>
       <description>2026-12-14 4:00 PM — Scheduled</description>
@@ -1192,6 +1156,78 @@
       <description>2027-02-09 5:30 PM — Scheduled</description>
       <pubDate>Tue, 09 Feb 2027 21:30:00 GMT</pubDate>
       <guid isPermaLink="false">ds:1149:7845461</guid>
+    </item>
+    <item>
+      <title>Carver Vocational-Technical High School at Edmondson-Westside High School — Varsity Boys Boys Basketball</title>
+      <description>2027-02-11 3:45 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1003:7845424</guid>
+    </item>
+    <item>
+      <title>City Neighbors High School at Patterson High School — Varsity Boys Boys Basketball</title>
+      <description>2027-02-11 3:45 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41571:7845463</guid>
+    </item>
+    <item>
+      <title>Frederick Douglass High School at Southwestern Multi-Plex — Varsity Boys Boys Basketball</title>
+      <description>2027-02-11 3:45 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1044:7845478</guid>
+    </item>
+    <item>
+      <title>Southwestern Multi-Plex vs Frederick Douglass High School — Varsity Boys Boys Basketball</title>
+      <description>2027-02-11 3:45 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1198:7845478</guid>
+    </item>
+    <item>
+      <title>Baltimore City College vs Paul Laurence Dunbar High School — Varsity Boys Boys Basketball</title>
+      <description>2027-02-11 5:15 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 21:15:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:974:7777649</guid>
+    </item>
+    <item>
+      <title>Baltimore Polytechnic Institute vs Mergenthaler Vocational-Technical High School — Varsity Boys Boys Basketball</title>
+      <description>2027-02-11 5:15 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 21:15:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:975:7692767</guid>
+    </item>
+    <item>
+      <title>Academy for College and Career Exploration vs Green Street Academy — Varsity Boys Boys Basketball</title>
+      <description>2027-02-11 5:30 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:38229:7845386</guid>
+    </item>
+    <item>
+      <title>Benjamin Franklin High School at REACH Lake Clifton — Varsity Boys Boys Basketball</title>
+      <description>2027-02-11 5:30 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:39203:7845445</guid>
+    </item>
+    <item>
+      <title>Carver Vocational-Technical High School vs Edmondson-Westside High School — Varsity Boys Boys Basketball</title>
+      <description>2027-02-11 5:30 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1003:7738970</guid>
+    </item>
+    <item>
+      <title>Coppin Academy vs Reginald F. Lewis High School — Varsity Boys Boys Basketball</title>
+      <description>2027-02-11 5:30 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:39385:7845410</guid>
+    </item>
+    <item>
+      <title>Green Street Academy at Academy for College and Career Exploration — Varsity Boys Boys Basketball</title>
+      <description>2027-02-11 5:30 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41846:7845386</guid>
+    </item>
+    <item>
+      <title>REACH Lake Clifton vs Benjamin Franklin High School — Varsity Boys Boys Basketball</title>
+      <description>2027-02-11 5:30 PM — Scheduled</description>
+      <pubDate>Thu, 11 Feb 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:39438:7845445</guid>
     </item>
   </channel>
 </rss>
