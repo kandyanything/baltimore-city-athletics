@@ -546,15 +546,6 @@ SUMMARY:Frederick Douglass High School vs REACH Lake Clifton (Junior Vars
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39438:7793148@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261208T154500
-DTEND;TZID=America/New_York:20261208T174500
-SUMMARY:REACH Lake Clifton vs Frederick Douglass High School (Varsity Gir
- ls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:39438:7845538@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T154500
@@ -562,6 +553,15 @@ DTEND;TZID=America/New_York:20261208T174500
 SUMMARY:REACH Lake Clifton at Frederick Douglass High School (Junior Vars
  ity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39438:7793148@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261208T154500
+DTEND;TZID=America/New_York:20261208T174500
+SUMMARY:REACH Lake Clifton vs Frederick Douglass High School (Varsity Gir
+ ls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1044:7845433@baltimore-city-schools-athletics

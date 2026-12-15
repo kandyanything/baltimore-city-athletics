@@ -912,6 +912,15 @@ SUMMARY:Forest Park High School at Patterson High School (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:975:7845467@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261221T171500
+DTEND;TZID=America/New_York:20261221T191500
+SUMMARY:Baltimore Polytechnic Institute vs Carver Vocational-Technical Hi
+ gh School (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:1031:7738585@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T180000
@@ -946,15 +955,6 @@ DTEND;TZID=America/New_York:20261222T174500
 SUMMARY:Baltimore City College vs Benjamin Franklin High School (Junior V
  arsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:975:7845467@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T154500
-DTEND;TZID=America/New_York:20261222T174500
-SUMMARY:Baltimore Polytechnic Institute vs Carver Vocational-Technical Hi
- gh School (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39203:7845499@baltimore-city-schools-athletics
@@ -2872,15 +2872,6 @@ SUMMARY:Academy for College and Career Exploration vs Digital Harbor High
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:975:7845402@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270204T154500
-DTEND;TZID=America/New_York:20270204T174500
-SUMMARY:Baltimore Polytechnic Institute at Carver Vocational-Technical Hi
- gh School (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:39203:7845392@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270204T154500
@@ -2969,6 +2960,15 @@ DTEND;TZID=America/New_York:20270204T174500
 SUMMARY:National Academy Foundation at Frederick Douglass High School (Va
  rsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:975:7845402@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270204T171500
+DTEND;TZID=America/New_York:20270204T191500
+SUMMARY:Baltimore Polytechnic Institute at Carver Vocational-Technical Hi
+ gh School (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39385:7669389@baltimore-city-schools-athletics

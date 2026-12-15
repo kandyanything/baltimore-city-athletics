@@ -4,67 +4,7 @@
     <title>Baltimore City Schools Athletics — Upcoming Games</title>
     <link>/</link>
     <description>Upcoming games across all Baltimore City Schools Athletics schools.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 09:29:41 GMT</lastBuildDate>
-    <item>
-      <title>Coppin Academy vs Washington Latin Public Charter School — Junior Varsity Boys Boys Basketball</title>
-      <description>2026-12-14 3:45 PM — Scheduled</description>
-      <pubDate>Mon, 14 Dec 2026 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:39385:7841581</guid>
-    </item>
-    <item>
-      <title>Western High School vs Paul Laurence Dunbar High School — Junior Varsity Girls Girls Basketball</title>
-      <description>2026-12-14 3:45 PM — Scheduled</description>
-      <pubDate>Mon, 14 Dec 2026 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:1232:7777716</guid>
-    </item>
-    <item>
-      <title>Forest Park High School at Pikesville High School — Varsity Boys Boys Basketball</title>
-      <description>2026-12-14 4:00 PM — Scheduled</description>
-      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:1038:7631284</guid>
-    </item>
-    <item>
-      <title>Green Street Academy vs Severna Park High School — Junior Varsity Boys Boys Basketball</title>
-      <description>2026-12-14 4:00 PM — Scheduled</description>
-      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:41846:7664958</guid>
-    </item>
-    <item>
-      <title>Green Street Academy at Seed School of Maryland — Varsity Girls Girls Basketball</title>
-      <description>2026-12-14 4:30 PM — Scheduled</description>
-      <pubDate>Mon, 14 Dec 2026 20:30:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:41846:7853343</guid>
-    </item>
-    <item>
-      <title>Southwestern Multi-Plex at Arundel High School — Junior Varsity Girls Girls Basketball</title>
-      <description>2026-12-14 4:45 PM — Scheduled</description>
-      <pubDate>Mon, 14 Dec 2026 20:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:1198:7446128</guid>
-    </item>
-    <item>
-      <title>Coppin Academy vs Washington Latin Public Charter School — Varsity Boys Boys Basketball</title>
-      <description>2026-12-14 5:15 PM — Scheduled</description>
-      <pubDate>Mon, 14 Dec 2026 21:15:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:39385:7841600</guid>
-    </item>
-    <item>
-      <title>Western High School vs Paul Laurence Dunbar High School — Varsity Girls Girls Basketball</title>
-      <description>2026-12-14 5:15 PM — Scheduled</description>
-      <pubDate>Mon, 14 Dec 2026 21:15:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:1232:7777715</guid>
-    </item>
-    <item>
-      <title>Green Street Academy vs Severna Park High School — Varsity Boys Boys Basketball</title>
-      <description>2026-12-14 5:30 PM — Scheduled</description>
-      <pubDate>Mon, 14 Dec 2026 21:30:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:41846:7664957</guid>
-    </item>
-    <item>
-      <title>Southwestern Multi-Plex at Arundel High School — Varsity Girls Girls Basketball</title>
-      <description>2026-12-14 6:00 PM — Scheduled</description>
-      <pubDate>Mon, 14 Dec 2026 22:00:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:1198:7446127</guid>
-    </item>
+    <lastBuildDate>Tue, 15 Dec 2026 09:24:24 GMT</lastBuildDate>
     <item>
       <title>Carver Vocational-Technical High School at Southwestern Multi-Plex — Varsity Boys Indoor Track</title>
       <description>2026-12-15 3:30 PM — Scheduled</description>
@@ -246,16 +186,16 @@
       <guid isPermaLink="false">ds:41846:7793168</guid>
     </item>
     <item>
-      <title>REACH Lake Clifton vs Carver Vocational-Technical High School — Varsity Boys Boys Basketball</title>
-      <description>2026-12-17 3:45 PM — Scheduled</description>
-      <pubDate>Thu, 17 Dec 2026 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:39438:7845446</guid>
-    </item>
-    <item>
       <title>REACH Lake Clifton at Carver Vocational-Technical High School — Varsity Girls Girls Basketball</title>
       <description>2026-12-17 3:45 PM — Scheduled</description>
       <pubDate>Thu, 17 Dec 2026 19:45:00 GMT</pubDate>
       <guid isPermaLink="false">ds:39438:7793169</guid>
+    </item>
+    <item>
+      <title>REACH Lake Clifton vs Carver Vocational-Technical High School — Varsity Boys Boys Basketball</title>
+      <description>2026-12-17 3:45 PM — Scheduled</description>
+      <pubDate>Thu, 17 Dec 2026 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:39438:7845446</guid>
     </item>
     <item>
       <title>National Academy Foundation at Academy for College and Career Exploration — Varsity Boys Boys Basketball</title>
@@ -408,7 +348,7 @@
       <guid isPermaLink="false">ds:974:7756168</guid>
     </item>
     <item>
-      <title>Baltimore Polytechnic Institute at Carver Vocational-Technical High School — Varsity Girls Girls Basketball</title>
+      <title>Baltimore Polytechnic Institute vs Carver Vocational-Technical High School — Varsity Girls Girls Basketball</title>
       <description>2026-12-21 3:45 PM — Scheduled</description>
       <pubDate>Mon, 21 Dec 2026 19:45:00 GMT</pubDate>
       <guid isPermaLink="false">ds:975:7793181</guid>
@@ -424,6 +364,12 @@
       <description>2026-12-21 5:15 PM — Scheduled</description>
       <pubDate>Mon, 21 Dec 2026 21:15:00 GMT</pubDate>
       <guid isPermaLink="false">ds:974:7777717</guid>
+    </item>
+    <item>
+      <title>Baltimore Polytechnic Institute vs Carver Vocational-Technical High School — Varsity Boys Boys Basketball</title>
+      <description>2026-12-21 5:15 PM — Scheduled</description>
+      <pubDate>Mon, 21 Dec 2026 21:15:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:975:7845467</guid>
     </item>
     <item>
       <title>Edmondson-Westside High School at Indian Creek School — Varsity Boys Boys Basketball</title>
@@ -484,12 +430,6 @@
       <description>2026-12-22 3:45 PM — Scheduled</description>
       <pubDate>Tue, 22 Dec 2026 19:45:00 GMT</pubDate>
       <guid isPermaLink="false">ds:974:7845499</guid>
-    </item>
-    <item>
-      <title>Baltimore Polytechnic Institute vs Carver Vocational-Technical High School — Varsity Boys Boys Basketball</title>
-      <description>2026-12-22 3:45 PM — Scheduled</description>
-      <pubDate>Tue, 22 Dec 2026 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:975:7845467</guid>
     </item>
     <item>
       <title>Benjamin Franklin High School at Baltimore City College — Junior Varsity Boys Boys Basketball</title>
@@ -724,6 +664,204 @@
       <description>2027-01-02 5:00 PM — Scheduled</description>
       <pubDate>Sat, 02 Jan 2027 21:00:00 GMT</pubDate>
       <guid isPermaLink="false">ds:975:7780206</guid>
+    </item>
+    <item>
+      <title>Academy for College and Career Exploration at Mergenthaler Vocational-Technical High School — Varsity Girls Girls Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:38229:7793185</guid>
+    </item>
+    <item>
+      <title>Academy for College and Career Exploration vs Mergenthaler Vocational-Technical High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:38229:7845548</guid>
+    </item>
+    <item>
+      <title>Benjamin Franklin High School at Patterson High School — Varsity Girls Girls Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:39203:7793186</guid>
+    </item>
+    <item>
+      <title>Benjamin Franklin High School vs Patterson High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:39203:7845553</guid>
+    </item>
+    <item>
+      <title>Green Street Academy at Carver Vocational-Technical High School — Varsity Girls Girls Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41846:7793187</guid>
+    </item>
+    <item>
+      <title>City Neighbors High School at Paul Laurence Dunbar High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41571:7845422</guid>
+    </item>
+    <item>
+      <title>City Neighbors High School at Paul Laurence Dunbar High School — Varsity Girls Girls Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41571:7777721</guid>
+    </item>
+    <item>
+      <title>Coppin Academy at Digital Harbor High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:39385:7845508</guid>
+    </item>
+    <item>
+      <title>Edmondson-Westside High School vs Frederick Douglass High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1031:7845517</guid>
+    </item>
+    <item>
+      <title>Edmondson-Westside High School vs Frederick Douglass High School — Varsity Girls Girls Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1031:7738989</guid>
+    </item>
+    <item>
+      <title>Forest Park High School vs Woodlawn High School — Varsity Girls Girls Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1038:7489881</guid>
+    </item>
+    <item>
+      <title>REACH Lake Clifton at Reginald F. Lewis High School — Varsity Girls Girls Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:39438:7793191</guid>
+    </item>
+    <item>
+      <title>REACH Lake Clifton vs Reginald F. Lewis High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:39438:7845545</guid>
+    </item>
+    <item>
+      <title>Mergenthaler Vocational-Technical High School vs Academy for College and Career Exploration — Varsity Girls Girls Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1108:7793185</guid>
+    </item>
+    <item>
+      <title>Mergenthaler Vocational-Technical High School at Academy for College and Career Exploration — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1108:7845548</guid>
+    </item>
+    <item>
+      <title>Patterson High School vs Benjamin Franklin High School — Varsity Girls Girls Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1149:7793186</guid>
+    </item>
+    <item>
+      <title>Patterson High School vs TBD — Varsity Girls Girls Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1149:7659923</guid>
+    </item>
+    <item>
+      <title>Patterson High School at Benjamin Franklin High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1149:7845553</guid>
+    </item>
+    <item>
+      <title>Reginald F. Lewis High School vs REACH Lake Clifton — Varsity Girls Girls Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:4671:7793191</guid>
+    </item>
+    <item>
+      <title>Reginald F. Lewis High School at REACH Lake Clifton — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:4671:7845545</guid>
+    </item>
+    <item>
+      <title>Southwestern Multi-Plex vs Bard High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 3:57 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 19:57:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1198:7857546</guid>
+    </item>
+    <item>
+      <title>Baltimore Polytechnic Institute at The SEED School of Maryland — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 4:15 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 20:15:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:975:7780207</guid>
+    </item>
+    <item>
+      <title>Benjamin Franklin High School vs Patterson High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 5:15 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 21:15:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:39203:7730651</guid>
+    </item>
+    <item>
+      <title>Green Street Academy at Carver Vocational-Technical High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 5:15 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 21:15:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41846:7845399</guid>
+    </item>
+    <item>
+      <title>City Neighbors High School at Paul Laurence Dunbar High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 5:15 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 21:15:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:41571:7777631</guid>
+    </item>
+    <item>
+      <title>Forest Park High School vs Woodlawn High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 5:15 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 21:15:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1038:7727858</guid>
+    </item>
+    <item>
+      <title>Patterson High School at Benjamin Franklin High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 5:15 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 21:15:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1149:7730651</guid>
+    </item>
+    <item>
+      <title>Academy for College and Career Exploration vs Mergenthaler Vocational-Technical High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 5:30 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:38229:7845387</guid>
+    </item>
+    <item>
+      <title>Coppin Academy at Digital Harbor High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 5:30 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:39385:7845418</guid>
+    </item>
+    <item>
+      <title>REACH Lake Clifton vs Reginald F. Lewis High School — Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 5:30 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:39438:7845448</guid>
+    </item>
+    <item>
+      <title>Mergenthaler Vocational-Technical High School at Academy for College and Career Exploration — Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 5:30 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:1108:7845387</guid>
+    </item>
+    <item>
+      <title>Reginald F. Lewis High School at REACH Lake Clifton — Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 5:30 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:4671:7845448</guid>
+    </item>
+    <item>
+      <title>Baltimore Polytechnic Institute at The SEED School of Maryland — Varsity Boys Boys Basketball</title>
+      <description>2027-01-05 5:45 PM — Scheduled</description>
+      <pubDate>Tue, 05 Jan 2027 21:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:975:7780209</guid>
     </item>
   </channel>
 </rss>

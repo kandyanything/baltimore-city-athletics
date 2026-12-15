@@ -46,9 +46,9 @@ UID:ds:975:7793181@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T154500
 DTEND;TZID=America/New_York:20261221T174500
-SUMMARY:Baltimore Polytechnic Institute at Carver Vocational-Technical Hi
+SUMMARY:Baltimore Polytechnic Institute vs Carver Vocational-Technical Hi
  gh School (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7793214@baltimore-city-schools-athletics
@@ -118,9 +118,9 @@ UID:ds:975:7793281@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270204T154500
 DTEND;TZID=America/New_York:20270204T174500
-SUMMARY:Baltimore Polytechnic Institute vs Carver Vocational-Technical Hi
+SUMMARY:Baltimore Polytechnic Institute at Carver Vocational-Technical Hi
  gh School (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7739012@baltimore-city-schools-athletics
