@@ -554,15 +554,6 @@ SUMMARY:Reginald F. Lewis High School at Loch Raven High School (Varsity
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39203:7709556@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261212T110000
-DTEND;TZID=America/New_York:20261212T130000
-SUMMARY:Benjamin Franklin High School at Sparrows Point High School (Vars
- ity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 11:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:1149:7622924@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T110500
@@ -910,6 +901,15 @@ DTEND;TZID=America/New_York:20261218T200000
 SUMMARY:Forest Park High School at Patterson High School (Varsity Boys Bo
  ys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39203:7709556@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T130000
+SUMMARY:Benjamin Franklin High School at Sparrows Point High School (Vars
+ ity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7845467@baltimore-city-schools-athletics
