@@ -76,15 +76,6 @@ SUMMARY:Green Street Academy at Paul Laurence Dunbar High School (Varsity
 DESCRIPTION:Varsity Coed Coed Cross Country - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:41846:7586376@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260916T154500
-DTEND;TZID=America/New_York:20260916T174500
-SUMMARY:Green Street Academy at Western High School (Varsity Girls Flag F
- ootball)
-DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:41846:7586224@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260916T154500
@@ -92,6 +83,15 @@ DTEND;TZID=America/New_York:20260916T174500
 SUMMARY:Green Street Academy vs Paul Laurence Dunbar High School (Varsity
   Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:41846:7586376@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260916T154500
+DTEND;TZID=America/New_York:20260916T174500
+SUMMARY:Green Street Academy at Western High School (Varsity Girls Flag F
+ ootball)
+DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:41846:7656839@baltimore-city-schools-athletics
