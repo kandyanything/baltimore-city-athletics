@@ -639,9 +639,9 @@ UID:ds:1031:7738981@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T154500
 DTEND;TZID=America/New_York:20261217T174500
-SUMMARY:Edmondson-Westside High School at Western High School (Varsity Gi
+SUMMARY:Edmondson-Westside High School vs Western High School (Varsity Gi
  rls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1031:7793167@baltimore-city-schools-athletics
@@ -657,9 +657,9 @@ UID:ds:1031:7793173@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T173000
 DTEND;TZID=America/New_York:20261217T193000
-SUMMARY:Edmondson-Westside High School at Western High School (Varsity Gi
+SUMMARY:Edmondson-Westside High School vs Western High School (Varsity Gi
  rls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1232:7777772@baltimore-city-schools-athletics
