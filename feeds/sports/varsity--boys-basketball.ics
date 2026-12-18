@@ -2037,20 +2037,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:39203:7857549@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270205T160600
-DTEND;TZID=America/New_York:20270205T180600
+DTSTART;TZID=America/New_York:20270205T154500
+DTEND;TZID=America/New_York:20270205T174500
 SUMMARY:Benjamin Franklin High School at Southwestern Multi-Plex (Varsity
   Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:06 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1198:7857549@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270205T160600
-DTEND;TZID=America/New_York:20270205T180600
+DTSTART;TZID=America/New_York:20270205T154500
+DTEND;TZID=America/New_York:20270205T174500
 SUMMARY:Southwestern Multi-Plex vs Benjamin Franklin High School (Varsity
   Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:06 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39881:7845480@baltimore-city-schools-athletics
@@ -2379,20 +2379,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:1003:7857551@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270218T161000
-DTEND;TZID=America/New_York:20270218T181000
+DTSTART;TZID=America/New_York:20270218T154500
+DTEND;TZID=America/New_York:20270218T174500
 SUMMARY:Carver Vocational-Technical High School vs Southwestern Multi-Ple
  x (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:10 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1198:7857551@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270218T161000
-DTEND;TZID=America/New_York:20270218T181000
+DTSTART;TZID=America/New_York:20270218T154500
+DTEND;TZID=America/New_York:20270218T174500
 SUMMARY:Southwestern Multi-Plex at Carver Vocational-Technical High Schoo
  l (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:10 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39438:7773515@baltimore-city-schools-athletics

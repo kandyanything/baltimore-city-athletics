@@ -4,31 +4,7 @@
     <title>Baltimore City Schools Athletics — Academy for College and Career Exploration</title>
     <link>/</link>
     <description>Upcoming games for Academy for College and Career Exploration.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 19:41:56 GMT</lastBuildDate>
-    <item>
-      <title>Academy for College and Career Exploration vs National Academy Foundation — Varsity Boys Boys Basketball</title>
-      <description>2026-12-17 3:45 PM — Scheduled</description>
-      <pubDate>Thu, 17 Dec 2026 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:38229:7845388</guid>
-    </item>
-    <item>
-      <title>Academy for College and Career Exploration at National Academy Foundation — Varsity Girls Girls Basketball</title>
-      <description>2026-12-17 3:45 PM — Scheduled</description>
-      <pubDate>Thu, 17 Dec 2026 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:38229:7793163</guid>
-    </item>
-    <item>
-      <title>National Academy Foundation at Academy for College and Career Exploration — Varsity Boys Boys Basketball</title>
-      <description>2026-12-17 3:45 PM — Scheduled</description>
-      <pubDate>Thu, 17 Dec 2026 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:39881:7845388</guid>
-    </item>
-    <item>
-      <title>National Academy Foundation vs Academy for College and Career Exploration — Varsity Girls Girls Basketball</title>
-      <description>2026-12-17 3:45 PM — Scheduled</description>
-      <pubDate>Thu, 17 Dec 2026 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:39881:7793163</guid>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 00:18:28 GMT</lastBuildDate>
     <item>
       <title>Academy for College and Career Exploration vs Southwestern Multi-Plex — Varsity Girls Girls Basketball</title>
       <description>2026-12-22 3:45 PM — Scheduled</description>
@@ -234,16 +210,16 @@
       <guid isPermaLink="false">ds:1038:7692776</guid>
     </item>
     <item>
-      <title>Academy for College and Career Exploration vs Coppin Academy — Varsity Girls Girls Basketball</title>
-      <description>2027-01-21 3:45 PM — Scheduled</description>
-      <pubDate>Thu, 21 Jan 2027 19:45:00 GMT</pubDate>
-      <guid isPermaLink="false">ds:38229:7793237</guid>
-    </item>
-    <item>
       <title>Academy for College and Career Exploration at Coppin Academy — Junior Varsity Boys Boys Basketball</title>
       <description>2027-01-21 3:45 PM — Scheduled</description>
       <pubDate>Thu, 21 Jan 2027 19:45:00 GMT</pubDate>
       <guid isPermaLink="false">ds:38229:7845495</guid>
+    </item>
+    <item>
+      <title>Academy for College and Career Exploration vs Coppin Academy — Varsity Girls Girls Basketball</title>
+      <description>2027-01-21 3:45 PM — Scheduled</description>
+      <pubDate>Thu, 21 Jan 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:38229:7793237</guid>
     </item>
     <item>
       <title>Coppin Academy at Academy for College and Career Exploration — Varsity Girls Girls Basketball</title>
@@ -442,6 +418,42 @@
       <description>2027-02-11 5:30 PM — Scheduled</description>
       <pubDate>Thu, 11 Feb 2027 21:30:00 GMT</pubDate>
       <guid isPermaLink="false">ds:41846:7845386</guid>
+    </item>
+    <item>
+      <title>Academy for College and Career Exploration vs Reginald F. Lewis High School — Varsity Girls Girls Basketball</title>
+      <description>2027-02-16 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 16 Feb 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:38229:7793320</guid>
+    </item>
+    <item>
+      <title>Academy for College and Career Exploration at Reginald F. Lewis High School — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-02-16 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 16 Feb 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:38229:7845497</guid>
+    </item>
+    <item>
+      <title>Reginald F. Lewis High School at Academy for College and Career Exploration — Varsity Girls Girls Basketball</title>
+      <description>2027-02-16 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 16 Feb 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:4671:7793320</guid>
+    </item>
+    <item>
+      <title>Reginald F. Lewis High School vs Academy for College and Career Exploration — Junior Varsity Boys Boys Basketball</title>
+      <description>2027-02-16 3:45 PM — Scheduled</description>
+      <pubDate>Tue, 16 Feb 2027 19:45:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:4671:7845497</guid>
+    </item>
+    <item>
+      <title>Academy for College and Career Exploration at Reginald F. Lewis High School — Varsity Boys Boys Basketball</title>
+      <description>2027-02-16 5:30 PM — Scheduled</description>
+      <pubDate>Tue, 16 Feb 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:38229:7845468</guid>
+    </item>
+    <item>
+      <title>Reginald F. Lewis High School vs Academy for College and Career Exploration — Varsity Boys Boys Basketball</title>
+      <description>2027-02-16 5:30 PM — Scheduled</description>
+      <pubDate>Tue, 16 Feb 2027 21:30:00 GMT</pubDate>
+      <guid isPermaLink="false">ds:4671:7845468</guid>
     </item>
   </channel>
 </rss>
