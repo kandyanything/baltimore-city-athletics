@@ -807,6 +807,15 @@ SUMMARY:Baltimore Polytechnic Institute vs Western High School (Varsity G
 DESCRIPTION:Varsity Girls Volleyball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:975:7586066@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261015T154500
+DTEND;TZID=America/New_York:20261015T174500
+SUMMARY:Baltimore Polytechnic Institute at Frederick Douglass High School
+  (Varsity Boys Football)
+DESCRIPTION:Varsity Boys Football - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:975:7696823@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261015T154500
@@ -823,15 +832,6 @@ DTEND;TZID=America/New_York:20261015T174500
 SUMMARY:Baltimore Polytechnic Institute vs The Catholic High School (Vars
  ity Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:975:7586066@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261015T154500
-DTEND;TZID=America/New_York:20261015T174500
-SUMMARY:Baltimore Polytechnic Institute at Frederick Douglass High School
-  (Varsity Boys Football)
-DESCRIPTION:Varsity Boys Football - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:975:7586389@baltimore-city-schools-athletics

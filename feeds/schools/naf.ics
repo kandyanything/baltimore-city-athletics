@@ -267,15 +267,6 @@ SUMMARY:National Academy Foundation vs City Neighbors High School (Varsit
 DESCRIPTION:Varsity Girls Flag Football - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39881:7586332@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260923T154500
-DTEND;TZID=America/New_York:20260923T174500
-SUMMARY:National Academy Foundation vs Western High School (Varsity Girls
-  Volleyball)
-DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:39881:7583844@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260923T154500
@@ -283,6 +274,15 @@ DTEND;TZID=America/New_York:20260923T174500
 SUMMARY:National Academy Foundation at Patterson High School (Varsity Gir
  ls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39881:7586332@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260923T154500
+DTEND;TZID=America/New_York:20260923T174500
+SUMMARY:National Academy Foundation vs Western High School (Varsity Girls
+  Volleyball)
+DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1149:7583844@baltimore-city-schools-athletics
@@ -951,15 +951,6 @@ SUMMARY:National Academy Foundation vs Patterson High School (Varsity Gir
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:1149:7845466@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T154500
-DTEND;TZID=America/New_York:20270107T174500
-SUMMARY:Patterson High School vs National Academy Foundation (Varsity Boy
- s Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:1149:7793199@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T154500
@@ -967,6 +958,15 @@ DTEND;TZID=America/New_York:20270107T174500
 SUMMARY:Patterson High School at National Academy Foundation (Varsity Gir
  ls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1149:7845466@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T154500
+DTEND;TZID=America/New_York:20270107T174500
+SUMMARY:Patterson High School vs National Academy Foundation (Varsity Boy
+ s Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1044:7793209@baltimore-city-schools-athletics
