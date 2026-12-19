@@ -329,15 +329,6 @@ SUMMARY:Carver Vocational-Technical High School vs REACH Lake Clifton (Va
 DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39438:7595683@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260930T154500
-DTEND;TZID=America/New_York:20260930T174500
-SUMMARY:REACH Lake Clifton at National Academy Foundation (Varsity Girls 
- Flag Football)
-DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:39438:7586258@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260930T154500
@@ -345,6 +336,15 @@ DTEND;TZID=America/New_York:20260930T174500
 SUMMARY:REACH Lake Clifton at Carver Vocational-Technical High School (Va
  rsity Girls Volleyball)
 DESCRIPTION:Varsity Girls Volleyball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39438:7595683@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260930T154500
+DTEND;TZID=America/New_York:20260930T174500
+SUMMARY:REACH Lake Clifton at National Academy Foundation (Varsity Girls 
+ Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39881:7595683@baltimore-city-schools-athletics
