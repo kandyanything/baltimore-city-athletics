@@ -582,15 +582,6 @@ SUMMARY:Edmondson-Westside High School vs Paul Laurence Dunbar High Schoo
 DESCRIPTION:Varsity Girls Volleyball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:1031:7592500@baltimore-city-schools-athletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261014T161500
-DTEND;TZID=America/New_York:20261014T181500
-SUMMARY:Edmondson-Westside High School vs Arundel Christian School (Junio
- r Varsity Boys Football)
-DESCRIPTION:Junior Varsity Boys Football - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:1031:7586421@baltimore-city-schools-athletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261014T161500
@@ -598,6 +589,15 @@ DTEND;TZID=America/New_York:20261014T181500
 SUMMARY:Edmondson-Westside High School at Benjamin Franklin High School (
  Varsity Coed Coed Cross Country)
 DESCRIPTION:Varsity Coed Coed Cross Country - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:1031:7592500@baltimore-city-schools-athletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261014T161500
+DTEND;TZID=America/New_York:20261014T181500
+SUMMARY:Edmondson-Westside High School vs Arundel Christian School (Junio
+ r Varsity Boys Football)
+DESCRIPTION:Junior Varsity Boys Football - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:1031:7586223@baltimore-city-schools-athletics
